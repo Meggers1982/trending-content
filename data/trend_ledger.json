@@ -2185,6 +2185,31 @@
    ],
    "title": "Is it real? 'Vitamin D helps depression' — a new Cochrane review says not much",
    "why_now": "The review just published, and it's peak seasonal-depression season after the clocks fell back. People are buying D3 for their mood right now."
+  },
+  "2026-11-30-is-it-real-what-31-days-without-alcohol-actually-d": {
+   "angle": "Dry January posts promise better sleep, clearer skin, weight loss and a 'reset' liver in a month. Check each claim against the evidence, separating effects shown in small trials from observational associations and from pure marketing. Also look at whether the month changes drinking afterward or just produces a February rebound.",
+   "beat": "viral health and wellness claims / the body",
+   "confidence": "medium",
+   "created": "2026-11-30",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-11-30",
+     "detail": "tfm",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "The trend is a reliable annual pattern, but this one sighting is calendar-driven, not a measured spike, and it came with no sources. The claims are checkable, but most dry-month research is small, self-selected or observational, and the piece must frame findings that way. No specific study or number is supplied here, and none should be asserted until it is sourced.",
+   "route": "tfm",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "dry january 2027 lead up"
+   ],
+   "title": "Is it real? What 31 days without alcohol actually does to your body",
+   "why_now": "Dry January content ramps up through December, so a Wednesday post in early-to-mid December lands before readers commit. No TFM post has gone out since Nov 15, so the slot is open."
   }
  },
  "runs": [
@@ -2818,6 +2843,25 @@
    "due": 0,
    "ideas": 0,
    "model": "claude-opus-5-5"
+  },
+  {
+   "collected": {
+    "newsroom": 4,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.0871,
+   "date": "2026-11-30",
+   "dropped": 3,
+   "due": 4,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "All four terms come from one newsroom profile and look like a seasonal calendar rather than real search spikes. None has a source URL, and each is dated first_seen 2026-12-01, a day after today, which is worth checking in the pipeline. Respiratory season has no live CDC data behind it and we already ran RSV and walking pneumonia items. Norovirus and holiday food safety were briefed on Nov 7, and SAD light therapy was a roundup on Nov 5. Only Dry January clears the bar, as a checkable 'is it real?' post for December.",
+   "routes": {
+    "tfm": 1
+   },
+   "watching": 0
   }
  ],
  "terms": {
@@ -17266,6 +17310,25 @@
    "status": "pending",
    "term": "Drug-resistant 'sexually transmitted diarrhea' (Shigella) breakout"
   },
+  "dry january 2027 lead up": {
+   "drop_reason": null,
+   "first_seen": "2026-12-01",
+   "idea": "2026-11-30-is-it-real-what-31-days-without-alcohol-actually-d",
+   "judged_on": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "sightings": [
+    {
+     "date": "2026-12-01",
+     "opportunity": 58,
+     "profile": "daily-pipeline",
+     "score": 52,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Dry January 2027 lead-up"
+  },
   "duke vs kansas": {
    "drop_reason": "noise",
    "first_seen": "2026-10-25",
@@ -26637,6 +26700,25 @@
    ],
    "status": "pending",
    "term": "holafly us states natural beauty"
+  },
+  "holiday gathering food safety norovirus foodborne illness": {
+   "drop_reason": "already-covered",
+   "first_seen": "2026-12-01",
+   "idea": null,
+   "judged_on": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "sightings": [
+    {
+     "date": "2026-12-01",
+     "opportunity": 55,
+     "profile": "daily-pipeline",
+     "score": 48,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Holiday Gathering Food Safety (Norovirus/Foodborne Illness)"
   },
   "holiday travel health risks amid five concurrent outbreaks": {
    "drop_reason": "too-thin",
@@ -46466,6 +46548,25 @@
    "status": "pending",
    "term": "sean hannity health issues"
   },
+  "seasonal affective disorder winter mental health": {
+   "drop_reason": "already-covered",
+   "first_seen": "2026-12-01",
+   "idea": null,
+   "judged_on": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "sightings": [
+    {
+     "date": "2026-12-01",
+     "opportunity": 54,
+     "profile": "daily-pipeline",
+     "score": 46,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Seasonal Affective Disorder & Winter Mental Health"
+  },
   "seasonal depression lamp": {
    "drop_reason": null,
    "first_seen": "2026-11-04",
@@ -58970,6 +59071,25 @@
    ],
    "status": "pending",
    "term": "wilo wellness club"
+  },
+  "winter respiratory virus season flu rsv covid": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-01",
+   "idea": null,
+   "judged_on": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "sightings": [
+    {
+     "date": "2026-12-01",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Winter Respiratory Virus Season (Flu/RSV/COVID)"
   },
   "winter storm": {
    "drop_reason": "noise",

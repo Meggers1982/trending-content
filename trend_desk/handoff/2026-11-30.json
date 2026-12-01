@@ -1,0 +1,60 @@
+{
+ "date": "2026-11-30",
+ "ideas": [
+  {
+   "id": "2026-11-30-is-it-real-what-31-days-without-alcohol-actually-d",
+   "title": "Is it real? What 31 days without alcohol actually does to your body",
+   "created": "2026-11-30",
+   "route": "tfm",
+   "speed": "new",
+   "beat": "viral health and wellness claims / the body",
+   "angle": "Dry January posts promise better sleep, clearer skin, weight loss and a 'reset' liver in a month. Check each claim against the evidence, separating effects shown in small trials from observational associations and from pure marketing. Also look at whether the month changes drinking afterward or just produces a February rebound.",
+   "why_now": "Dry January content ramps up through December, so a Wednesday post in early-to-mid December lands before readers commit. No TFM post has gone out since Nov 15, so the slot is open.",
+   "is_it_real": "The trend is a reliable annual pattern, but this one sighting is calendar-driven, not a measured spike, and it came with no sources. The claims are checkable, but most dry-month research is small, self-selected or observational, and the piece must frame findings that way. No specific study or number is supplied here, and none should be asserted until it is sourced.",
+   "confidence": "medium",
+   "evidence": [],
+   "terms": [
+    "dry january 2027 lead up"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "event": "routed",
+     "detail": "tfm"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Dry January 2027 lead-up",
+     "speed": "new",
+     "first_seen": "2026-12-01",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-01",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 52,
+       "opportunity": 58
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 3,
+ "watching": 0,
+ "notes": "All four terms come from one newsroom profile and look like a seasonal calendar rather than real search spikes. None has a source URL, and each is dated first_seen 2026-12-01, a day after today, which is worth checking in the pipeline. Respiratory season has no live CDC data behind it and we already ran RSV and walking pneumonia items. Norovirus and holiday food safety were briefed on Nov 7, and SAD light therapy was a roundup on Nov 5. Only Dry January clears the bar, as a checkable 'is it real?' post for December.",
+ "cost_usd": 0.0871
+}
