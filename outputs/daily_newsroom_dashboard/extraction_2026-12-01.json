@@ -1,0 +1,192 @@
+{
+  "run_date": "2026-12-01",
+  "niche": "health and wellness",
+  "signal_summary": {
+    "total_reviewed": 6,
+    "total_retained": 4,
+    "total_rejected": 2,
+    "tools_active": [
+      "configs_loaded",
+      "domain_knowledge_reasoning"
+    ],
+    "tools_unavailable": [
+      "SerpAPI",
+      "google_news",
+      "google_trends",
+      "ExaSearch",
+      "Reddit",
+      "ahrefs"
+    ],
+    "notes": "Degraded mode: no live SerpAPI, Google Trends, or Google News access this session. Run proceeded with structurally-reliable seasonal patterns only. All scores capped at P3/P4; confidence capped at Medium. Recommend re-run through run_pipeline.py harness with live pre-fetch blocks injected for canonical dashboard."
+  },
+  "candidates": [
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "Winter Respiratory Virus Season (Flu/RSV/COVID)",
+      "primary_entity": "CDC",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "infectious disease",
+      "trend_strength_score": 58,
+      "opportunity_score": 62,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "What this season's tripledemic data actually means for risk, not just case counts",
+      "why_now": "Annual December spike in respiratory illness searches; audience wants a clear risk read, not alarm",
+      "primary_headline": "What the Latest Flu, RSV, and COVID Numbers Actually Mean This Winter",
+      "next_steps": "Pull live CDC FluView + WHO data before drafting; confirm current-season severity vs. prior years",
+      "integrity_flags": [
+        "No live CDC data confirmed this session — do not publish specific case/severity figures until verified"
+      ],
+      "trend_score_reason": "Annually recurring seasonal pattern with high public-health relevance; December baseline spike in respiratory search volume",
+      "opportunity_score_reason": "Audience demand for risk clarity and evidence-based interpretation of seasonal illness data; misalignment between media alarm and actual severity",
+      "discover_score_reason": "Moderate discoverability — topic is perennial but discovery depends on live seasonal data publication timing to surface as news peg",
+      "notes": "Source count is 0 because live CDC FluView and WHO data URLs could not be verified without real-time access. Do not publish specific figures until confirmed live.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No CDC or other data was collected this session; existing flag already notes lack of confirmed live data"
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "Dry January 2027 lead-up",
+      "primary_entity": "Dry January (cultural trend)",
+      "signal_type": "recurring_trend",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 52,
+      "opportunity_score": 58,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "The evidence-based case for a January alcohol break — what actually changes in 31 days",
+      "why_now": "Searches for alcohol-moderation content reliably rise starting early December through January; cultural momentum builds for New Year wellness resets",
+      "primary_headline": "What Actually Happens to Your Body in a Dry January, According to Research",
+      "next_steps": "Source 1–2 peer-reviewed studies on short-term abstinence effects; avoid unverified wellness-influencer claims",
+      "integrity_flags": [
+        "Association vs. causation — most dry-month studies are small or observational; must be framed accordingly"
+      ],
+      "trend_score_reason": "Highly reliable recurring December→January search pattern tied to New Year resolution behavior",
+      "opportunity_score_reason": "Strong audience demand for evidence-based wellness guidance; differentiation opportunity vs. influencer wellness claims",
+      "discover_score_reason": "Moderate-to-good discoverability; evergreen topic with predictable seasonal spike in search interest",
+      "notes": "Source count is 0 because peer-reviewed studies require live PubMed search before URLs can be confirmed. Low health-risk topic, no Skill 02b gate issues.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No research data collected this session; existing flag already addresses association vs causation framing"
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "Holiday Gathering Food Safety (Norovirus/Foodborne Illness)",
+      "primary_entity": "Norovirus / USDA food safety guidance",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "public health and epidemiology",
+      "trend_strength_score": 48,
+      "opportunity_score": 55,
+      "discover_score": 2,
+      "urgency": "evergreen",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "Why holiday potlucks are a norovirus risk factor most people ignore",
+      "why_now": "Recurring December pattern tied to large gatherings and buffet-style food handling; practical guidance needed as holiday season approaches",
+      "primary_headline": "The Food Safety Mistake Behind Most Holiday Stomach Bugs",
+      "next_steps": "Confirm current USDA/CDC guidance language before drafting; practical how-to format with specific temperature/time-handling rules",
+      "integrity_flags": [],
+      "trend_score_reason": "Recurring seasonal December pattern; moderate public-health relevance without high claim-specificity risk",
+      "opportunity_score_reason": "Practical, actionable content with strong audience relevance to December holiday gatherings",
+      "discover_score_reason": "Lower discoverability as pure evergreen; becomes news-pegged only if live outbreak data surfaces",
+      "notes": "Low-risk general guidance topic; no specific health claims required. Source URLs unavailable due to lack of live USDA/CDC access.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No USDA or norovirus data collected this session; claim rests on recurring seasonal pattern only"
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "Seasonal Affective Disorder & Winter Mental Health",
+      "primary_entity": "Seasonal Affective Disorder",
+      "signal_type": "recurring_trend",
+      "allowed_category": "mental health and psychology",
+      "trend_strength_score": 46,
+      "opportunity_score": 54,
+      "discover_score": 2,
+      "urgency": "evergreen",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "Separating real SAD treatment evidence from light-therapy marketing claims",
+      "why_now": "Recurring winter search pattern as days shorten; audience wants evidence-based (not wellness-fad) framing",
+      "primary_headline": "What Actually Works for Seasonal Depression, According to Psychiatrists",
+      "next_steps": "Source APA/NIH guidance and a named clinical psychologist quote before drafting; evaluate RCT evidence for light therapy, SSRIs, CBT",
+      "integrity_flags": [
+        "Avoid overstating light-therapy efficacy beyond its evidence base"
+      ],
+      "trend_score_reason": "Recurring annual pattern tied to winter season onset; general wellness guidance with low claim-specificity",
+      "opportunity_score_reason": "Differentiation opportunity vs. light-therapy marketing; audience demand for evidence-based mental health guidance",
+      "discover_score_reason": "Low-to-moderate discoverability as seasonal evergreen; discovery improves only with live seasonal news pegging",
+      "notes": "No high-risk health claims. Source URLs unavailable without live APA/NIH access. General wellness framing, no Skill 02b gate issues.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No psychiatric or light-therapy efficacy data collected this session; existing flag already addresses light-therapy overstatement risk"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "GLP-1 Drug Access & Insurance Coverage Heading Into 2027",
+      "reason": "unverified_claim"
+    },
+    {
+      "topic": "Unspecified breaking health headlines",
+      "reason": "weak_signal"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 4
+  },
+  "run_cost": {
+    "total_usd": 0.362,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 1329,
+        "output_tokens": 11036,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.3368
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 5989,
+        "output_tokens": 1613,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0141
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 1944,
+        "output_tokens": 352,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0111
+      }
+    ]
+  }
+}

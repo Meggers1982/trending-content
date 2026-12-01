@@ -3,6 +3,39 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-01'
+  niche: health and wellness
+  signals_reviewed: 6
+  topics_retained: 4
+  topics_rejected: 2
+  p1_count: 0
+  p2_count: 0
+  p3_count: 2
+  p4_count: 2
+  p5_count: 0
+  integrity_flags: 3
+  top_topic: Winter Respiratory Virus Season (Flu/RSV/COVID)
+  key_themes:
+  - Winter Respiratory Virus Season (Flu/RSV/COVID)
+  - Dry January 2027 lead-up
+  - Holiday Gathering Food Safety (Norovirus/Foodborne Illness)
+  - Seasonal Affective Disorder & Winter Mental Health
+  tools_used:
+  - configs_loaded
+  - domain_knowledge_reasoning
+  tools_unavailable:
+  - SerpAPI
+  - google_news
+  - google_trends
+  - ExaSearch
+  - Reddit
+  - ahrefs
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-01.html
+  estimated_cost_usd: 0.362
+  notes: 'Degraded mode: no live SerpAPI, Google Trends, or Google News access this session. Run proceeded
+    with structurally-reliable seasonal patterns only. All scores capped at P3/P4; confidence capped at
+    Medium. Recommend re-run through run_pipeline.py harness with live pre-fetch blocks injected for canonical
+    dashboard.'
 - run_date: '2026-11-15'
   niche: Health & Wellness
   signals_reviewed: 15
