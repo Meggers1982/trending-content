@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
   {
    "id": "2026-11-11-another-listeria-recall-this-time-deli-meat-right",
@@ -92,19 +92,6 @@
    "evidence": [],
    "terms": [
     "New JAMA study links intermittent fasting to increased muscle mass loss in older adults"
-   ],
-   "status": "routed"
-  },
-  {
-   "id": "2026-11-09-frozen-spinach-recalled-nationwide-over-listeria-w",
-   "title": "Frozen spinach recalled nationwide over Listeria: which bags, and why Listeria symptoms can show up weeks later",
-   "created": "2026-11-09",
-   "angle": "Short recall item: affected brands and lot codes, why frozen vegetables carry a Listeria risk when people treat them as ready to eat (smoothies, dips), and who is most at risk (pregnancy, older adults).",
-   "why_now": "New recall with a new pathogen and product, distinct from the egg/Salmonella item, heading into holiday cooking.",
-   "is_it_real": "Unverified. No brand, retailer or source URL was given, and the primary FDA/USDA notice wasn't retrieved. Run it only after finding the actual FDA recall notice with brand and lot codes. If no notice exists, drop it.",
-   "evidence": [],
-   "terms": [
-    "Nationwide recall — frozen spinach linked to Listeria contamination"
    ],
    "status": "routed"
   }
