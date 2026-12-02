@@ -3,6 +3,41 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-02'
+  niche: health and wellness
+  signals_reviewed: 12
+  topics_retained: 6
+  topics_rejected: 6
+  p1_count: 0
+  p2_count: 2
+  p3_count: 2
+  p4_count: 0
+  p5_count: 2
+  integrity_flags: 3
+  top_topic: Does cold plunging actually work, or is it mostly hype?
+  key_themes:
+  - Does cold plunging actually work, or is it mostly hype?
+  - GLP-1 drugs and holiday eating maintenance culture
+  - Holiday stress and the gut-brain axis
+  - Why most New Year fitness resolutions fail by February
+  - Magnesium glycinate for sleep and anxiety (social trend)
+  - RSV vaccine guidance update for older adults
+  tools_used: []
+  tools_unavailable:
+  - COMPOSIO_SEARCH_TRENDS
+  - SERPAPI_TRENDS_SEARCH
+  - SERPAPI_NEWS_SEARCH
+  - SERPAPI_SEARCH
+  - ExaSearch
+  - BrowserNavigate
+  - Reddit
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-02.html
+  estimated_cost_usd: 0.4575
+  notes: Degraded run — no live SerpAPI/Google Trends/News Radar data injected this session. All scores
+    estimated; confidence capped at Medium or lower; no P1 assignments. 4 of 12 topics were duplicates
+    of last-7-days coverage with no confirmed new development. 2 topics gated to Monitor at Skill 02b
+    (magnesium glycinate, RSV vaccine). GLP-1 and winter-respiratory themes flagged recurring — staleness
+    risk without genuinely new angle. Recommend re-running with live tools before publish.
 - run_date: '2026-12-01'
   niche: health and wellness
   signals_reviewed: 6
