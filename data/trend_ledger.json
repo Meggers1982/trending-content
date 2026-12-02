@@ -2210,6 +2210,31 @@
    ],
    "title": "Is it real? What 31 days without alcohol actually does to your body",
    "why_now": "Dry January content ramps up through December, so a Wednesday post in early-to-mid December lands before readers commit. No TFM post has gone out since Nov 15, so the slot is open."
+  },
+  "2026-12-02-is-it-real-cold-plunging-which-recovery-and-mood-c": {
+   "angle": "Rank the common cold-plunge claims (recovery, mood, metabolism, immunity) by how much evidence actually supports each. Separate small-sample or acute-effect studies from anything that shows lasting benefit, and flag where muscle-recovery claims may cut against strength goals.",
+   "beat": "viral health and wellness claims",
+   "confidence": "low",
+   "created": "2026-12-02",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-02",
+     "detail": "tfm",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "The trend signal is thin. It's a single newsroom-generated sighting with no search data and no sources attached, so this rests on cold plunging being a long-running wellness fixture rather than on proof of a spike. The claims themselves are checkable against published research, which is what makes this a newsletter fit. Every study has to be found and cited fresh; nothing here can be assumed. The last newsletter idea was routed 11-30, so this belongs in a later Wednesday slot.",
+   "route": "tfm",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "does cold plunging actually work or is it mostly hype"
+   ],
+   "title": "Is it real? Cold plunging: which recovery and mood claims hold up, and which are marketing",
+   "why_now": "January 'reset' content is about to flood feeds, and home plunge tubs are being sold as gifts. A receipts-based check fits the newsletter's 'is it real?' format right before the wave."
   }
  },
  "runs": [
@@ -2876,6 +2901,25 @@
    "due": 0,
    "ideas": 0,
    "model": "claude-opus-5-5"
+  },
+  {
+   "collected": {
+    "newsroom": 10,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.0957,
+   "date": "2026-12-02",
+   "dropped": 3,
+   "due": 6,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "All six terms came from the newsroom pipeline with no sources and no outside search data, so none shows a verified spike. The GLP-1 holiday-eating and gut-brain items are seasonal topics without a story or hook. I held the resolutions term as a watch: the widely repeated 'most resolutions fail by February' stat could be a strong 'is it real?' check in late December if interest builds. Magnesium glycinate is also on watch as a possible newsletter check. The RSV guidance term had no primary CDC/ACIP notice behind it, so I dropped it as unverifiable.",
+   "routes": {
+    "tfm": 1
+   },
+   "watching": 2
   }
  ],
  "terms": {
@@ -16418,6 +16462,25 @@
    "status": "pending",
    "term": "does ariana grande have health issues"
   },
+  "does cold plunging actually work or is it mostly hype": {
+   "drop_reason": null,
+   "first_seen": "2026-12-02",
+   "idea": "2026-12-02-is-it-real-cold-plunging-which-recovery-and-mood-c",
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Does cold plunging actually work, or is it mostly hype?"
+  },
   "does intermittent fasting help with weight loss": {
    "drop_reason": null,
    "first_seen": "2026-10-13",
@@ -22898,6 +22961,25 @@
    "status": "pending",
    "term": "GLP-1 Drug Associated With Slower Biological Aging"
   },
+  "glp 1 drugs and holiday eating maintenance culture": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-02",
+   "idea": null,
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 64,
+     "profile": "daily-pipeline",
+     "score": 62,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "GLP-1 drugs and holiday eating maintenance culture"
+  },
   "glp 1 drugs drove us health spending surge in 2025": {
    "drop_reason": null,
    "first_seen": "2026-06-29",
@@ -26733,6 +26815,25 @@
    ],
    "status": "dropped",
    "term": "Holiday Gathering Food Safety (Norovirus/Foodborne Illness)"
+  },
+  "holiday stress and the gut brain axis": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-02",
+   "idea": null,
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 57,
+     "profile": "daily-pipeline",
+     "score": 50,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Holiday stress and the gut-brain axis"
   },
   "holiday travel health risks amid five concurrent outbreaks": {
    "drop_reason": "too-thin",
@@ -33923,6 +34024,25 @@
    ],
    "status": "dropped",
    "term": "magic city classic"
+  },
+  "magnesium glycinate for sleep and anxiety social trend": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-02",
+   "idea": null,
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 0,
+     "profile": "daily-pipeline",
+     "score": 0,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Magnesium glycinate for sleep and anxiety (social trend)"
   },
   "magnesium supplement recall fda announces removal of popular magnesium product": {
    "drop_reason": null,
@@ -45610,6 +45730,25 @@
    ],
    "status": "dropped",
    "term": "royal caribbean"
+  },
+  "rsv vaccine guidance update for older adults": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-02",
+   "idea": null,
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 0,
+     "profile": "daily-pipeline",
+     "score": 0,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "RSV vaccine guidance update for older adults"
   },
   "running plans for beginners": {
    "drop_reason": null,
@@ -58925,6 +59064,25 @@
    ],
    "status": "pending",
    "term": "Why most cancer patients still can't access clinical trials"
+  },
+  "why most new year fitness resolutions fail by february": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-02",
+   "idea": null,
+   "judged_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "sightings": [
+    {
+     "date": "2026-12-02",
+     "opportunity": 56,
+     "profile": "daily-pipeline",
+     "score": 55,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Why most New Year fitness resolutions fail by February"
   },
   "why norovirus climbs every winter and what actually prevents it": {
    "drop_reason": null,

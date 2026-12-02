@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-02",
+ "ideas": [
+  {
+   "id": "2026-12-02-is-it-real-cold-plunging-which-recovery-and-mood-c",
+   "title": "Is it real? Cold plunging: which recovery and mood claims hold up, and which are marketing",
+   "created": "2026-12-02",
+   "route": "tfm",
+   "speed": "new",
+   "beat": "viral health and wellness claims",
+   "angle": "Rank the common cold-plunge claims (recovery, mood, metabolism, immunity) by how much evidence actually supports each. Separate small-sample or acute-effect studies from anything that shows lasting benefit, and flag where muscle-recovery claims may cut against strength goals.",
+   "why_now": "January 'reset' content is about to flood feeds, and home plunge tubs are being sold as gifts. A receipts-based check fits the newsletter's 'is it real?' format right before the wave.",
+   "is_it_real": "The trend signal is thin. It's a single newsroom-generated sighting with no search data and no sources attached, so this rests on cold plunging being a long-running wellness fixture rather than on proof of a spike. The claims themselves are checkable against published research, which is what makes this a newsletter fit. Every study has to be found and cited fresh; nothing here can be assumed. The last newsletter idea was routed 11-30, so this belongs in a later Wednesday slot.",
+   "confidence": "low",
+   "evidence": [],
+   "terms": [
+    "does cold plunging actually work or is it mostly hype"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-02",
+     "event": "routed",
+     "detail": "tfm"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Does cold plunging actually work, or is it mostly hype?",
+     "speed": "new",
+     "first_seen": "2026-12-02",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-02",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 58,
+       "opportunity": 68
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 3,
+ "watching": 2,
+ "notes": "All six terms came from the newsroom pipeline with no sources and no outside search data, so none shows a verified spike. The GLP-1 holiday-eating and gut-brain items are seasonal topics without a story or hook. I held the resolutions term as a watch: the widely repeated 'most resolutions fail by February' stat could be a strong 'is it real?' check in late December if interest builds. Magnesium glycinate is also on watch as a possible newsletter check. The RSV guidance term had no primary CDC/ACIP notice behind it, so I dropped it as unverifiable.",
+ "cost_usd": 0.0957
+}
