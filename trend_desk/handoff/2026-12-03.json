@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-03",
+ "ideas": [
+  {
+   "id": "2026-12-03-packaged-salad-greens-recalled-over-listeria-befor",
+   "title": "Packaged salad greens recalled over Listeria before holiday gatherings: which bags, which states, and who's actually at risk",
+   "created": "2026-12-03",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "food safety",
+   "angle": "A short service item: brand, lot codes, states and the higher-risk groups (pregnant people, older adults, the immunocompromised). Note that Listeria symptoms can appear weeks later. No fear framing.",
+   "why_now": "The radar reports an active nationwide recall tied to illnesses this week, landing in time for Friday's roundup and ahead of holiday meals.",
+   "is_it_real": "Plausible, but thin as it arrived. The input names no brand, lot or illness count, and the only source is the general FDA recalls page. The roundup writer must find the specific FDA or company notice, and drop the item if it can't be confirmed.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.fda.gov/safety/recalls"
+   ],
+   "terms": [
+    "packaged salad greens listeria recall"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Packaged salad greens Listeria recall",
+     "speed": "new",
+     "first_seen": "2026-12-03",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-03",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 74,
+       "opportunity": 60
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-ultra-processed-food-ages-you-faster-what-the-new",
+   "title": "'Ultra-processed food ages you faster': what the new study actually measured",
+   "created": "2026-12-03",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "nutrition science",
+   "angle": "Name the biological-aging marker the study used. Explain what an epigenetic or biomarker 'age' is and isn't. Say plainly that an observational cohort shows association, not causation.",
+   "why_now": "A newly published cohort study is getting wide, shallow coverage this week.",
+   "is_it_real": "The study isn't identified. The only source is the jamanetwork.com homepage and fact_check is 'unverifiable'. The integrity flag notes coverage overstates certainty. The writer needs to locate the paper first. Related to the November 8 UPF-addiction TFM post but a different claim, so a quick item rather than another full post.",
+   "confidence": "low",
+   "evidence": [
+    "https://jamanetwork.com/"
+   ],
+   "terms": [
+    "ultra processed food biological aging study"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Ultra-processed food & biological aging study",
+     "speed": "new",
+     "first_seen": "2026-12-03",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-03",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 65,
+       "opportunity": 70
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me",
+   "title": "'Exercise snacks' and lower death risk: what a new meta-analysis says about one-minute workouts before resolution season",
+   "created": "2026-12-03",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "fitness / aging",
+   "angle": "Define an exercise snack, say what the pooled data found on mortality, and note how much is observational. Frame it as the low-effort alternative for people who quit January gym plans.",
+   "why_now": "A new meta-analysis lands just ahead of New Year resolution season.",
+   "is_it_real": "The meta-analysis isn't identified; the only source is the PubMed homepage. 'Exercise snacks' has been covered heavily since about 2022, so it needs a real new number to be worth even a roundup slot. Skip it if the paper can't be found.",
+   "confidence": "low",
+   "evidence": [
+    "https://www.ncbi.nlm.nih.gov/pubmed/"
+   ],
+   "terms": [
+    "exercise snacks mortality risk meta analysis"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Exercise snacks & mortality risk meta-analysis",
+     "speed": "new",
+     "first_seen": "2026-12-03",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-03",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 58,
+       "opportunity": 68
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 0,
+ "watching": 1,
+ "notes": "Every term today came from the newsroom radar. Each one points to a homepage rather than a specific document, and every fact_check is 'unverifiable', so confidence is capped and downstream writers must find primary sources first. Three of the seven are continuations of stories already covered: HRT labeling, microplastics in the brain and walking pneumonia. Measles resurgence goes on watch: SSPE and the New York death were already covered, and a generic 'outbreak growing' item needs a specific new number or milestone to earn a slot.",
+ "cost_usd": 0.1342
+}

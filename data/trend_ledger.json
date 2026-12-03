@@ -1043,6 +1043,11 @@
      "date": "2026-11-04",
      "detail": "New long-term study supports cardiovascular safety of hormone replacement therapy",
      "event": "new-signal"
+    },
+    {
+     "date": "2026-12-03",
+     "detail": "FDA hormone therapy (HRT) labeling review",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "Single wire source (Reuters). The primary FDA/HHS notice wasn't retrieved, so the exact products and label language must be confirmed against FDA documents. The reported patch-vs-oral distinction also needs checking, and the pitch must not imply HRT is now risk-free.",
@@ -1052,6 +1057,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "fda hormone therapy hrt labeling review",
     "hhs fda removes broad black box warning from three estrogen patch products",
     "new long term study supports cardiovascular safety of hormone replacement therapy"
    ],
@@ -1945,6 +1951,11 @@
      "date": "2026-11-10",
      "detail": "tfm",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-03",
+     "detail": "Microplastics in human brain tissue",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "The broader claim is checkable against existing published work and its method critiques. The new study itself has no URL in the input and is unverified, so the post must cite the paper directly. Association only: there is no established causal brain harm in humans.",
@@ -1954,6 +1965,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "microplastics in human brain tissue",
     "new study finds microplastics in human brain tissue at higher concentrations than prior measurements"
    ],
    "title": "Is it real? 'There's a spoonful of plastic in your brain'",
@@ -2063,6 +2075,11 @@
      "date": "2026-11-11",
      "detail": "roundup",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-03",
+     "detail": "Walking pneumonia rising in school-age kids",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "The surge claim is unsourced. It needs CDC surveillance data (or state data) confirming a current rise, not a recap of the big 2024 wave. Drop it if the data isn't there.",
@@ -2072,7 +2089,8 @@
    "speed": "new",
    "status": "routed",
    "terms": [
-    "walking pneumonia mycoplasma surge in school age children distinct from flu rsv season"
+    "walking pneumonia mycoplasma surge in school age children distinct from flu rsv season",
+    "walking pneumonia rising in school age kids"
    ],
    "title": "Walking pneumonia is surging in school-age kids: how it differs from flu and RSV, and when to call the doctor",
    "why_now": "Surveillance reportedly shows a surge separate from the flu, RSV and norovirus items we've already run."
@@ -2235,6 +2253,87 @@
    ],
    "title": "Is it real? Cold plunging: which recovery and mood claims hold up, and which are marketing",
    "why_now": "January 'reset' content is about to flood feeds, and home plunge tubs are being sold as gifts. A receipts-based check fits the newsletter's 'is it real?' format right before the wave."
+  },
+  "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me": {
+   "angle": "Define an exercise snack, say what the pooled data found on mortality, and note how much is observational. Frame it as the low-effort alternative for people who quit January gym plans.",
+   "beat": "fitness / aging",
+   "confidence": "low",
+   "created": "2026-12-03",
+   "evidence": [
+    "https://www.ncbi.nlm.nih.gov/pubmed/"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "The meta-analysis isn't identified; the only source is the PubMed homepage. 'Exercise snacks' has been covered heavily since about 2022, so it needs a real new number to be worth even a roundup slot. Skip it if the paper can't be found.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "exercise snacks mortality risk meta analysis"
+   ],
+   "title": "'Exercise snacks' and lower death risk: what a new meta-analysis says about one-minute workouts before resolution season",
+   "why_now": "A new meta-analysis lands just ahead of New Year resolution season."
+  },
+  "2026-12-03-packaged-salad-greens-recalled-over-listeria-befor": {
+   "angle": "A short service item: brand, lot codes, states and the higher-risk groups (pregnant people, older adults, the immunocompromised). Note that Listeria symptoms can appear weeks later. No fear framing.",
+   "beat": "food safety",
+   "confidence": "medium",
+   "created": "2026-12-03",
+   "evidence": [
+    "https://www.fda.gov/safety/recalls"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Plausible, but thin as it arrived. The input names no brand, lot or illness count, and the only source is the general FDA recalls page. The roundup writer must find the specific FDA or company notice, and drop the item if it can't be confirmed.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "packaged salad greens listeria recall"
+   ],
+   "title": "Packaged salad greens recalled over Listeria before holiday gatherings: which bags, which states, and who's actually at risk",
+   "why_now": "The radar reports an active nationwide recall tied to illnesses this week, landing in time for Friday's roundup and ahead of holiday meals."
+  },
+  "2026-12-03-ultra-processed-food-ages-you-faster-what-the-new": {
+   "angle": "Name the biological-aging marker the study used. Explain what an epigenetic or biomarker 'age' is and isn't. Say plainly that an observational cohort shows association, not causation.",
+   "beat": "nutrition science",
+   "confidence": "low",
+   "created": "2026-12-03",
+   "evidence": [
+    "https://jamanetwork.com/"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "The study isn't identified. The only source is the jamanetwork.com homepage and fact_check is 'unverifiable'. The integrity flag notes coverage overstates certainty. The writer needs to locate the paper first. Related to the November 8 UPF-addiction TFM post but a different claim, so a quick item rather than another full post.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "ultra processed food biological aging study"
+   ],
+   "title": "'Ultra-processed food ages you faster': what the new study actually measured",
+   "why_now": "A newly published cohort study is getting wide, shallow coverage this week."
   }
  },
  "runs": [
@@ -2920,6 +3019,25 @@
     "tfm": 1
    },
    "watching": 2
+  },
+  {
+   "collected": {
+    "newsroom": 17,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1342,
+   "date": "2026-12-03",
+   "dropped": 0,
+   "due": 7,
+   "ideas": 3,
+   "model": "claude-opus-5-5",
+   "notes": "Every term today came from the newsroom radar. Each one points to a homepage rather than a specific document, and every fact_check is 'unverifiable', so confidence is capped and downstream writers must find primary sources first. Three of the seven are continuations of stories already covered: HRT labeling, microplastics in the brain and walking pneumonia. Measles resurgence goes on watch: SSPE and the New York death were already covered, and a generic 'outbreak growing' item needs a specific new number or milestone to earn a slot.",
+   "routes": {
+    "roundup": 3
+   },
+   "watching": 1
   }
  ],
  "terms": {
@@ -19272,6 +19390,25 @@
    "status": "pending",
    "term": "Exercise and Alzheimer's Risk: The Mechanism Scientists Just Discovered"
   },
+  "exercise snacks mortality risk meta analysis": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Exercise snacks & mortality risk meta-analysis"
+  },
   "exit polls": {
    "drop_reason": "off-beat",
    "first_seen": "2026-11-03",
@@ -20388,6 +20525,25 @@
    ],
    "status": "pending",
    "term": "FDA holds public meeting on testosterone use in menopausal women"
+  },
+  "fda hormone therapy hrt labeling review": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-10-31-fda-pulls-the-broad-black-box-warning-from-three-e",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 74,
+     "profile": "daily-pipeline",
+     "score": 78,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "FDA hormone therapy (HRT) labeling review"
   },
   "fda infant formula nutrition updates": {
    "drop_reason": null,
@@ -34939,6 +35095,25 @@
    "status": "kept",
    "term": "Measles death — New York State's first fatal case in 30 years"
   },
+  "measles multi state outbreak": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-03",
+   "idea": null,
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 82,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Measles multi-state outbreak"
+  },
   "measles outbreak in pennsylvania unvaccinated woman s death linked to complications": {
    "drop_reason": null,
    "first_seen": "2026-09-14",
@@ -36427,6 +36602,25 @@
    ],
    "status": "pending",
    "term": "Microplastics found in arterial plaques — cardiovascular risk implications"
+  },
+  "microplastics in human brain tissue": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-11-10-is-it-real-there-s-a-spoonful-of-plastic-in-your-b",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 72,
+     "profile": "daily-pipeline",
+     "score": 60,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Microplastics in human brain tissue"
   },
   "microsoft": {
    "drop_reason": "noise",
@@ -41799,6 +41993,25 @@
    ],
    "status": "dropped",
    "term": "pacers vs nets"
+  },
+  "packaged salad greens listeria recall": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-12-03-packaged-salad-greens-recalled-over-listeria-befor",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 60,
+     "profile": "daily-pipeline",
+     "score": 74,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Packaged salad greens Listeria recall"
   },
   "packers vs lions": {
    "drop_reason": "noise",
@@ -53393,6 +53606,25 @@
    "status": "pending",
    "term": "ulta 21 days of beauty fall 2026"
   },
+  "ultra processed food biological aging study": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-12-03-ultra-processed-food-ages-you-faster-what-the-new",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 65,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Ultra-processed food & biological aging study"
+  },
   "ultra processed food consumption and long term mortality 30 year bmj longitudinal cohort": {
    "drop_reason": null,
    "first_seen": "2026-08-05",
@@ -55314,6 +55546,25 @@
    ],
    "status": "kept",
    "term": "Walking pneumonia (Mycoplasma) surge in school-age children — distinct from flu/RSV season"
+  },
+  "walking pneumonia rising in school age kids": {
+   "drop_reason": null,
+   "first_seen": "2026-12-03",
+   "idea": "2026-11-11-walking-pneumonia-is-surging-in-school-age-kids-ho",
+   "judged_on": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "sightings": [
+    {
+     "date": "2026-12-03",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 55,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Walking pneumonia rising in school-age kids"
   },
   "walking speed volume linked to longevity": {
    "drop_reason": null,

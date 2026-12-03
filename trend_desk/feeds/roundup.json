@@ -1,45 +1,48 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
   {
-   "id": "2026-11-11-another-listeria-recall-this-time-deli-meat-right",
-   "title": "Another Listeria recall, this time deli meat, right before Thanksgiving: what to check and who's actually at risk",
-   "created": "2026-11-11",
-   "angle": "Short and useful: which products, how to check your fridge, and why Listeria matters mainly for pregnant people, people 65+ and the immunocompromised. Lead with absolute risk, not alarm.",
-   "why_now": "It's the third major recall in about a week, landing as people stock up for Thanksgiving.",
-   "is_it_real": "The input names no company, product or agency notice, and the fact check is unverifiable. The item only works once the FSIS or FDA recall notice is found. If it can't be confirmed, kill it.",
-   "evidence": [],
+   "id": "2026-12-03-packaged-salad-greens-recalled-over-listeria-befor",
+   "title": "Packaged salad greens recalled over Listeria before holiday gatherings: which bags, which states, and who's actually at risk",
+   "created": "2026-12-03",
+   "angle": "A short service item: brand, lot codes, states and the higher-risk groups (pregnant people, older adults, the immunocompromised). Note that Listeria symptoms can appear weeks later. No fear framing.",
+   "why_now": "The radar reports an active nationwide recall tied to illnesses this week, landing in time for Friday's roundup and ahead of holiday meals.",
+   "is_it_real": "Plausible, but thin as it arrived. The input names no brand, lot or illness count, and the only source is the general FDA recalls page. The roundup writer must find the specific FDA or company notice, and drop the item if it can't be confirmed.",
+   "evidence": [
+    "https://www.fda.gov/safety/recalls"
+   ],
    "terms": [
-    "Deli meat Listeria recall — 2nd death, multi-state expansion",
-    "Nationwide ready-to-eat deli meat recall expands amid Listeria outbreak; first death reported",
-    "Nationwide ready-to-eat deli meat recall — Listeria contamination, distinct from prior egg/spinach recalls",
-    "Nationwide ready-to-eat deli meat recall — Listeria outbreak expands"
+    "Packaged salad greens Listeria recall"
    ],
    "status": "routed"
   },
   {
-   "id": "2026-11-11-mouth-taping-for-sleep-is-back-on-your-feed-what-t",
-   "title": "Mouth taping for sleep is back on your feed: what the evidence actually shows, and who should never try it",
-   "created": "2026-11-11",
-   "angle": "A quick 'is it real' item: claimed benefits versus the lack of strong trial evidence, plus the real risk for people with undiagnosed sleep apnea.",
-   "why_now": "There's a viral resurgence on short video, and a sleep item fits the post-time-change season.",
-   "is_it_real": "The trend is long-running and was heavily covered in past cycles, which is why this isn't a pitch. This week's TFM slot already went to the UPF and microplastics posts. The AASM caution and 'no RCT' claims should be confirmed against current sources; the input has no URL.",
-   "evidence": [],
+   "id": "2026-12-03-ultra-processed-food-ages-you-faster-what-the-new",
+   "title": "'Ultra-processed food ages you faster': what the new study actually measured",
+   "created": "2026-12-03",
+   "angle": "Name the biological-aging marker the study used. Explain what an epigenetic or biomarker 'age' is and isn't. Say plainly that an observational cohort shows association, not causation.",
+   "why_now": "A newly published cohort study is getting wide, shallow coverage this week.",
+   "is_it_real": "The study isn't identified. The only source is the jamanetwork.com homepage and fact_check is 'unverifiable'. The integrity flag notes coverage overstates certainty. The writer needs to locate the paper first. Related to the November 8 UPF-addiction TFM post but a different claim, so a quick item rather than another full post.",
+   "evidence": [
+    "https://jamanetwork.com/"
+   ],
    "terms": [
-    "Mouth taping for sleep — viral trend lacks RCT evidence, AASM flags safety concerns"
+    "Ultra-processed food & biological aging study"
    ],
    "status": "routed"
   },
   {
-   "id": "2026-11-11-walking-pneumonia-is-surging-in-school-age-kids-ho",
-   "title": "Walking pneumonia is surging in school-age kids: how it differs from flu and RSV, and when to call the doctor",
-   "created": "2026-11-11",
-   "angle": "Parent-facing explainer: the lingering cough, the low fever, and why the usual first-line antibiotics may not work for Mycoplasma.",
-   "why_now": "Surveillance reportedly shows a surge separate from the flu, RSV and norovirus items we've already run.",
-   "is_it_real": "The surge claim is unsourced. It needs CDC surveillance data (or state data) confirming a current rise, not a recap of the big 2024 wave. Drop it if the data isn't there.",
-   "evidence": [],
+   "id": "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me",
+   "title": "'Exercise snacks' and lower death risk: what a new meta-analysis says about one-minute workouts before resolution season",
+   "created": "2026-12-03",
+   "angle": "Define an exercise snack, say what the pooled data found on mortality, and note how much is observational. Frame it as the low-effort alternative for people who quit January gym plans.",
+   "why_now": "A new meta-analysis lands just ahead of New Year resolution season.",
+   "is_it_real": "The meta-analysis isn't identified; the only source is the PubMed homepage. 'Exercise snacks' has been covered heavily since about 2022, so it needs a real new number to be worth even a roundup slot. Skip it if the paper can't be found.",
+   "evidence": [
+    "https://www.ncbi.nlm.nih.gov/pubmed/"
+   ],
    "terms": [
-    "Walking pneumonia (Mycoplasma) surge in school-age children — distinct from flu/RSV season"
+    "Exercise snacks & mortality risk meta-analysis"
    ],
    "status": "routed"
   }
