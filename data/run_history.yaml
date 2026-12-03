@@ -3,6 +3,42 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-03'
+  niche: health and wellness
+  signals_reviewed: 126
+  topics_retained: 7
+  topics_rejected: 5
+  p1_count: 3
+  p2_count: 2
+  p3_count: 2
+  p4_count: 0
+  p5_count: 0
+  integrity_flags: 4
+  top_topic: Measles multi-state outbreak
+  key_themes:
+  - Measles multi-state outbreak
+  - FDA hormone therapy (HRT) labeling review
+  - Packaged salad greens Listeria recall
+  - Ultra-processed food & biological aging study
+  - Microplastics in human brain tissue
+  - Exercise snacks & mortality risk meta-analysis
+  - Walking pneumonia rising in school-age kids
+  tools_used:
+  - web_search
+  tools_unavailable:
+  - COMPOSIO_SEARCH_TRENDS
+  - SERPAPI_TRENDS_SEARCH
+  - SERPAPI_NEWS_SEARCH
+  - SERPAPI_SEARCH
+  - ExaSearch
+  - Reddit_live
+  - Twitter/X_live
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-03.html
+  estimated_cost_usd: 0.5311
+  notes: No live SerpAPI/Google Trends data injected; all scores reconstructed per failure-mode protocol
+    with confidence capped accordingly. site_url not configured — competitor-list fallback used. Respiratory-illness
+    theme recurring 2 consecutive days; retained sub-angles (measles, walking pneumonia) are distinct
+    pathogens. Restore live tool connectivity for tomorrow's run.
 - run_date: '2026-12-02'
   niche: health and wellness
   signals_reviewed: 12
