@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
+  {
+   "id": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
+   "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
+   "created": "2026-12-04",
+   "angle": "A short, useful item that reads the actual FluView numbers. It covers which strain is dominant, what pediatric hospitalization data shows so far, and what H3N2 seasons have historically meant for vaccine effectiveness. Without hype about a 'bad season.'",
+   "why_now": "Early December is when the season's shape becomes visible, and the holidays are a natural moment to remind readers it is not too late to get vaccinated.",
+   "is_it_real": "Plausible and timely, but unconfirmed. The input cites only the generic FluView landing page, and the fact check is marked unverifiable. The H3N2 dominance and pediatric severity claims must be pulled directly from the current weekly report before the item is written. Do not extrapolate beyond what CDC published.",
+   "evidence": [
+    "https://www.cdc.gov/flu/weekly"
+   ],
+   "terms": [
+    "CDC flu season severity update (H3N2 dominant)"
+   ],
+   "status": "routed"
+  },
+  {
+   "id": "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me",
+   "title": "'Exercise snacks' and lower death risk: what a new meta-analysis says about one-minute workouts before resolution season",
+   "created": "2026-12-03",
+   "angle": "Define an exercise snack, say what the pooled data found on mortality, and note how much is observational. Frame it as the low-effort alternative for people who quit January gym plans.",
+   "why_now": "A new meta-analysis lands just ahead of New Year resolution season.",
+   "is_it_real": "The meta-analysis isn't identified; the only source is the PubMed homepage. 'Exercise snacks' has been covered heavily since about 2022, so it needs a real new number to be worth even a roundup slot. Skip it if the paper can't be found.",
+   "evidence": [
+    "https://www.ncbi.nlm.nih.gov/pubmed/"
+   ],
+   "terms": [
+    "Exercise snacks & mortality risk meta-analysis"
+   ],
+   "status": "routed"
+  },
   {
    "id": "2026-12-03-packaged-salad-greens-recalled-over-listeria-befor",
    "title": "Packaged salad greens recalled over Listeria before holiday gatherings: which bags, which states, and who's actually at risk",
@@ -28,21 +58,6 @@
    ],
    "terms": [
     "Ultra-processed food & biological aging study"
-   ],
-   "status": "routed"
-  },
-  {
-   "id": "2026-12-03-exercise-snacks-and-lower-death-risk-what-a-new-me",
-   "title": "'Exercise snacks' and lower death risk: what a new meta-analysis says about one-minute workouts before resolution season",
-   "created": "2026-12-03",
-   "angle": "Define an exercise snack, say what the pooled data found on mortality, and note how much is observational. Frame it as the low-effort alternative for people who quit January gym plans.",
-   "why_now": "A new meta-analysis lands just ahead of New Year resolution season.",
-   "is_it_real": "The meta-analysis isn't identified; the only source is the PubMed homepage. 'Exercise snacks' has been covered heavily since about 2022, so it needs a real new number to be worth even a roundup slot. Skip it if the paper can't be found.",
-   "evidence": [
-    "https://www.ncbi.nlm.nih.gov/pubmed/"
-   ],
-   "terms": [
-    "Exercise snacks & mortality risk meta-analysis"
    ],
    "status": "routed"
   }

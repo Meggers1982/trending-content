@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-04",
+ "ideas": [
+  {
+   "id": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
+   "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
+   "created": "2026-12-04",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "A short, useful item that reads the actual FluView numbers. It covers which strain is dominant, what pediatric hospitalization data shows so far, and what H3N2 seasons have historically meant for vaccine effectiveness. Without hype about a 'bad season.'",
+   "why_now": "Early December is when the season's shape becomes visible, and the holidays are a natural moment to remind readers it is not too late to get vaccinated.",
+   "is_it_real": "Plausible and timely, but unconfirmed. The input cites only the generic FluView landing page, and the fact check is marked unverifiable. The H3N2 dominance and pediatric severity claims must be pulled directly from the current weekly report before the item is written. Do not extrapolate beyond what CDC published.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.cdc.gov/flu/weekly"
+   ],
+   "terms": [
+    "cdc flu season severity update h3n2 dominant"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "CDC flu season severity update (H3N2 dominant)",
+     "speed": "new",
+     "first_seen": "2026-12-04",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-04",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 70,
+       "opportunity": 60
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 3,
+ "watching": 1,
+ "notes": "x",
+ "cost_usd": 0.1056
+}

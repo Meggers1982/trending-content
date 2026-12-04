@@ -98,6 +98,11 @@
      "date": "2026-11-08",
      "detail": "FDA moves against compounded semaglutide over safety concerns",
      "event": "new-signal"
+    },
+    {
+     "date": "2026-12-04",
+     "detail": "FDA warning on compounded GLP-1 contamination",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "Recall reported by multiple outlets, but the input only gives outlet homepages, not the notice itself. The newsroom flags that it is unconfirmed whether this is one manufacturer or class-wide. Verify the FDA notice, the compounder's name and the lot scope before pitching.",
@@ -109,6 +114,7 @@
    "terms": [
     "compounded glp 1 nationwide recall",
     "fda moves against compounded semaglutide over safety concerns",
+    "fda warning on compounded glp 1 contamination",
     "glp 1 tirzepatide injection recall sterility concerns"
    ],
    "title": "Compounded tirzepatide recalled over sterility concerns: what the compounded GLP-1 market still isn't telling patients",
@@ -2334,6 +2340,33 @@
    ],
    "title": "'Ultra-processed food ages you faster': what the new study actually measured",
    "why_now": "A newly published cohort study is getting wide, shallow coverage this week."
+  },
+  "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest": {
+   "angle": "A short, useful item that reads the actual FluView numbers. It covers which strain is dominant, what pediatric hospitalization data shows so far, and what H3N2 seasons have historically meant for vaccine effectiveness. Without hype about a 'bad season.'",
+   "beat": "public health",
+   "confidence": "medium",
+   "created": "2026-12-04",
+   "evidence": [
+    "https://www.cdc.gov/flu/weekly"
+   ],
+   "history": [
+    {
+     "date": "2026-12-04",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Plausible and timely, but unconfirmed. The input cites only the generic FluView landing page, and the fact check is marked unverifiable. The H3N2 dominance and pediatric severity claims must be pulled directly from the current weekly report before the item is written. Do not extrapolate beyond what CDC published.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "cdc flu season severity update h3n2 dominant"
+   ],
+   "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
+   "why_now": "Early December is when the season's shape becomes visible, and the holidays are a natural moment to remind readers it is not too late to get vaccinated."
   }
  },
  "runs": [
@@ -3036,6 +3069,25 @@
    "notes": "Every term today came from the newsroom radar. Each one points to a homepage rather than a specific document, and every fact_check is 'unverifiable', so confidence is capped and downstream writers must find primary sources first. Three of the seven are continuations of stories already covered: HRT labeling, microplastics in the brain and walking pneumonia. Measles resurgence goes on watch: SSPE and the New York death were already covered, and a generic 'outbreak growing' item needs a specific new number or milestone to earn a slot.",
    "routes": {
     "roundup": 3
+   },
+   "watching": 1
+  },
+  {
+   "collected": {
+    "newsroom": 19,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1056,
+   "date": "2026-12-04",
+   "dropped": 3,
+   "due": 6,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "x",
+   "routes": {
+    "roundup": 1
    },
    "watching": 1
   }
@@ -10501,6 +10553,25 @@
    "status": "kept",
    "term": "CDC flags top antibiotic-resistant 'superbug' threats"
   },
+  "cdc flu season severity update h3n2 dominant": {
+   "drop_reason": null,
+   "first_seen": "2026-12-04",
+   "idea": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 60,
+     "profile": "daily-pipeline",
+     "score": 70,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "CDC flu season severity update (H3N2 dominant)"
+  },
   "cdc flu surveillance shows early high severity season": {
    "drop_reason": "watch",
    "first_seen": "2026-11-06",
@@ -13468,6 +13539,25 @@
    ],
    "status": "pending",
    "term": "create wellness creatine gummies"
+  },
+  "creatine for brain health in aging adults": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-04",
+   "idea": null,
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 58,
+     "profile": "daily-pipeline",
+     "score": 55,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Creatine for brain health in aging adults"
   },
   "creatine supplementation for women new rct in postmenopausal women": {
    "drop_reason": null,
@@ -17809,6 +17899,25 @@
    "status": "dropped",
    "term": "early november mountain snow risk"
   },
+  "early onset colorectal cancer linked to processed meat": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-04",
+   "idea": null,
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 64,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Early-onset colorectal cancer linked to processed meat"
+  },
   "earthly wellness": {
    "drop_reason": null,
    "first_seen": "2026-09-16",
@@ -21282,6 +21391,25 @@
    "status": "pending",
    "term": "FDA upgrades Vitruvias Therapeutics thyroid tablet recall to Class I (highest risk)"
   },
+  "fda warning on compounded glp 1 contamination": {
+   "drop_reason": null,
+   "first_seen": "2026-12-04",
+   "idea": "2026-10-25-compounded-tirzepatide-recalled-over-sterility-con",
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 68,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "FDA warning on compounded GLP-1 contamination"
+  },
   "fda warns consumers after counterfeit semaglutide tirzepatide vials test positive for contamination": {
    "drop_reason": null,
    "first_seen": "2026-11-10",
@@ -24405,6 +24533,25 @@
    ],
    "status": "kept",
    "term": "H5N5 avian influenza — fourth suspected U.S. case under investigation, CDC issues updated occupational guidance"
+  },
+  "h5n5 avian influenza human case cluster": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-04",
+   "idea": null,
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 72,
+     "profile": "daily-pipeline",
+     "score": 82,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "H5N5 avian influenza human case cluster"
   },
   "h5n5 avian influenza second confirmed u s human case cdc updates risk assessment": {
    "drop_reason": null,
@@ -35113,6 +35260,25 @@
    ],
    "status": "held",
    "term": "Measles multi-state outbreak"
+  },
+  "measles outbreak expands to new exposure site": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-04",
+   "idea": null,
+   "judged_on": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "sightings": [
+    {
+     "date": "2026-12-04",
+     "opportunity": 65,
+     "profile": "daily-pipeline",
+     "score": 75,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Measles outbreak expands to new exposure site"
   },
   "measles outbreak in pennsylvania unvaccinated woman s death linked to complications": {
    "drop_reason": null,
