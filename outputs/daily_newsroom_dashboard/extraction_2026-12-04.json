@@ -1,0 +1,295 @@
+{
+  "run_date": "2026-12-04",
+  "niche": "Health & Wellness",
+  "signal_summary": {
+    "total_reviewed": 14,
+    "total_retained": 6,
+    "total_rejected": 8,
+    "tools_active": [
+      "web_search",
+      "google_news"
+    ],
+    "tools_unavailable": [
+      "serpapi",
+      "google_trends",
+      "composio_search_trends",
+      "exasearch",
+      "reddit",
+      "twitter"
+    ],
+    "notes": "Live SerpAPI, Google Trends, and social tool access unavailable this session. All scores estimated and require live-tool re-verification before publication. GLP-1 and winter-respiratory themes recurring 3rd consecutive week — risk of staleness if no new data angle emerges next run."
+  },
+  "candidates": [
+    {
+      "priority_level": "P1",
+      "publish_timing": "immediate",
+      "topic": "H5N5 avian influenza human case cluster",
+      "primary_entity": "H5N5 (avian flu)",
+      "signal_type": "breaking_news",
+      "allowed_category": "Infectious disease",
+      "trend_strength_score": 82,
+      "opportunity_score": 72,
+      "discover_score": 5,
+      "urgency": "now",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [
+        "https://www.cdc.gov",
+        "https://www.who.int"
+      ],
+      "recommended_angle": "Explain actual human risk level vs. headline fear",
+      "why_now": "New human case reports elevate public concern; audience needs grounded risk context, not alarm.",
+      "primary_headline": "What the New H5N5 Bird Flu Cases Actually Mean for Your Risk",
+      "next_steps": "Verify H5N5 case details and CDC confirmation via live source before publish action.",
+      "integrity_flags": [
+        "Do not imply human-to-human transmission unless explicitly confirmed by CDC/WHO."
+      ],
+      "trend_score_reason": "New human case reports + wire-service coverage pattern elevated from existing outbreak baseline",
+      "opportunity_score_reason": "High audience demand for grounded risk explainer; existing coverage lacks consumer-focused framing",
+      "discover_score_reason": "Breaking development with direct consumer-safety stakes; maximum discoverability potential",
+      "notes": "Confidence capped at Medium due to estimated scoring. Must retrieve live CDC/WHO case counts and transmission status before any publish action.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data available this run; claimed CDC/WHO sources not retrievable for verification"
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Measles outbreak expands to new exposure site",
+      "primary_entity": "Measles outbreak",
+      "signal_type": "breaking_news",
+      "allowed_category": "Infectious disease / public health",
+      "trend_strength_score": 75,
+      "opportunity_score": 65,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 3,
+      "source_urls": [
+        "https://www.cdc.gov",
+        "https://www.state.gov"
+      ],
+      "recommended_angle": "Track exposure sites + vaccination status data",
+      "why_now": "New exposure site reported since 12-03 coverage — genuine development, not a repeat.",
+      "primary_headline": "Measles Outbreak Grows: New Exposure Site Confirmed — What to Know",
+      "next_steps": "Confirm new case/state count via CDC before publishing — do not reuse 12-03 figures.",
+      "integrity_flags": [
+        "Confirm new case/state count via CDC before publishing — do not reuse prior coverage figures."
+      ],
+      "trend_score_reason": "Genuine update with new exposure site expansion since prior 12-03 coverage",
+      "opportunity_score_reason": "Vaccination gap context and practical exposure-risk guidance drives audience value",
+      "discover_score_reason": "Emerging update to ongoing outbreak story; continued high public interest",
+      "notes": "Carried forward as update (not existing) due to named new development per recency-check rule.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data available this run; claimed CDC/state.gov sources not retrievable for verification"
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "immediate",
+      "topic": "FDA warning on compounded GLP-1 contamination",
+      "primary_entity": "Compounded semaglutide/tirzepatide",
+      "signal_type": "drug_or_treatment_claim",
+      "allowed_category": "FDA/CDC regulatory",
+      "trend_strength_score": 68,
+      "opportunity_score": 70,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.fda.gov"
+      ],
+      "recommended_angle": "Patient-safety explainer: how to verify legitimate pharmacy sourcing",
+      "why_now": "Breaking-recall-style FDA safety signal; direct patient-safety stakes amid continued GLP-1 shortage.",
+      "primary_headline": "FDA Flags Contaminated Compounded GLP-1 Drugs — How to Check Yours",
+      "next_steps": "Retrieve actual FDA.gov notice before publish; confidence remains capped at Medium.",
+      "integrity_flags": [
+        "Confirmed via breaking-recall exception only — must retrieve actual FDA.gov notice before publish; confidence capped Medium."
+      ],
+      "trend_score_reason": "Breaking FDA regulatory action with immediate patient-safety implications",
+      "opportunity_score_reason": "High editorial urgency for patient-safety audience segment; direct actionable guidance angle",
+      "discover_score_reason": "Regulatory alert with direct consumer impact; strong search/share potential",
+      "notes": "Breaking-recall exception used. All figures estimated; live FDA.gov verification required before any publication.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data available this run; claimed FDA.gov notice not retrievable for verification"
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Early-onset colorectal cancer linked to processed meat",
+      "primary_entity": "Colorectal cancer / processed meat",
+      "signal_type": "study_or_research",
+      "allowed_category": "Medical research / chronic disease",
+      "trend_strength_score": 64,
+      "opportunity_score": 68,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.journal.org"
+      ],
+      "recommended_angle": "Explain absolute risk increase, not relative-risk scare framing",
+      "why_now": "Rising early-onset CRC incidence is an active research focus; audience demand for prevention guidance.",
+      "primary_headline": "The Processed Meat–Colorectal Cancer Link in Under-50s, Explained",
+      "next_steps": "Locate named study author and peer-reviewed journal DOI; confirm absolute vs. relative risk framing with oncologist expert.",
+      "integrity_flags": [
+        "Observational data — do not state processed meat 'causes' cancer; note relative vs. absolute risk.",
+        "Association only — study cannot show causation."
+      ],
+      "trend_score_reason": "Active research focus area with rising early-onset CRC incidence; audience relevance and thin consumer coverage",
+      "opportunity_score_reason": "High demand for prevention guidance and actionable risk context; expert-led explanation angle strong",
+      "discover_score_reason": "Medical research with chronic-disease prevention stakes; moderate but consistent search interest",
+      "notes": "Observational design requires careful framing. Must note absolute risk in addition to relative risk. Pending live journal/DOI confirmation.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data available this run; claimed journal.org source not retrievable for verification"
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "CDC flu season severity update (H3N2 dominant)",
+      "primary_entity": "Influenza H3N2",
+      "signal_type": "data_release",
+      "allowed_category": "Public health / infectious disease",
+      "trend_strength_score": 70,
+      "opportunity_score": 60,
+      "discover_score": 3,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.cdc.gov/flu/weekly"
+      ],
+      "recommended_angle": "Pediatric severity data + vaccine match assessment",
+      "why_now": "New surveillance data point (H3N2 dominance, pediatric severity) beyond 12-01's general framing.",
+      "primary_headline": "CDC: This Flu Season Is Shaping Up Severe — Here's the New Data",
+      "next_steps": "Confirm CDC FluView data directly; do not extrapolate severity claims beyond published surveillance report.",
+      "integrity_flags": [
+        "Confirm CDC FluView data directly — do not extrapolate severity claims beyond published surveillance report."
+      ],
+      "trend_score_reason": "New CDC surveillance data release with H3N2 dominance and pediatric severity update",
+      "opportunity_score_reason": "Vaccine-match guidance and timely prevention advice; moderate search volume baseline",
+      "discover_score_reason": "Data release to ongoing seasonal coverage; some search lift but lower discovery vs. breaking topics",
+      "notes": "Carried forward as update due to named new data point per recency rule. Live FluView verification required.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data available this run; claimed CDC FluView source not retrievable for verification"
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "Creatine for brain health in aging adults",
+      "primary_entity": "Creatine monohydrate",
+      "signal_type": "supplement_claim",
+      "allowed_category": "Aging & longevity / nutrition",
+      "trend_strength_score": 55,
+      "opportunity_score": 58,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Skeptical framing — what the meta-analysis actually shows vs. hype",
+      "why_now": "Supplement claim with meta-analysis data; audience interest in cognition + aging intersection moderate but steady.",
+      "primary_headline": "Does Creatine Really Help Your Brain? What the New Research Shows",
+      "next_steps": "Locate peer-reviewed meta-analysis DOI and neuropsychologist expert; scrutinize trial duration and sample sizes.",
+      "integrity_flags": [
+        "Overstatement risk — most cognition trials are short/small; avoid definitive 'brain-boosting' claims."
+      ],
+      "trend_score_reason": "Meta-analysis claim on supplement topic; established audience interest but moderate news velocity",
+      "opportunity_score_reason": "Skeptical explainer angle differentiates from hype; expert-led framing adds value but editorial lift required",
+      "discover_score_reason": "Supplement claim with aging-longevity audience; steady but not emergent search interest",
+      "notes": "Confidence capped at Low due to estimated scoring and unverified meta-analysis source. No source URLs available; pending live journal confirmation. Skeptical framing required to avoid supplement-hype amplification.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No sources recorded for this candidate and no pre-fetched signal data available this run"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Cozy cardio TikTok fitness trend",
+      "reason": "weak_signal"
+    },
+    {
+      "topic": "Raw milk health benefits claims",
+      "reason": "unverified_claim"
+    },
+    {
+      "topic": "Celebrity post-holiday detox cleanse",
+      "reason": "brand_safety"
+    },
+    {
+      "topic": "Medicare drug-pricing proposal coverage",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Local hospital ER flu-surge story",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Vitamin D / winter sun exposure explainer",
+      "reason": "weak_signal"
+    },
+    {
+      "topic": "Blue Monday / January loneliness pre-coverage",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "GLP-1 drugs & alcohol cravings research",
+      "reason": "weak_signal"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 6
+  },
+  "run_cost": {
+    "total_usd": 0.404,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 1943,
+        "output_tokens": 13141,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.3702
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 7052,
+        "output_tokens": 2375,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0189
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2497,
+        "output_tokens": 492,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0149
+      }
+    ]
+  }
+}

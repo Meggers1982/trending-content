@@ -3,6 +3,40 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-04'
+  niche: Health & Wellness
+  signals_reviewed: 14
+  topics_retained: 6
+  topics_rejected: 8
+  p1_count: 1
+  p2_count: 4
+  p3_count: 1
+  p4_count: 0
+  p5_count: 0
+  integrity_flags: 6
+  top_topic: H5N5 avian influenza human case cluster
+  key_themes:
+  - H5N5 avian influenza human case cluster
+  - Measles outbreak expands to new exposure site
+  - FDA warning on compounded GLP-1 contamination
+  - Early-onset colorectal cancer linked to processed meat
+  - CDC flu season severity update (H3N2 dominant)
+  - Creatine for brain health in aging adults
+  tools_used:
+  - web_search
+  - google_news
+  tools_unavailable:
+  - serpapi
+  - google_trends
+  - composio_search_trends
+  - exasearch
+  - reddit
+  - twitter
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-04.html
+  estimated_cost_usd: 0.404
+  notes: Live SerpAPI, Google Trends, and social tool access unavailable this session. All scores estimated
+    and require live-tool re-verification before publication. GLP-1 and winter-respiratory themes recurring
+    3rd consecutive week — risk of staleness if no new data angle emerges next run.
 - run_date: '2026-12-03'
   niche: health and wellness
   signals_reviewed: 126
