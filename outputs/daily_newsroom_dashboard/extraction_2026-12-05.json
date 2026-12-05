@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-12-05",
+  "niche": "Health & Wellness",
+  "signal_summary": {
+    "total_reviewed": 0,
+    "total_retained": 0,
+    "total_rejected": 0,
+    "tools_active": [],
+    "tools_unavailable": [
+      "SERPAPI_NEWS_SEARCH",
+      "SERPAPI_SEARCH",
+      "COMPOSIO_SEARCH_TRENDS",
+      "SERPAPI_TRENDS_SEARCH",
+      "ExaSearch",
+      "BrowserNavigate",
+      "WebFetch",
+      "google_sheets",
+      "youtube_api"
+    ],
+    "notes": "Run blocked at Signal Collection — no live Google Trends, Google News Radar, or SerpAPI pre-fetch data available in-session, and no tool-calling capability to fetch live signals. Zero candidates generated intentionally to avoid fabrication. Recommend: (1) re-run inside automation harness with live pre-fetch, (2) supply raw headlines/URLs for manual triage, or (3) confirm tool connections. Recurring themes noted: Measles outbreak (watch for staleness day 3), GLP-1/compounded contamination (risk of re-angling), Winter respiratory viruses (evolving beat)."
+  },
+  "candidates": [],
+  "rejected": [],
+  "run_cost": {
+    "total_usd": 0.2737,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2102,
+        "output_tokens": 6288,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.2679
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 4441,
+        "output_tokens": 263,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0058
+      }
+    ]
+  }
+}
