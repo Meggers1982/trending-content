@@ -1,0 +1,203 @@
+{
+  "run_date": "2026-12-06",
+  "niche": "health and wellness",
+  "signal_summary": {
+    "total_reviewed": 27,
+    "total_retained": 2,
+    "total_rejected": 20,
+    "tools_active": [],
+    "tools_unavailable": [
+      "serpapi",
+      "google_trends",
+      "google_news_radar",
+      "exasearch",
+      "reddit",
+      "social_search",
+      "competitor_scrape"
+    ],
+    "notes": "No live SerpAPI/Google Trends/Google News Radar data injected. All trend_strength and opportunity scores are ESTIMATED from seasonal patterns, not live-verified. Confidence capped at Low. Five fast-moving clusters (measles, H5N5, GLP-1 contamination, Listeria) held at Monitor/P5 pending live primary-source retrieval; not scored per 02b gate protocol."
+  },
+  "candidates": [
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "Vitamin D and winter immune function — what the evidence actually shows",
+      "primary_entity": "Vitamin D",
+      "signal_type": "evergreen_with_fresh_angle",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 52,
+      "opportunity_score": 61,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 1,
+      "source_urls": [
+        "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+      ],
+      "recommended_angle": "Skeptical evidence review — separates genuine immune-support data from supplement-marketing hype, with observational-vs-RCT distinction.",
+      "why_now": "Seasonal December search pattern (estimated, not live-confirmed); differentiated from already-covered magnesium/creatine pieces by nutrient and by explicitly mythbusting framing.",
+      "primary_headline": "Does Vitamin D Actually Prevent Winter Colds? Here's What the Research Shows",
+      "next_steps": "Confirm live search velocity via Google Trends before scheduling; pull 1–2 additional peer-reviewed sources (BMJ/Cochrane) to raise confidence above Low.",
+      "integrity_flags": [
+        "Do not present vitamin D supplementation as a proven preventive measure against respiratory infection — evidence is mixed/population-dependent (deficient vs. sufficient individuals).",
+        "Distinguish observational deficiency-disease correlation from RCT supplementation outcomes."
+      ],
+      "trend_score_reason": "Estimated seasonal December search recurrence; no live Trends confirmation this run.",
+      "opportunity_score_reason": "Evergreen nutrition angle with potential SERP-gap vs. supplement-marketing content; confidence low without live verification.",
+      "discover_score_reason": "Moderate discover potential — common winter question with differentiated evidence-first framing, but no live cross-channel confirmation.",
+      "notes": "Confidence capped Low — estimated-mode run, no live SERP-gap or Trends confirmation. URL unverified — confirm before publish.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data was collected this run; the NIH ODS factsheet is only a claimed source, not independently verified content, so the specific research claims cannot be checked."
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "The holiday weight gain myth — what research actually shows about seasonal weight change",
+      "primary_entity": "Holiday weight gain",
+      "signal_type": "evergreen_with_fresh_angle",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 50,
+      "opportunity_score": 58,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "Myth-check: the widely cited '5–10 lb holiday weight gain' figure is not well-supported — most studies show closer to 1 lb average, with higher variance in at-risk groups.",
+      "why_now": "Distinct from already-run GLP-1-holiday-eating piece (drug-user focus) and resolutions piece (Feb framing) — targets the pre-holiday myth itself.",
+      "primary_headline": "You Probably Won't Gain 10 Pounds This Holiday Season — Here's the Actual Data",
+      "next_steps": "Source 2–3 peer-reviewed weight-change studies (e.g., NEJM holiday weight gain research) with DOI links before brief is finalized; confirm against competitor coverage (Healthline/Everyday Health) for SERP-gap sizing.",
+      "integrity_flags": [
+        "Average population data can mask meaningful variance — note that individuals already managing obesity or disordered eating patterns may see larger gains; do not flatten to 'nobody needs to worry.'"
+      ],
+      "trend_score_reason": "Estimated seasonal pre-holiday search pattern; no live Trends data to verify velocity.",
+      "opportunity_score_reason": "Mythbusting angle with SERP-gap potential against diet-industry content; needs live confirmation.",
+      "discover_score_reason": "Moderate discover potential — common holiday question with contrarian data frame, but unverified without live cross-channel signal.",
+      "notes": "Confidence capped Low — no live source validation performed this run. No sources confirmed without live retrieval.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data was collected this run and no sources were recorded for this candidate, so the '1 lb average' and '5-10 lb myth' claims cannot be checked against any evidence."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Early-onset colorectal cancer / processed meat correlation",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "UPF-aging research",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Microplastics in brain",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Exercise snacks mortality",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Creatine brain health",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "CDC flu severity update",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Walking pneumonia seasonal trends",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Winter respiratory virus season guidance",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "RSV vaccine guidance",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Cold plunging wellness trend",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "GLP-1 holiday eating advice",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Holiday stress and gut-brain axis",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "New Year resolutions health angle",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Magnesium glycinate supplementation",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Seasonal Affective Disorder (SAD)",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Dry January lead-up",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Holiday gathering food safety",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "FDA HRT labeling review",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Year-end FSA/HSA use-it-or-lose-it deadline",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Holiday travel illness exposure (airports/cruise norovirus)",
+      "reason": "weak_signal"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 2
+  },
+  "run_cost": {
+    "total_usd": 0.4762,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2102,
+        "output_tokens": 18297,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.448
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 7687,
+        "output_tokens": 1409,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0147
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 1738,
+        "output_tokens": 551,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0135
+      }
+    ]
+  }
+}
