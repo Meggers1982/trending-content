@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "id": "2026-12-06-is-the-5-to-10-pounds-over-the-holidays-thing-real",
+   "title": "Is the '5 to 10 pounds over the holidays' thing real? What the research says about seasonal weight gain",
+   "created": "2026-12-06",
+   "angle": "A short myth-check before the eating season. The often-repeated 5 to 10 lb holiday gain appears to overstate what studies find, which is reportedly closer to about a pound on average. The catch is that the gain may not come off, and averages can hide much larger swings in some people. Keep it non-alarmist and avoid diet-culture framing.",
+   "why_now": "First week of December, the peak of holiday-eating coverage. It is a fast, useful Friday item. Two body-focused 'is it real?' newsletter posts (Nov 30 alcohol, Dec 2 cold plunge) already fill the near-term Wednesday slots.",
+   "is_it_real": "This is not a rising search trend. It is a newsroom-generated seasonal topic with no live search data and no sources attached, and the fact check is marked unverifiable. The claim that studies show about 1 lb on average needs to be confirmed against the primary studies before writing; no study is named in the input. The item should also follow the integrity flag: average gains can mask larger gains in people managing obesity or disordered eating.",
+   "evidence": [],
+   "terms": [
+    "The holiday weight gain myth — what research actually shows about seasonal weight change"
+   ],
+   "status": "routed"
+  },
   {
    "id": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
    "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
