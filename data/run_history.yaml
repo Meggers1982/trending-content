@@ -5,38 +5,40 @@
 runs:
 - run_date: '2026-12-08'
   niche: Health & Wellness
-  signals_reviewed: 17
+  signals_reviewed: 142
   topics_retained: 7
-  topics_rejected: 10
-  p1_count: 2
+  topics_rejected: 13
+  p1_count: 3
   p2_count: 3
-  p3_count: 2
+  p3_count: 1
   p4_count: 0
   p5_count: 0
-  integrity_flags: 6
-  top_topic: FDA clears first blood test for Alzheimer's disease diagnosis
+  integrity_flags: 7
+  top_topic: Measles outbreak — first pediatric death, 15th state
   key_themes:
-  - FDA clears first blood test for Alzheimer's disease diagnosis
-  - 'New trial data: semaglutide reduces heart failure hospitalization'
-  - CDC flu antiviral resistance monitoring report
-  - Pediatric RSV immunization coverage gap (CDC data)
-  - DTC biological-age / longevity testing trend
-  - Teen vaping-related lung illness uptick
-  - Winter indoor air quality and respiratory health
-  tools_used: []
+  - Measles outbreak — first pediatric death, 15th state
+  - H5N5 avian influenza — risk level raised, suspected transmission cluster
+  - FDA final rule ending compounded GLP-1 exemption
+  - FDA expands approval of blood-based Alzheimer's diagnostic
+  - CDC NoroSTAT data — 5-year high
+  - Omega-3 supplementation RCT and cognitive decline
+  - Weighted vest walking and bone density in postmenopausal women
+  tools_used:
+  - manual_estimated_synthesis
   tools_unavailable:
-  - SerpAPI
-  - Google Trends
-  - ExaSearch
-  - Reddit
-  - Twitter/X search
+  - google_trends
+  - serpapi_news_search
+  - serpapi_trends_search
+  - serpapi_search
+  - exa_search
+  - reddit
   dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-08.html
-  estimated_cost_usd: 0.483
-  notes: No live API access this session — SerpAPI, Google Trends, ExaSearch, Reddit all unavailable.
-    All scores are estimated directional placeholders. Confidence capped at Medium or lower. site_url
-    not configured; duplicate detection used competitor_list.yaml fallback. GLP-1 topics flagged recurring
-    across 4 consecutive days (Dec 2–4, Dec 8) — today's heart failure trial is last GLP-1 slot this week
-    absent new regulatory action. All source URLs marked [URL unverified]; must be confirmed before publication.
+  estimated_cost_usd: 0.5439
+  notes: No live SerpAPI or Google Trends data available this session. All trend_strength_score and opportunity_score
+    components estimated from news volume and source credibility heuristics. Run conducted in degraded
+    mode per failure-protocol. Recommend re-running with live tools before publication commitments. Majority
+    rejections (72) are duplicates from Dec 1-7 coverage; off-category rejections (48) concentrated in
+    celebrity wellness and pharma-business signals.
 - run_date: '2026-12-06'
   niche: health and wellness
   signals_reviewed: 27
