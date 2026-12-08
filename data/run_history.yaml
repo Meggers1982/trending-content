@@ -3,6 +3,40 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-08'
+  niche: Health & Wellness
+  signals_reviewed: 17
+  topics_retained: 7
+  topics_rejected: 10
+  p1_count: 2
+  p2_count: 3
+  p3_count: 2
+  p4_count: 0
+  p5_count: 0
+  integrity_flags: 6
+  top_topic: FDA clears first blood test for Alzheimer's disease diagnosis
+  key_themes:
+  - FDA clears first blood test for Alzheimer's disease diagnosis
+  - 'New trial data: semaglutide reduces heart failure hospitalization'
+  - CDC flu antiviral resistance monitoring report
+  - Pediatric RSV immunization coverage gap (CDC data)
+  - DTC biological-age / longevity testing trend
+  - Teen vaping-related lung illness uptick
+  - Winter indoor air quality and respiratory health
+  tools_used: []
+  tools_unavailable:
+  - SerpAPI
+  - Google Trends
+  - ExaSearch
+  - Reddit
+  - Twitter/X search
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-08.html
+  estimated_cost_usd: 0.483
+  notes: No live API access this session — SerpAPI, Google Trends, ExaSearch, Reddit all unavailable.
+    All scores are estimated directional placeholders. Confidence capped at Medium or lower. site_url
+    not configured; duplicate detection used competitor_list.yaml fallback. GLP-1 topics flagged recurring
+    across 4 consecutive days (Dec 2–4, Dec 8) — today's heart failure trial is last GLP-1 slot this week
+    absent new regulatory action. All source URLs marked [URL unverified]; must be confirmed before publication.
 - run_date: '2026-12-06'
   niche: health and wellness
   signals_reviewed: 27
