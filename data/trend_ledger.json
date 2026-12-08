@@ -3148,6 +3148,23 @@
     "roundup": 1
    },
    "watching": 0
+  },
+  {
+   "collected": {
+    "newsroom": 9,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1037,
+   "date": "2026-12-07",
+   "dropped": 4,
+   "due": 7,
+   "ideas": 0,
+   "model": "claude-opus-5-5",
+   "notes": "Today produced zero ideas. All seven terms came from a single newsroom pipeline sighting with no source URLs, and every one was fact-checked 'unverifiable'. They are also stamped first_seen 2026-12-08, a day after today's run date, which looks like a pipeline clock or timezone bug worth checking. The Alzheimer's blood test item is the most promising, but the 'first' framing looks wrong: FDA cleared a blood test (Fujirebio's Lumipulse) in 2025, so this is probably a later clearance or a mislabel; if a real source surfaces it could attach to the Nov 14 anti-amyloid access pitch. Biological-age testing is a natural 'Is it real?' topic for her newsletter (tfm), but the slots look taken by the Nov 30 and Dec 2 issues, so it goes to watch; semaglutide heart-failure data and the teen vaping uptick also need a named trial or report before they're stories.",
+   "routes": {},
+   "watching": 3
   }
  ],
  "terms": {
@@ -10611,6 +10628,25 @@
    "status": "kept",
    "term": "CDC flags top antibiotic-resistant 'superbug' threats"
   },
+  "cdc flu antiviral resistance monitoring report": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 65,
+     "profile": "daily-pipeline",
+     "score": 62,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "CDC flu antiviral resistance monitoring report"
+  },
   "cdc flu season severity update h3n2 dominant": {
    "drop_reason": null,
    "first_seen": "2026-12-04",
@@ -17672,6 +17708,25 @@
    "status": "kept",
    "term": "Dry January 2027 lead-up"
   },
+  "dtc biological age longevity testing trend": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 66,
+     "profile": "daily-pipeline",
+     "score": 55,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "DTC biological-age / longevity testing trend"
+  },
   "duke vs kansas": {
    "drop_reason": "noise",
    "first_seen": "2026-10-25",
@@ -20502,6 +20557,25 @@
    ],
    "status": "pending",
    "term": "FDA classifies Whole Foods guacamole recall as highest risk over Salmonella-linked jalapeño supplier"
+  },
+  "fda clears first blood test for alzheimer s disease diagnosis": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 72,
+     "profile": "daily-pipeline",
+     "score": 78,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "FDA clears first blood test for Alzheimer's disease diagnosis"
   },
   "fda dog food recall": {
    "drop_reason": null,
@@ -39593,6 +39667,25 @@
    "status": "dropped",
    "term": "New study links social activity engagement to reduced cognitive decline and dementia risk"
   },
+  "new trial data semaglutide reduces heart failure hospitalization": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 74,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "New trial data: semaglutide reduces heart failure hospitalization"
+  },
   "new weight loss drug": {
    "drop_reason": null,
    "first_seen": "2026-10-06",
@@ -43021,6 +43114,25 @@
    ],
    "status": "pending",
    "term": "Pediatric Mental Health Emergencies Are Overwhelming ERs — What the Data Shows"
+  },
+  "pediatric rsv immunization coverage gap cdc data": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 63,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Pediatric RSV immunization coverage gap (CDC data)"
   },
   "pedigree dog food recall": {
    "drop_reason": null,
@@ -51662,6 +51774,25 @@
    "status": "dropped",
    "term": "teen mental health treatment malibu ca visionsteen"
   },
+  "teen vaping related lung illness uptick": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 57,
+     "profile": "daily-pipeline",
+     "score": 52,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Teen vaping-related lung illness uptick"
+  },
   "tender belly bacon": {
    "drop_reason": null,
    "first_seen": "2026-07-14",
@@ -59756,6 +59887,25 @@
    ],
    "status": "pending",
    "term": "wilo wellness club"
+  },
+  "winter indoor air quality and respiratory health": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-08",
+   "idea": null,
+   "judged_on": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "sightings": [
+    {
+     "date": "2026-12-08",
+     "opportunity": 58,
+     "profile": "daily-pipeline",
+     "score": 50,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Winter indoor air quality and respiratory health"
   },
   "winter respiratory virus season flu rsv covid": {
    "drop_reason": "too-thin",
