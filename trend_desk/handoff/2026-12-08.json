@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-08",
+ "ideas": [
+  {
+   "id": "2026-12-08-the-current-measles-outbreak-records-its-first-chi",
+   "title": "The current measles outbreak records its first child death and reaches a 15th state: what vaccination thresholds explain that case counts don't",
+   "created": "2026-12-08",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "Use the child's death as the hook, then explain in a few lines why measles spreads where local vaccination falls below the herd-immunity threshold. It is about where the unvaccinated pockets are, not the national average.",
+   "why_now": "Reported today: the first pediatric death in the outbreak and spread to a 15th state, with updated CDC advisory language.",
+   "is_it_real": "Measles outbreaks and deaths are well documented this year (see the Nov 3 NY death item). This specific death and the 15-state count come only from one newsroom feed, and the only link is the generic CDC outbreaks page. Before writing, confirm the death and its cause with the state health department, since comorbidities are possible.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.cdc.gov/measles/outbreaks"
+   ],
+   "terms": [
+    "measles outbreak first pediatric death 15th state"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Measles outbreak — first pediatric death, 15th state",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 88,
+       "opportunity": 72
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-cdc-raises-its-h5n5-bird-flu-risk-level-over-a-sus",
+   "title": "CDC raises its H5N5 bird flu risk level over a suspected transmission cluster: what 'suspected' does and doesn't mean",
+   "created": "2026-12-08",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "A short, calm explainer on what CDC has confirmed versus what it suspects. It covers what a risk-level change triggers and why 'suspected person-to-person' is not 'sustained human spread.' It follows up the Nov 8 first-case item.",
+   "why_now": "CDC reportedly updated its risk assessment today after a case cluster with suspected, unconfirmed person-to-person transmission.",
+   "is_it_real": "This would be a real escalation from the single case covered Nov 8, which is why it gets a new item rather than being attached to that one. The only support is one newsroom feed and the generic CDC avian flu page, with fact check marked unverifiable. Confirm the exact CDC wording before it runs. If CDC hasn't said it, the item dies.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.cdc.gov/flu/avianflu"
+   ],
+   "terms": [
+    "h5n5 avian influenza risk level raised suspected transmission cluster"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "H5N5 avian influenza — risk level raised, suspected transmission cluster",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 85,
+       "opportunity": 75
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-fda-ends-the-compounded-glp-1-exemption-what-happe",
+   "title": "FDA ends the compounded GLP-1 exemption: what happens now to the patients who could only afford the cheaper copies",
+   "created": "2026-12-08",
+   "route": "pitch",
+   "speed": "new",
+   "beat": "aging, body and metabolism",
+   "angle": "A patient-access story, not a regulatory explainer. It asks who was relying on compounded semaglutide and tirzepatide, what their real options are now (brand cash-pay programs, insurance, the gray market), and whether the counterfeit and contamination problems get worse when the legal compounded supply closes.",
+   "why_now": "A regulatory endpoint was reportedly issued today, which gives an editor a clear peg. It builds on her earlier compounded-tirzepatide recall and counterfeit-Ozempic coverage.",
+   "is_it_real": "The underlying fight over compounded GLP-1s is real and well documented. But today's action is unverified: the context calls it 'final guidance' while the term says 'final rule,' and the only link is the FDA drugs landing page. She must confirm what was actually issued, its legal form and its effective dates before pitching. If it turns out to be a minor guidance update, the peg weakens a lot.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.fda.gov/drugs"
+   ],
+   "terms": [
+    "fda final rule ending compounded glp 1 exemption"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "pitch"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "FDA final rule ending compounded GLP-1 exemption",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 78,
+       "opportunity": 70
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-fda-expands-a-blood-test-for-alzheimer-s-what-a-po",
+   "title": "FDA expands a blood test for Alzheimer's: what a positive result does and doesn't tell you",
+   "created": "2026-12-08",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "aging, body and metabolism",
+   "angle": "A quick item on what expanded (new setting, population or use) and why a blood biomarker test is a diagnostic step, not prevention or treatment. It also covers how the test feeds into access to the anti-amyloid drugs she covered Nov 14.",
+   "why_now": "Expanded approval reportedly announced today.",
+   "is_it_real": "FDA-cleared blood biomarker tests for Alzheimer's exist, so an expansion is plausible. The specific test and the scope of the expansion aren't named in the input, and the only link is the generic FDA devices page. Identify the product and the exact change before writing.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.fda.gov/medical-devices"
+   ],
+   "terms": [
+    "fda expands approval of blood based alzheimer s diagnostic"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "FDA expands approval of blood-based Alzheimer's diagnostic",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 70,
+       "opportunity": 66
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-norovirus-hits-a-five-year-high-in-cdc-s-norostat",
+   "title": "Norovirus hits a five-year high in CDC's NoroSTAT data right before holiday gatherings: what's actually driving it",
+   "created": "2026-12-08",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "A data-led item on what the NoroSTAT numbers show and whether a new strain or reporting changes explain the spike. It closes with the one practical fact people get wrong: hand sanitizer doesn't reliably kill norovirus, soap and water does.",
+   "why_now": "A new CDC surveillance release reportedly shows a five-year peak, timed with holiday gatherings.",
+   "is_it_real": "This is a different dataset from the Nov 10 cruise-ship item, so it is a separate roundup entry. It is still unverified (only the generic CDC reporting page is linked), and any claim that holiday gatherings cause the spike needs CDC's own wording. If the figure doesn't check out, cut it; norovirus is already well covered this season.",
+   "confidence": "low",
+   "evidence": [
+    "https://www.cdc.gov/norovirus/reporting"
+   ],
+   "terms": [
+    "cdc norostat data 5 year high"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "CDC NoroSTAT data — 5-year high",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 68,
+       "opportunity": 64
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-is-it-real-weighted-vest-walking-builds-bone-after",
+   "title": "Is it real? Weighted vest walking builds bone after menopause",
+   "created": "2026-12-08",
+   "route": "tfm",
+   "speed": "new",
+   "beat": "the body / menopause",
+   "angle": "Weighted vests are sold to women in midlife as a bone-density fix. She checks the claim against the actual trials: how big they were, who was in them, and whether bone density moved or just stayed put. Her own body-lift and weight-loss history gives her a credible voice on it.",
+   "why_now": "A new study reportedly ties the fitness trend to postmenopausal bone density. It also fills a different lane from the Dec 2 cold-plunge issue, and this week's Wednesday slot is open.",
+   "is_it_real": "The trend is real and has been spreading for many months, and the claim can be tested against published research. The new study isn't named or linked, and the input itself says the sample is small. She has to find the paper herself, and the honest answer may be 'promising, not proven,' which suits this format.",
+   "confidence": "medium",
+   "evidence": [],
+   "terms": [
+    "weighted vest walking and bone density in postmenopausal women"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "routed",
+     "detail": "tfm"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Weighted vest walking and bone density in postmenopausal women",
+     "speed": "new",
+     "first_seen": "2026-12-08",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-08",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 58,
+       "opportunity": 60
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 3,
+ "watching": 1,
+ "notes": "All ten terms came from one newsroom feed. Every link is a generic CDC or FDA landing page, and nearly every fact check is 'unverifiable,' so each kept idea depends on confirming the underlying announcement first. The omega-3 item's only source is the norovirus page, which suggests its context is garbled, so it was dropped. The semaglutide heart-failure and teen-vaping terms came back from 'watch' with no study, data or source attached. Biological-age testing is a good future 'Is it real?' newsletter candidate if it builds real momentum, but weighted vests is the stronger pick for this week's slot.",
+ "cost_usd": 0.186
+}
