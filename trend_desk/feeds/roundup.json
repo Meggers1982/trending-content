@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "id": "2026-12-10-a-new-multi-state-egg-recall-over-salmonella-which",
+   "title": "A new multi-state egg recall over Salmonella: which eggs, which stores, and what to do if you already ate them",
+   "created": "2026-12-10",
+   "angle": "Service-first roundup item: confirm the brands, lot codes, states and retailers from the FDA notice, then give a short what-to-check and symptom-timeline take. If this turns out to be the same outbreak as the November 8 egg recall, frame it as 'the egg outbreak isn't over' and say what the expansion means.",
+   "why_now": "The term is new today and scored highest of the day. Recalls are time-sensitive and readers act on them now, before holiday baking.",
+   "is_it_real": "Unconfirmed. The radar supplied no source URL, and its own fact check says 'unverifiable', so the recall's scope, brands and states need to be confirmed against the FDA or USDA notice before anything runs. It may also be an expansion of the egg recall we routed on Nov 8 rather than a new event. Recall items are routine and usually real, but nothing specific should be stated until the notice is in hand.",
+   "evidence": [],
+   "terms": [
+    "Multi-state egg recall (Salmonella)"
+   ],
+   "status": "routed"
+  },
+  {
+   "id": "2026-12-10-cdc-updates-its-rsv-vaccine-guidance-for-older-adu",
+   "title": "CDC updates its RSV vaccine guidance for older adults: who newly qualifies, and who still falls through the gap",
+   "created": "2026-12-10",
+   "angle": "A short, useful item that lays out exactly who the updated guidance now covers (age bands, risk conditions, one-dose vs. repeat) and the practical question older readers have: do I get it now, and will insurance cover it?",
+   "why_now": "The guidance is fresh and lands at the start of the winter respiratory surge. It also pairs naturally with our recent infant RSV and flu items.",
+   "is_it_real": "Thin. No source was supplied and the radar marks it 'unverifiable', so we don't yet know what actually changed. The roundup writer must pull the CDC/ACIP language directly. If the update turns out to be minor or only a clarification, drop it from the issue. It's low confidence until confirmed.",
+   "evidence": [],
+   "terms": [
+    "CDC updates RSV vaccine guidance for older adults"
+   ],
+   "status": "routed"
+  },
   {
    "id": "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai",
    "title": "FDA expands a non-opioid painkiller to chronic pain: who it's for, what the trials showed, and why it won't end opioid prescribing",
