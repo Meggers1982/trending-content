@@ -3,6 +3,43 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-10'
+  niche: Health & Wellness
+  signals_reviewed: 19
+  topics_retained: 7
+  topics_rejected: 8
+  p1_count: 2
+  p2_count: 2
+  p3_count: 3
+  p4_count: 0
+  p5_count: 0
+  integrity_flags: 4
+  top_topic: Measles outbreak — 16th state, elimination status at risk
+  key_themes:
+  - Measles outbreak — 16th state, elimination status at risk
+  - H5N5 avian flu — suspected cluster escalation
+  - Multi-state egg recall (Salmonella)
+  - FDA expands non-opioid chronic pain drug approval
+  - Irregular sleep patterns linked to cardiovascular risk
+  - CDC updates RSV vaccine guidance for older adults
+  - Does Dry January actually work?
+  tools_used:
+  - web_search
+  - google_news
+  tools_unavailable:
+  - serpapi
+  - google_trends
+  - exa_search
+  - rss_reader
+  - reddit_api
+  - social_search
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-10.html
+  estimated_cost_usd: 0.4759
+  notes: No live SerpAPI/Google Trends pre-fetch in this session. All scores reflect editorial judgment
+    calibrated against rubrics with confidence capped at medium. Source citations flagged [URL unverified]
+    — verify live signals before publishing. Three recurring themes (measles, H5N5, GLP-1) tracked across
+    3 consecutive runs; measles and H5N5 retained due to genuine escalation, GLP-1 monitored pending clean
+    primary source.
 - run_date: '2026-12-08'
   niche: Health & Wellness
   signals_reviewed: 142
