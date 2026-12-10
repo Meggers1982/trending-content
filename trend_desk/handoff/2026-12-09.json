@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-09",
+ "ideas": [
+  {
+   "id": "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai",
+   "title": "FDA expands a non-opioid painkiller to chronic pain: who it's for, what the trials showed, and why it won't end opioid prescribing",
+   "created": "2026-12-09",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health / FDA",
+   "angle": "A short, skeptical item on the approval. Cover which patients and pain types it covers, how it compared with placebo or existing drugs in trials, and the cost and coverage barriers.",
+   "why_now": "The newsroom reports a new FDA expansion this week. A non-opioid option for chronic pain is real news for a large audience.",
+   "is_it_real": "Unverified. The input names no drug, cites no source and marks the fact check 'unverifiable'. Before writing, the roundup step must confirm the drug, the indication and the FDA action. If it can't be confirmed, cut the item. If confirmed and the data are substantial, it could be upgraded to a pitch.",
+   "confidence": "low",
+   "evidence": [],
+   "terms": [
+    "fda expands non opioid chronic pain drug approval"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "FDA expands non-opioid chronic pain drug approval",
+     "speed": "new",
+     "first_seen": "2026-12-10",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-10",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 62,
+       "opportunity": 68
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 1,
+ "watching": 3,
+ "notes": "All seven terms come from a single newsroom feed with no source URLs and 'unverifiable' fact checks, so nothing today earns high confidence. Their first_seen date is 2026-12-10, a day after today, which suggests a clock or date bug in the pipeline. H5N5 and measles are continuations of 12/08 roundup items and are attached there. The egg recall gives no brand or lot details and may be the November outbreak resurfacing, so it is on watch. Dry January overlaps the 11/30 TFM post on 31 days without alcohol.",
+ "cost_usd": 0.1226
+}

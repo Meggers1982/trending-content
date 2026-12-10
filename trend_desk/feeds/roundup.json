@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
-   "id": "2026-12-08-the-current-measles-outbreak-records-its-first-chi",
-   "title": "The current measles outbreak records its first child death and reaches a 15th state: what vaccination thresholds explain that case counts don't",
-   "created": "2026-12-08",
-   "angle": "Use the child's death as the hook, then explain in a few lines why measles spreads where local vaccination falls below the herd-immunity threshold. It is about where the unvaccinated pockets are, not the national average.",
-   "why_now": "Reported today: the first pediatric death in the outbreak and spread to a 15th state, with updated CDC advisory language.",
-   "is_it_real": "Measles outbreaks and deaths are well documented this year (see the Nov 3 NY death item). This specific death and the 15-state count come only from one newsroom feed, and the only link is the generic CDC outbreaks page. Before writing, confirm the death and its cause with the state health department, since comorbidities are possible.",
-   "evidence": [
-    "https://www.cdc.gov/measles/outbreaks"
-   ],
+   "id": "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai",
+   "title": "FDA expands a non-opioid painkiller to chronic pain: who it's for, what the trials showed, and why it won't end opioid prescribing",
+   "created": "2026-12-09",
+   "angle": "A short, skeptical item on the approval. Cover which patients and pain types it covers, how it compared with placebo or existing drugs in trials, and the cost and coverage barriers.",
+   "why_now": "The newsroom reports a new FDA expansion this week. A non-opioid option for chronic pain is real news for a large audience.",
+   "is_it_real": "Unverified. The input names no drug, cites no source and marks the fact check 'unverifiable'. Before writing, the roundup step must confirm the drug, the indication and the FDA action. If it can't be confirmed, cut the item. If confirmed and the data are substantial, it could be upgraded to a pitch.",
+   "evidence": [],
    "terms": [
-    "Measles outbreak — first pediatric death, 15th state"
+    "FDA expands non-opioid chronic pain drug approval"
    ],
    "status": "routed"
   },
@@ -27,6 +25,7 @@
     "https://www.cdc.gov/flu/avianflu"
    ],
    "terms": [
+    "H5N5 avian flu — suspected cluster escalation",
     "H5N5 avian influenza — risk level raised, suspected transmission cluster"
    ],
    "status": "routed"
@@ -58,6 +57,22 @@
    ],
    "terms": [
     "CDC NoroSTAT data — 5-year high"
+   ],
+   "status": "routed"
+  },
+  {
+   "id": "2026-12-08-the-current-measles-outbreak-records-its-first-chi",
+   "title": "The current measles outbreak records its first child death and reaches a 15th state: what vaccination thresholds explain that case counts don't",
+   "created": "2026-12-08",
+   "angle": "Use the child's death as the hook, then explain in a few lines why measles spreads where local vaccination falls below the herd-immunity threshold. It is about where the unvaccinated pockets are, not the national average.",
+   "why_now": "Reported today: the first pediatric death in the outbreak and spread to a 15th state, with updated CDC advisory language.",
+   "is_it_real": "Measles outbreaks and deaths are well documented this year (see the Nov 3 NY death item). This specific death and the 15-state count come only from one newsroom feed, and the only link is the generic CDC outbreaks page. Before writing, confirm the death and its cause with the state health department, since comorbidities are possible.",
+   "evidence": [
+    "https://www.cdc.gov/measles/outbreaks"
+   ],
+   "terms": [
+    "Measles outbreak — 16th state, elimination status at risk",
+    "Measles outbreak — first pediatric death, 15th state"
    ],
    "status": "routed"
   },

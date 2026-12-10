@@ -2406,6 +2406,11 @@
      "date": "2026-12-08",
      "detail": "roundup",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-09",
+     "detail": "H5N5 avian flu — suspected cluster escalation",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "This would be a real escalation from the single case covered Nov 8, which is why it gets a new item rather than being attached to that one. The only support is one newsroom feed and the generic CDC avian flu page, with fact check marked unverifiable. Confirm the exact CDC wording before it runs. If CDC hasn't said it, the item dies.",
@@ -2415,6 +2420,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "h5n5 avian flu suspected cluster escalation",
     "h5n5 avian influenza risk level raised suspected transmission cluster"
    ],
    "title": "CDC raises its H5N5 bird flu risk level over a suspected transmission cluster: what 'suspected' does and doesn't mean",
@@ -2539,6 +2545,11 @@
      "date": "2026-12-08",
      "detail": "roundup",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-09",
+     "detail": "Measles outbreak — 16th state, elimination status at risk",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "Measles outbreaks and deaths are well documented this year (see the Nov 3 NY death item). This specific death and the 15-state count come only from one newsroom feed, and the only link is the generic CDC outbreaks page. Before writing, confirm the death and its cause with the state health department, since comorbidities are possible.",
@@ -2548,10 +2559,36 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "measles outbreak 16th state elimination status at risk",
     "measles outbreak first pediatric death 15th state"
    ],
    "title": "The current measles outbreak records its first child death and reaches a 15th state: what vaccination thresholds explain that case counts don't",
    "why_now": "Reported today: the first pediatric death in the outbreak and spread to a 15th state, with updated CDC advisory language."
+  },
+  "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai": {
+   "angle": "A short, skeptical item on the approval. Cover which patients and pain types it covers, how it compared with placebo or existing drugs in trials, and the cost and coverage barriers.",
+   "beat": "public health / FDA",
+   "confidence": "low",
+   "created": "2026-12-09",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-09",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Unverified. The input names no drug, cites no source and marks the fact check 'unverifiable'. Before writing, the roundup step must confirm the drug, the indication and the FDA action. If it can't be confirmed, cut the item. If confirmed and the data are substantial, it could be upgraded to a pitch.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "fda expands non opioid chronic pain drug approval"
+   ],
+   "title": "FDA expands a non-opioid painkiller to chronic pain: who it's for, what the trials showed, and why it won't end opioid prescribing",
+   "why_now": "The newsroom reports a new FDA expansion this week. A non-opioid option for chronic pain is real news for a large audience."
   }
  },
  "runs": [
@@ -3346,6 +3383,25 @@
     "tfm": 1
    },
    "watching": 1
+  },
+  {
+   "collected": {
+    "newsroom": 14,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1226,
+   "date": "2026-12-09",
+   "dropped": 1,
+   "due": 7,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "All seven terms come from a single newsroom feed with no source URLs and 'unverifiable' fact checks, so nothing today earns high confidence. Their first_seen date is 2026-12-10, a day after today, which suggests a clock or date bug in the pipeline. H5N5 and measles are continuations of 12/08 roundup items and are attached there. The egg recall gives no brand or lot details and may be the November outbreak resurfacing, so it is on watch. Dry January overlaps the 11/30 TFM post on 31 days without alcohol.",
+   "routes": {
+    "roundup": 1
+   },
+   "watching": 3
   }
  ],
  "terms": {
@@ -10942,6 +10998,25 @@
    "status": "kept",
    "term": "CDC surveillance: infant RSV hospitalizations running ahead of the last three seasons"
   },
+  "cdc updates rsv vaccine guidance for older adults": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-10",
+   "idea": null,
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "CDC updates RSV vaccine guidance for older adults"
+  },
   "cdc updates rsv vaccine recommendation for adults 60 new acip guidance": {
    "drop_reason": null,
    "first_seen": "2026-08-05",
@@ -16983,6 +17058,25 @@
    "status": "kept",
    "term": "Does cold plunging actually work, or is it mostly hype?"
   },
+  "does dry january actually work": {
+   "drop_reason": "already-covered",
+   "first_seen": "2026-12-10",
+   "idea": null,
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 50,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Does Dry January actually work?"
+  },
   "does intermittent fasting help with weight loss": {
    "drop_reason": null,
    "first_seen": "2026-10-13",
@@ -20871,6 +20965,25 @@
    ],
    "status": "kept",
    "term": "FDA expands approval of blood-based Alzheimer's diagnostic"
+  },
+  "fda expands non opioid chronic pain drug approval": {
+   "drop_reason": null,
+   "first_seen": "2026-12-10",
+   "idea": "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai",
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 62,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "FDA expands non-opioid chronic pain drug approval"
   },
   "fda final rule ending compounded glp 1 exemption": {
    "drop_reason": null,
@@ -24846,6 +24959,25 @@
    ],
    "status": "pending",
    "term": "H5N1 bird flu — new human exposure cases and farm worker surveillance data"
+  },
+  "h5n5 avian flu suspected cluster escalation": {
+   "drop_reason": null,
+   "first_seen": "2026-12-10",
+   "idea": "2026-12-08-cdc-raises-its-h5n5-bird-flu-risk-level-over-a-sus",
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 75,
+     "profile": "daily-pipeline",
+     "score": 86,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "H5N5 avian flu — suspected cluster escalation"
   },
   "h5n5 avian influenza confirmed human to human transmission": {
    "drop_reason": null,
@@ -30318,6 +30450,25 @@
    "status": "dropped",
    "term": "iron rich foods"
   },
+  "irregular sleep patterns linked to cardiovascular risk": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-10",
+   "idea": null,
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 64,
+     "profile": "daily-pipeline",
+     "score": 56,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Irregular sleep patterns linked to cardiovascular risk"
+  },
   "is a wellness drink worth it decoding functional beverage labels": {
    "drop_reason": null,
    "first_seen": "2026-08-25",
@@ -35650,6 +35801,25 @@
    "status": "held",
    "term": "Measles multi-state outbreak"
   },
+  "measles outbreak 16th state elimination status at risk": {
+   "drop_reason": null,
+   "first_seen": "2026-12-10",
+   "idea": "2026-12-08-the-current-measles-outbreak-records-its-first-chi",
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 85,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Measles outbreak — 16th state, elimination status at risk"
+  },
   "measles outbreak expands to new exposure site": {
    "drop_reason": "too-thin",
    "first_seen": "2026-12-04",
@@ -38476,6 +38646,25 @@
    ],
    "status": "dropped",
    "term": "muggsy bogues"
+  },
+  "multi state egg recall salmonella": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-10",
+   "idea": null,
+   "judged_on": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "sightings": [
+    {
+     "date": "2026-12-10",
+     "opportunity": 66,
+     "profile": "daily-pipeline",
+     "score": 72,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Multi-state egg recall (Salmonella)"
   },
   "music health": {
    "drop_reason": null,
