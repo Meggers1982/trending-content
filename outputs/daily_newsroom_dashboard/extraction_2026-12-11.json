@@ -1,0 +1,225 @@
+{
+  "run_date": "2026-12-11",
+  "niche": "Health & Wellness",
+  "signal_summary": {
+    "total_reviewed": 14,
+    "total_retained": 4,
+    "total_rejected": 10,
+    "tools_active": [],
+    "tools_unavailable": [
+      "serpapi",
+      "google_trends",
+      "exasearch",
+      "reddit",
+      "twitter"
+    ],
+    "notes": "Degraded-mode run with no live API connections. No breaking news, studies, recalls, or drug claims were scored due to inability to verify primary sources via Skill 02b. All retained candidates are seasonal/cultural/audience-pain-point types scored on editorial pattern recognition. Recommend re-running with live SerpAPI and Google Trends before finalizing publish decisions. Recurring-theme watch: measles and H5N5 clusters appeared in 3 consecutive runs (12/4, 12/8, 12/10) — check for staleness before resurfacing."
+  },
+  "candidates": [
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Why most January gym memberships fail by February — and what actually works",
+      "primary_entity": "New Year's resolution fitness behavior",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "fitness and exercise science",
+      "trend_strength_score": 60,
+      "opportunity_score": 68,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Behavioral-science explainer: why resolution-based fitness fails (habit formation, not willpower) + evidence-based fix framed ahead of Jan 1 surge",
+      "why_now": "Published ahead of the Jan 1 resolution cycle to capture pre-surge search intent; distinct from the already-covered Dry January piece (alcohol, not fitness).",
+      "primary_headline": "Why 80% of New Year's Resolutions Fail by February — And What Actually Works, According to Behavior Scientists",
+      "next_steps": "Confirm with live search data before publish; source ACSM/behavior-change researcher; add CDC physical-activity guideline citation.",
+      "integrity_flags": [
+        "Avoid presenting attrition statistics without a traceable source — verify any '80%' style figure against a real citation before publication or soften to directional language."
+      ],
+      "trend_score_reason": "Estimated seasonal pattern ahead of Jan 1 surge; no live Trends data available to confirm velocity.",
+      "opportunity_score_reason": "High editorial gap: distinct from Dry January and generic fitness content; strong audience pain-point.",
+      "discover_score_reason": "Clear evergreen-with-seasonal-peg angle; moderate discovery potential in pre-New-Year search space.",
+      "notes": "Scores are directional estimates pending live verification. ACSM behavior-change research and CDC physical-activity data to be confirmed live before publication.",
+      "fact_check": {
+        "verdict": "significant_issues",
+        "issues": [
+          "Headline asserts a specific '80%' resolution-failure statistic as fact with no traceable source or citation provided, which is exactly what the existing flag warns against."
+        ],
+        "checked_against": "No signal/evidence data was collected for this run; checked headline claim against CLAIMED SOURCES (none recorded) and EXISTING FLAGS."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Why heart attacks spike in cold weather — what the data actually shows",
+      "primary_entity": "Winter cardiovascular event risk",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "chronic disease management",
+      "trend_strength_score": 55,
+      "opportunity_score": 70,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Mechanism-first explainer distinguishing cold-exposure physiology (vasoconstriction, BP) from confounders (holiday stress, diet) — fills gap left by generic 'bundle up' advice content",
+      "why_now": "Distinct mechanism from the already-covered sleep-irregularity/cardiovascular study (12/10) — cold-exposure pathway, not circadian.",
+      "primary_headline": "The Real Reason Heart Attacks Rise in Winter (It's Not Just Shoveling Snow)",
+      "next_steps": "Source AHA statement or peer-reviewed cardiology study before publishing; do not publish with placeholder stats.",
+      "integrity_flags": [
+        "Must source a specific AHA/peer-reviewed citation before publication; do not imply causation from seasonal correlation without qualifying confounders (diet, stress, reduced activity)."
+      ],
+      "trend_score_reason": "Well-established seasonal cardiac pattern; no live Trends velocity available but editorial-calendar precedent supports coverage.",
+      "opportunity_score_reason": "High editorial value: mechanism-based angle fills gap vs. generic seasonal-health content already covered.",
+      "discover_score_reason": "Strong search interest expected during winter months; clinical mechanism angle differentiates from commodity health tips.",
+      "notes": "Scores are directional estimates. Must be sourced to AHA/peer-reviewed cardiology study before publication — no verified figure was retrieved this run.",
+      "fact_check": {
+        "verdict": "significant_issues",
+        "issues": [
+          "Headline phrase 'The Real Reason Heart Attacks Rise in Winter' implies a definitive causal mechanism with no cited AHA/peer-reviewed source, and no confounder qualification appears in the headline, despite the existing flag explicitly requiring this before publication."
+        ],
+        "checked_against": "No signal/evidence data was collected for this run; checked headline claim against CLAIMED SOURCES (none recorded) and EXISTING FLAGS."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Winter blues or something more? When seasonal sadness becomes clinical",
+      "primary_entity": "Seasonal affective disorder (SAD)",
+      "signal_type": "evergreen_with_fresh_angle",
+      "allowed_category": "mental health and psychology",
+      "trend_strength_score": 58,
+      "opportunity_score": 66,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Differentiation angle (normal winter mood dip vs. diagnosable SAD) rather than generic 'tips to beat winter blues' — addresses a specific audience question competitors leave thin",
+      "why_now": "December seasonal peak in search interest for mood-related topics; distinct from already-covered vitamin D/immune-function piece (12/06).",
+      "primary_headline": "Winter Blues or Seasonal Depression? How to Tell the Difference",
+      "next_steps": "Cite NIMH/APA criteria directly; source licensed clinical psychologist quote via existing published commentary.",
+      "integrity_flags": [
+        "Standard association-vs-diagnosis clarity needed in copy."
+      ],
+      "trend_score_reason": "Estimated peak seasonal search interest in December for mood-related queries; no live Trends data to quantify.",
+      "opportunity_score_reason": "Clear editorial differentiation vs. generic wellness content; direct audience question (Am I sad or clinically depressed?).",
+      "discover_score_reason": "High discoverability in seasonal mental-health search space; clinical criteria angle adds authority differentiation.",
+      "notes": "No major integrity concerns beyond standard DSM criteria clarity in copy. Treat score as directional pending live verification.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal/evidence data was collected for this run; no specific statistics or causal claims in headline to check, and no prior-coverage or search-trend data available to confirm WHY NOW."
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "The hidden mental health toll of 'empty chair' holidays",
+      "primary_entity": "Holiday grief and loneliness",
+      "signal_type": "cultural_moment",
+      "allowed_category": "mental health and psychology",
+      "trend_strength_score": 52,
+      "opportunity_score": 62,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 1,
+      "source_urls": [],
+      "recommended_angle": "Practical, compassionate framing (what to do, what to say) rather than clinical explainer — audience-pain-point format",
+      "why_now": "Mid-December timing ahead of holiday gatherings; underserved relative to generic 'holiday stress' content.",
+      "primary_headline": "What to Do When the Holidays Highlight Who's Missing",
+      "next_steps": "Source a licensed grief counselor (LCSW) quote from existing published interview; keep brief concise per P3 tier.",
+      "integrity_flags": [],
+      "trend_score_reason": "Estimated cultural-moment relevance in December; no live search-demand confirmation available.",
+      "opportunity_score_reason": "Underserved audience pain-point; most holiday content focuses on stress/family dynamics rather than grief/absence.",
+      "discover_score_reason": "Niche but intentional audience segment; moderate search volume expected in grief-related queries during December.",
+      "notes": "Lower confidence — no live search-demand confirmation; verify search interest before committing full resources. Scores are directional estimates only.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal/evidence data was collected for this run; no specific statistics or causal claims in headline to check, and no competitor-coverage data available to confirm the 'underserved' claim in WHY NOW."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Measles outbreak (new state/elimination risk)",
+      "reason": "existing"
+    },
+    {
+      "topic": "H5N5 avian flu cluster",
+      "reason": "existing"
+    },
+    {
+      "topic": "Multi-state egg recall",
+      "reason": "existing"
+    },
+    {
+      "topic": "FDA non-opioid pain drug expansion",
+      "reason": "existing"
+    },
+    {
+      "topic": "Irregular sleep / cardiovascular risk",
+      "reason": "existing"
+    },
+    {
+      "topic": "CDC RSV vaccine guidance (older adults)",
+      "reason": "existing"
+    },
+    {
+      "topic": "Dry January effectiveness",
+      "reason": "existing"
+    },
+    {
+      "topic": "Pediatric RSV season surge",
+      "reason": "unverified_claim"
+    },
+    {
+      "topic": "Generic flu season update (H3N2)",
+      "reason": "unverified_claim"
+    },
+    {
+      "topic": "Compounded GLP-1 enforcement follow-up",
+      "reason": "weak_signal"
+    }
+  ],
+  "fact_check_summary": {
+    "significant_issues": 2,
+    "unverifiable": 2
+  },
+  "run_cost": {
+    "total_usd": 0.4315,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2106,
+        "output_tokens": 13028,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.369
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 6716,
+        "output_tokens": 1914,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0163
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2182,
+        "output_tokens": 2645,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0462
+      }
+    ]
+  }
+}
