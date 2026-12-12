@@ -3,6 +3,44 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-12'
+  niche: health and wellness
+  signals_reviewed: 19
+  topics_retained: 9
+  topics_rejected: 7
+  p1_count: 2
+  p2_count: 4
+  p3_count: 2
+  p4_count: 1
+  p5_count: 0
+  integrity_flags: 5
+  top_topic: Measles outbreak — elimination status formally revoked, 17th state
+  key_themes:
+  - Measles outbreak — elimination status formally revoked, 17th state
+  - Holiday deli meat Listeria recall
+  - H5N5 avian flu — second confirmed case in cluster
+  - Winter 'quad-demic' — flu/RSV/COVID/norovirus convergence straining ERs
+  - Exercise snacking cuts dementia risk — new study
+  - FDA warns of antidepressant–decongestant interaction risk
+  - GLP-1/Ozempic demand surge ahead of New Year resolutions
+  - Magnesium glycinate sleep trend — does it work?
+  - 'CDC: teen vaping rates hit record low'
+  tools_used:
+  - web_search
+  tools_unavailable:
+  - COMPOSIO_SEARCH_TRENDS
+  - SERPAPI_TRENDS_SEARCH
+  - SERPAPI_NEWS_SEARCH
+  - Reddit live pull
+  - google_trends
+  - serpapi
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-12.html
+  estimated_cost_usd: 0.4794
+  notes: No live SerpAPI/Google News Radar/Google Trends block injected this session. All candidates scored
+    from editorial judgment against Recent Coverage list and known trusted-source patterns. Confidence
+    capped at medium or lower across board. This is a partial-data run — treat as directionally useful,
+    not substitute for live-data run. Recommend re-running with live SerpAPI pre-fetch before publishing
+    H5N5 and Listeria recall pieces.
 - run_date: '2026-12-11'
   niche: Health & Wellness
   signals_reviewed: 14

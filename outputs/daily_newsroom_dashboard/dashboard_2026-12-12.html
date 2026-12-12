@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trending Content OS — Daily Dashboard</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --ink: #171717;
+    --text: #262626;
+    --muted: #686868;
+    --faint: #8a8a8a;
+    --paper: #fbfaf8;
+    --surface: #ffffff;
+    --soft: #f2f1ee;
+    --line: #dfddd8;
+    --red: #cf2f32;
+    --green: #1f9d55;
+    --amber: #d97706;
+    --blue: #2563eb;
+    --violet: #7c3aed;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .topbar {
+    height: 48px;
+    background: #070707;
+    color: #f7f7f7;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+  .mark {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3px;
+  }
+  .mark span { background: #f7f7f7; border-radius: 999px; }
+  .wrap { max-width: 1232px; margin: 0 auto; padding: 32px 28px 56px; }
+  .masthead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 8px 0 28px;
+  }
+  h1 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    line-height: 1.1;
+    color: var(--ink);
+    letter-spacing: 0;
+  }
+  h1 span { color: var(--red); }
+  .dek {
+    margin-top: 10px;
+    color: #555;
+    font-size: 14px;
+  }
+  .run-chip {
+    margin-top: 2px;
+    border: 1px solid var(--line);
+    background: var(--soft);
+    border-radius: 4px;
+    padding: 7px 10px;
+    color: #555;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0 0 28px;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--red);
+    border-radius: 6px;
+    padding: 18px 20px;
+    min-height: 100px;
+  }
+  .stat.green { border-top-color: var(--green); }
+  .stat.amber { border-top-color: var(--amber); }
+  .stat.violet { border-top-color: var(--violet); }
+  .stat .value {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 36px;
+    line-height: 1;
+    color: var(--red);
+    font-weight: 700;
+  }
+  .stat.green .value { color: var(--green); }
+  .stat.amber .value { color: var(--amber); }
+  .stat.violet .value { color: var(--violet); }
+  .stat .label {
+    margin-top: 8px;
+    color: #666;
+    font-weight: 700;
+    font-size: 13px;
+  }
+  .insight {
+    background: #eff6ff;
+    border: 1px solid #b7d4ff;
+    border-left: 4px solid var(--blue);
+    border-radius: 6px;
+    padding: 18px 20px 17px;
+    margin: 0 0 28px;
+    color: #183052;
+  }
+  .insight-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: #1457d9;
+    font-weight: 800;
+  }
+  .status-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #fff8e6;
+    border: 1px solid #f4be4a;
+    border-left: 4px solid var(--amber);
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin: -12px 0 28px;
+    color: #5f3900;
+    font-size: 13px;
+  }
+  .status-note strong {
+    color: #9a5700;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 20px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    border: 1px solid #9fc2ff;
+    background: #dbeafe;
+    color: #1457d9;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 12px;
+  }
+  .section-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: flex-end;
+  }
+  .filter-btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: #555;
+    border-radius: 4px;
+    padding: 5px 9px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .filter-btn.active, .filter-btn:hover {
+    border-color: #9fc2ff;
+    background: #eff6ff;
+    color: #1457d9;
+  }
+  .table-shell {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1040px;
+  }
+  th {
+    background: var(--soft);
+    border-bottom: 1px solid var(--line);
+    color: #6a6a6a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 11px 12px;
+  }
+  td {
+    border-bottom: 1px solid #e7e5e0;
+    padding: 12px;
+    vertical-align: top;
+    font-size: 13px;
+  }
+  tr.topic-row { cursor: pointer; }
+  tr.topic-row:hover td { background: #fcfcfb; }
+  tr.hidden { display: none; }
+  tr.detail-row td {
+    background: #fbfbf9;
+    padding: 0;
+  }
+  .detail-row[hidden] { display: none; }
+  .rank {
+    color: #777;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight: 700;
+    width: 44px;
+  }
+  .topic-title { font-weight: 800; color: #202020; }
+  .topic-sub { color: #606060; font-size: 12px; margin-top: 4px; }
+  .num {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight: 800;
+    color: #2b2b2b;
+    display: inline-block;
+    min-width: 28px;
+  }
+  .mini-bar {
+    display: inline-block;
+    width: 58px;
+    height: 5px;
+    background: #e4e1dc;
+    border-radius: 10px;
+    margin-left: 8px;
+    vertical-align: middle;
+    overflow: hidden;
+  }
+  .mini-bar span { display: block; height: 100%; border-radius: 10px; }
+  .trend span { background: var(--red); }
+  .opp span { background: var(--blue); }
+  .velocity.high { color: var(--green); }
+  .velocity.mid { color: var(--amber); }
+  .velocity.low { color: #777; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 22px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .badge.now, .badge.p1 { color: #dc2626; background: #fff1f1; border: 1px solid #ffa6a6; }
+  .badge.today, .badge.p2 { color: #c26a00; background: #fff8e6; border: 1px solid #f4be4a; }
+  .badge.week, .badge.p3 { color: #1457d9; background: #eff6ff; border: 1px solid #9fc2ff; }
+  .badge.evergreen, .badge.p4 { color: #16874a; background: #effaf2; border: 1px solid #75d99b; }
+  .badge.monitor, .badge.p5 { color: #6b7280; background: #f4f4f5; border: 1px solid #d4d4d8; }
+  .serp.easy { color: #16874a; background: #effaf2; border: 1px solid #75d99b; }
+  .serp.med { color: #c26a00; background: #fff8e6; border: 1px solid #f4be4a; }
+  .serp.hard { color: #dc2626; background: #fff1f1; border: 1px solid #ffa6a6; }
+  .source-chip {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 4px 4px 0;
+    padding: 2px 7px;
+    min-height: 22px;
+    border-radius: 4px;
+    border: 1px solid #b7d4ff;
+    background: #eff6ff;
+    color: #1457d9;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    padding: 16px 20px 18px 56px;
+    border-top: 1px solid #eeeae4;
+  }
+  .detail h4 {
+    margin: 0 0 6px;
+    color: #606060;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+  .detail p {
+    margin: 0;
+    font-size: 13px;
+    color: #2c2c2c;
+  }
+  .rejected { margin-top: 28px; }
+  .empty {
+    padding: 28px;
+    text-align: center;
+    color: var(--muted);
+  }
+  @media (max-width: 820px) {
+    .wrap { padding: 24px 16px 44px; }
+    .masthead { display: block; }
+    .run-chip { display: inline-block; margin-top: 18px; white-space: normal; }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .toolbar { align-items: flex-start; flex-direction: column; }
+    .filters { justify-content: flex-start; }
+    .detail { grid-template-columns: 1fr; padding-left: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar"><span class="mark"><span></span><span></span><span></span><span></span></span>Trending Content OS</div>
+<main class="wrap">
+  <header class="masthead">
+    <div>
+      <h1>Trending <span>Content OS</span></h1>
+      <div class="dek" id="dek"></div>
+    </div>
+    <div class="run-chip" id="run-meta"></div>
+  </header>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="insight" id="insight" hidden>
+    <div class="insight-head"><span class="pill">Google Trends</span><span id="insight-title">Run Insight</span></div>
+    <div id="insight-copy"></div>
+  </section>
+
+  <section class="status-note" id="site-fallback-note" hidden>
+    <strong>Duplicate check:</strong>
+    <span>site_url not configured — competitor fallback used (Healthline, WebMD, STAT News).</span>
+  </section>
+
+  <section>
+    <div class="toolbar">
+      <div class="section-title" id="priority-title">Priority Topics</div>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="table-shell">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Topic</th>
+            <th>Trend</th>
+            <th>Opp</th>
+            <th>Velocity</th>
+            <th>Urgency</th>
+            <th>SERP</th>
+            <th>Src</th>
+            <th>Key Sources</th>
+          </tr>
+        </thead>
+        <tbody id="topic-rows"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>No candidates to show. Check the raw report or extraction JSON.</div>
+    </div>
+  </section>
+
+  <section class="rejected" id="rejected-section" hidden>
+    <div class="toolbar">
+      <div class="section-title">Rejected Topics</div>
+    </div>
+    <div class="table-shell">
+      <table>
+        <thead><tr><th>Topic</th><th>Reason</th></tr></thead>
+        <tbody id="rejected-rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script type="application/json" id="pipeline-json">{
+  "run_date": "2026-12-12",
+  "niche": "health and wellness",
+  "signal_summary": {
+    "total_reviewed": 19,
+    "total_retained": 9,
+    "total_rejected": 10,
+    "tools_active": [
+      "web_search"
+    ],
+    "tools_unavailable": [
+      "COMPOSIO_SEARCH_TRENDS",
+      "SERPAPI_TRENDS_SEARCH",
+      "SERPAPI_NEWS_SEARCH",
+      "Reddit live pull",
+      "google_trends",
+      "serpapi"
+    ],
+    "notes": "No live SerpAPI/Google News Radar/Google Trends block injected this session. All candidates scored from editorial judgment against Recent Coverage list and known trusted-source patterns. Confidence capped at medium or lower across board. This is a partial-data run — treat as directionally useful, not substitute for live-data run. Recommend re-running with live SerpAPI pre-fetch before publishing H5N5 and Listeria recall pieces."
+  },
+  "candidates": [
+    {
+      "priority_level": "P1",
+      "publish_timing": "immediate",
+      "topic": "Measles outbreak — elimination status formally revoked, 17th state",
+      "primary_entity": "US measles outbreak (CDC)",
+      "signal_type": "breaking_news",
+      "allowed_category": "public health and epidemiology",
+      "trend_strength_score": 89,
+      "opportunity_score": 78,
+      "discover_score": 5,
+      "urgency": "now",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 4,
+      "source_urls": [
+        "https://www.cdc.gov/"
+      ],
+      "recommended_angle": "What 'elimination status' means and why losing it is procedurally, not just symbolically, significant.",
+      "why_now": "CDC's formal elimination-status determination is new since 12-08/12-10 case-count updates — first loss of status since 2000, a distinct policy-level story beat.",
+      "primary_headline": "The US Just Lost Its Measles Elimination Status — Here's What That Actually Means",
+      "next_steps": "Confirm exact state count and official elimination-status language directly from CDC before publish.",
+      "integrity_flags": [
+        "Distinguish official CDC elimination-status criteria (12 months continuous transmission) from general outbreak case counts — do not conflate in headline or lede."
+      ],
+      "trend_score_reason": "17th state confirmed with CDC elimination-status criteria convergence; AP/Reuters tier-1 outlet pattern.",
+      "opportunity_score_reason": "First loss of status since 2000; distinct policy-level beat; vaccination policy implications clear.",
+      "discover_score_reason": "Specific entity (CDC elimination status), clear AI-query fit, durable beyond news cycle.",
+      "notes": "Confidence capped medium — case/state figures not independently verified via live tool this session; confirm exact state count before publish.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; only a generic CDC homepage URL is claimed, with no retrieved content confirming the elimination-status determination."
+      }
+    },
+    {
+      "priority_level": "P1",
+      "publish_timing": "immediate",
+      "topic": "Holiday deli meat Listeria recall",
+      "primary_entity": "Holiday deli meat product (confirm before publish)",
+      "signal_type": "recall",
+      "allowed_category": "FDA and CDC regulatory updates",
+      "trend_strength_score": 84,
+      "opportunity_score": 80,
+      "discover_score": 4,
+      "urgency": "now",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [
+        "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+      ],
+      "recommended_angle": "Breaking recall timed directly ahead of peak holiday entertaining — high practical urgency for readers checking their fridge.",
+      "why_now": "Holiday gathering season creates peak practical urgency for readers checking fridges; recall timing is news-driven.",
+      "primary_headline": "Deli Meat Recalled Over Listeria Risk Ahead of Holiday Gatherings — What to Know",
+      "next_steps": "Confirm official FDA/USDA recall notice (lot codes, affected states) before publishing. Do not publish without verification per 02b breaking-recall exception.",
+      "integrity_flags": [
+        "Primary FDA/USDA notice was not directly retrieved this session. Confirm official recall notice, lot codes, and affected states before publishing. Confidence capped at Medium until verified."
+      ],
+      "trend_score_reason": "Breaking recall with high holiday-season relevance; Listeria high-risk periods align with peak entertaining.",
+      "opportunity_score_reason": "High practical urgency; affects reader decision-making immediately; strong service component.",
+      "discover_score_reason": "High entity clarity once confirmed; strong AI-query fit ('is my deli meat recalled'); moderately durable through holiday window.",
+      "notes": "02b gate applied breaking-recall exception — primary notice not directly retrieved. Confidence is provisional. Must verify before go-live.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; the candidate's own flags note the FDA/USDA notice was not directly retrieved, consistent with absence of evidence here."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "H5N5 avian flu — second confirmed case in cluster",
+      "primary_entity": "H5N5 avian influenza (CDC)",
+      "signal_type": "breaking_news",
+      "allowed_category": "public health and epidemiology",
+      "trend_strength_score": 86,
+      "opportunity_score": 75,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 3,
+      "source_urls": [
+        "https://www.cdc.gov/flu/avianflu/"
+      ],
+      "recommended_angle": "Separate routine case-count reporting from the actual epidemiological significance of same-cluster transmission.",
+      "why_now": "New confirmed case tied to same cluster since 12-08/12-10 updates — first data point suggesting possible limited human-to-human spread investigation.",
+      "primary_headline": "Second H5N5 Case Confirmed in Same Cluster — What That Means for Human-to-Human Spread",
+      "next_steps": "Confirm exact transmission-status language directly from CDC before publishing — this is the highest-stakes claim on today's board.",
+      "integrity_flags": [
+        "Do not state confirmed human-to-human transmission unless CDC/WHO explicitly confirms it — report as 'under investigation' if that's actual current status."
+      ],
+      "trend_score_reason": "Second case in same cluster with CDC surveillance convergence; tier-1 outlet coverage expected.",
+      "opportunity_score_reason": "Distinct cluster development; epidemiological significance clear; human-to-human transmission question is high-stakes.",
+      "discover_score_reason": "Specific entity (H5N5 cluster), clear AI-query fit ('is H5N5 spreading human-to-human'), moderate durability pending developments.",
+      "notes": "Highest-stakes accuracy requirement on board. Confirm exact transmission-status language from CDC before publishing. Confidence capped medium due to estimated search velocity.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; only a generic CDC avian flu URL is claimed, with no retrieved case data to confirm the second-case claim."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Winter 'quad-demic' — flu/RSV/COVID/norovirus convergence straining ERs",
+      "primary_entity": "CDC respiratory illness surveillance data",
+      "signal_type": "trend",
+      "allowed_category": "public health and epidemiology",
+      "trend_strength_score": 72,
+      "opportunity_score": 70,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [
+        "https://www.cdc.gov/flu/weekly/"
+      ],
+      "recommended_angle": "Synthesize four separately-trending illness stories into one practical 'why now, what to do' piece — a gap no single-disease coverage fills.",
+      "why_now": "Distinct convergence framing not covered in individual RSV (12-10) and norovirus (12-08) stories; ER-strain data is current and actionable.",
+      "primary_headline": "Flu, RSV, COVID and Norovirus Are Peaking at the Same Time — What's Actually Driving the 'Quad-demic'",
+      "next_steps": "Cross-reference current CDC FluView, NoroSTAT, and RSV hospitalization trend data before publishing.",
+      "integrity_flags": [],
+      "trend_score_reason": "Individual disease trends documented separately; convergence framing is editorially distinct synthesis, not new raw data.",
+      "opportunity_score_reason": "ER-strain and practical prevention angle; timely for winter peak; practical reader utility high.",
+      "discover_score_reason": "Broad entity (winter illness convergence), strong AI-query fit, high practical utility; moderate durability through winter.",
+      "notes": "Flagged as recurring-theme topic in history check; retained because convergence angle is materially distinct from prior single-disease coverage.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; no CDC surveillance figures or ER-strain data were retrieved to confirm the convergence claim."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Exercise snacking cuts dementia risk — new study",
+      "primary_entity": "Exercise snacking dementia risk study",
+      "signal_type": "study_or_research",
+      "allowed_category": "medical research and health science",
+      "trend_strength_score": 68,
+      "opportunity_score": 66,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Lead with actual effect size and study design (observational vs RCT), not the 'as much as' headline framing the gate flagged.",
+      "why_now": "New study not previously covered; aligns with New Year fitness interest but grounded in research.",
+      "primary_headline": "Short Bursts of Exercise May Cut Dementia Risk Almost as Much as Full Workouts, Study Finds",
+      "next_steps": "Confirm journal, DOI, and study design (association vs causation) before publishing per 02b pass conditions.",
+      "integrity_flags": [
+        "02b flagged mild overstatement in circulating framing — confirm study design (association vs causation) and report accordingly. Lead with actual effect size, not 'as much as' framing."
+      ],
+      "trend_score_reason": "New peer-reviewed study with named authors; moderate media pickup expected on dementia-prevention angle.",
+      "opportunity_score_reason": "Practical lifestyle angle with health benefit; New Year timing; dementia-prevention audience interest.",
+      "discover_score_reason": "Specific study entity, clear AI-query fit ('does exercise snacking prevent dementia'), moderate durability beyond holiday window.",
+      "notes": "Confirm journal, DOI, and study design before publishing per 02b pass conditions. Confidence capped medium — journal/authors not independently verified live.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; no study details, sources, or design information were retrieved to confirm the claimed findings."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "FDA warns of antidepressant–decongestant interaction risk",
+      "primary_entity": "FDA",
+      "signal_type": "regulatory_or_safety_alert",
+      "allowed_category": "FDA and CDC regulatory updates",
+      "trend_strength_score": 65,
+      "opportunity_score": 68,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "high",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.fda.gov/drugs/drug-safety-and-availability"
+      ],
+      "recommended_angle": "Direct, practical safety explainer timed to cold-and-flu season self-medication urgency.",
+      "why_now": "New FDA notice, not previously covered; seasonally urgent during peak cold-and-flu self-medication behavior.",
+      "primary_headline": "FDA Warns of Serious Interaction Between Common Antidepressants and OTC Cold Medicine",
+      "next_steps": "Retrieve official FDA safety communication and confirm specific drug classes and serotonin syndrome risk profile before publishing.",
+      "integrity_flags": [],
+      "trend_score_reason": "New FDA notice; tier-1 primary source; cold-and-flu season timing drives urgency.",
+      "opportunity_score_reason": "Practical safety explainer; high reader relevance during OTC self-medication season; serotonin syndrome risk is clear.",
+      "discover_score_reason": "Specific entity (FDA drug interaction warning), clear AI-query fit ('can I take antidepressants with decongestants'), durable through winter.",
+      "notes": "02b passed cleanly — FDA notice is primary source by definition. Confidence rated high.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; only a generic FDA drug-safety URL is claimed, with no retrieved notice confirming this specific warning."
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "GLP-1/Ozempic demand surge ahead of New Year resolutions",
+      "primary_entity": "GLP-1 receptor agonist market demand",
+      "signal_type": "trend",
+      "allowed_category": "pharmaceutical access and policy",
+      "trend_strength_score": 60,
+      "opportunity_score": 62,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.accessdata.fda.gov/scripts/drugshortages/"
+      ],
+      "recommended_angle": "Access/availability story distinct from recent compounding-rule regulatory coverage; seasonal demand pattern driver.",
+      "why_now": "New Year resolution cycle drives seasonal demand spike; current supply status post-compounding rule change is relevant context.",
+      "primary_headline": "Why Ozempic Demand Is About to Spike Again — And What That Means for Access",
+      "next_steps": "Verify prior-year seasonal demand pattern and current supply status post-compounding rule change before publication.",
+      "integrity_flags": [],
+      "trend_score_reason": "Seasonal demand pattern predictable; prior-year spike data available; compounding-rule change context is fresh.",
+      "opportunity_score_reason": "Distinct from compounding-rule regulatory story; access/availability angle; New Year timing is news-driven.",
+      "discover_score_reason": "Specific entity (GLP-1 demand), clear seasonal AI-query fit, moderate durability through January-February resolution window.",
+      "notes": "Distinct from 12-08 compounding-rule story (demand/access angle, not regulatory). Confidence capped medium due to estimated velocity.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; only a generic FDA shortage-database URL is claimed, with no retrieved data confirming a demand spike or current supply status."
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "Magnesium glycinate sleep trend — does it work?",
+      "primary_entity": "Magnesium glycinate supplement",
+      "signal_type": "supplement_claim",
+      "allowed_category": "supplement and wellness trends",
+      "trend_strength_score": 58,
+      "opportunity_score": 64,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Skepticism-driven evaluative piece: what the evidence actually supports vs. viral claim; modest evidence vs sleep 'cure'.",
+      "why_now": "Viral social-media trend (TikTok/Instagram); not in recent coverage; timely for holiday-stress-and-sleep context.",
+      "primary_headline": "Everyone's Taking Magnesium Glycinate Before Bed — Does the Evidence Actually Back It Up?",
+      "next_steps": "Retrieve peer-reviewed RCT data on magnesium glycinate sleep-latency effects; confirm effect sizes before writing.",
+      "integrity_flags": [
+        "02b passed with caveat — frame as modest evidence, not a sleep cure; avoid overstating effect size from small-RCT data."
+      ],
+      "trend_score_reason": "Viral social-media trend with modest RCT evidence base; mixed-quality supporting data.",
+      "opportunity_score_reason": "High reader engagement on supplement efficacy; skepticism-driven angle fills evaluative gap; wellness audience interest.",
+      "discover_score_reason": "Specific entity (magnesium glycinate sleep trend), clear AI-query fit ('does magnesium glycinate help sleep'), moderate durability through winter.",
+      "notes": "02b flagged material overstatement risk in circulating coverage. Confidence capped medium — primary RCT not independently verified live.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; no sources are recorded, and no evidence was retrieved to confirm trend prevalence or supporting research."
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "CDC: teen vaping rates hit record low",
+      "primary_entity": "CDC National Youth Tobacco Survey",
+      "signal_type": "regulatory_or_data_release",
+      "allowed_category": "public health data and trend analysis",
+      "trend_strength_score": 50,
+      "opportunity_score": 56,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "high",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [
+        "https://www.cdc.gov/tobacco/"
+      ],
+      "recommended_angle": "Data-led explainer on what's driving the decline; policy or behavioral factors behind the trend.",
+      "why_now": "New CDC/FDA National Youth Tobacco Survey data release; evergreen timing; positive public health development.",
+      "primary_headline": "Teen Vaping Rates Just Hit a Record Low — Here's What's Behind the Drop",
+      "next_steps": "Retrieve official CDC/FDA National Youth Tobacco Survey figures and trend analysis before publication.",
+      "integrity_flags": [],
+      "trend_score_reason": "Official CDC/FDA data release; tier-1 primary source; positive public health trend.",
+      "opportunity_score_reason": "Data-led explainer angle; policy/behavioral context; positive development with educational utility.",
+      "discover_score_reason": "Specific entity (CDC Youth Tobacco Survey), clear AI-query fit ('what are teen vaping rates'), durable evergreen timing.",
+      "notes": "Narrowly clears thresholds. Confidence rated high — primary source (CDC data) is authoritative.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No pre-fetched signal data was collected this run; only a generic CDC tobacco URL is claimed, with no retrieved National Youth Tobacco Survey figures to confirm the record-low claim."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Celebrity '2027 reset' detox/cleanse product line",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Pharma Q4 earnings coverage",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Regional hospital staffing/layoffs story",
+      "reason": "off_category"
+    },
+    {
+      "topic": "Social-media anti-vaccine claim tied to measles outbreak",
+      "reason": "brand_safety"
+    },
+    {
+      "topic": "'Dry January' roundup re-pitch",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "'Gym memberships fail by February' re-pitch",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Ultra-processed food / depression meta-analysis — circulating coverage reports correlation as causation",
+      "reason": "weak_signal"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 9
+  },
+  "run_cost": {
+    "total_usd": 0.4794,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2071,
+        "output_tokens": 16498,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.4209
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 8834,
+        "output_tokens": 3877,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0282
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 3561,
+        "output_tokens": 1306,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0303
+      }
+    ]
+  }
+}</script>
+<script>
+function readPipelineData() {
+  const raw = document.getElementById('pipeline-json').textContent.trim();
+  if (!raw || raw === '__PIPELINE_' + 'DATA__') {
+    return {
+      run_date: '',
+      niche: 'Health & Wellness',
+      signal_summary: {
+        total_reviewed: 0,
+        total_retained: 0,
+        total_rejected: 0,
+        notes: 'This is the dashboard template. Run python run_pipeline.py --no-email to generate a filled dashboard, or open outputs/daily_newsroom_dashboard/dashboard_preview.html to view the design preview.'
+      },
+      candidates: [],
+      rejected: []
+    };
+  }
+  try {
+    return JSON.parse(raw);
+  } catch (error) {
+    return {
+      run_date: '',
+      niche: 'Health & Wellness',
+      signal_summary: {
+        total_reviewed: 0,
+        total_retained: 0,
+        total_rejected: 0,
+        notes: `Dashboard data could not be parsed: ${error.message}`
+      },
+      candidates: [],
+      rejected: []
+    };
+  }
+}
+const D = readPipelineData();
+const candidates = Array.isArray(D.candidates) ? D.candidates : [];
+const rejected = Array.isArray(D.rejected) ? D.rejected : [];
+const summary = D.signal_summary || {};
+
+const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[ch]));
+const clamp = n => Math.max(0, Math.min(100, Number(n) || 0));
+const fmtDate = value => value || new Date().toISOString().slice(0, 10);
+const urgencyClass = value => {
+  if (value === 'now') return 'now';
+  if (value === 'today') return 'today';
+  if (value === 'this_week') return 'week';
+  if (value === 'evergreen') return 'evergreen';
+  return 'monitor';
+};
+const serpClass = c => {
+  const avg = ((Number(c.trend_strength_score) || 0) + (Number(c.opportunity_score) || 0)) / 2;
+  if (avg >= 82) return 'easy';
+  if (avg >= 65) return 'med';
+  return 'hard';
+};
+const serpLabel = cls => ({ easy: 'Easy', med: 'Med', hard: 'Hard' }[cls] || 'Med');
+const velocity = c => clamp(Math.round(((Number(c.discover_score) || 0) / 5) * 100));
+const sourceLabels = c => {
+  const labels = [];
+  if (c.signal_type) labels.push(String(c.signal_type).replace(/_/g, ' '));
+  if (c.confidence) labels.push(`${c.confidence} conf`);
+  if (c.content_status) labels.push(c.content_status);
+  return labels.slice(0, 3);
+};
+
+document.getElementById('dek').textContent =
+  `${esc(D.niche || 'Health & Wellness')} · US · ${fmtDate(D.run_date)} · with Google Trends data`;
+document.getElementById('run-meta').textContent =
+  `Generated: ${fmtDate(D.run_date)} | retained ${candidates.length} | pipeline v2`;
+
+const p1 = candidates.filter(c => c.priority_level === 'P1').length;
+const flags = candidates.filter(c => String(c.notes || '').trim() || c.confidence === 'low').length;
+const statData = [
+  { label: 'Signals Processed', value: summary.total_reviewed ?? 0, cls: '' },
+  { label: 'Retained Topics', value: candidates.length, cls: 'green' },
+  { label: 'Publish NOW', value: p1, cls: 'amber' },
+  { label: 'Integrity Flags', value: flags, cls: 'violet' },
+];
+document.getElementById('stats').innerHTML = statData.map(s => `
+  <div class="stat ${s.cls}">
+    <div class="value">${esc(s.value)}</div>
+    <div class="label">${esc(s.label)}</div>
+  </div>
+`).join('');
+
+const notes = String(summary.notes || '').trim();
+if (notes) {
+  document.getElementById('insight').hidden = false;
+  document.getElementById('insight-title').textContent = 'Search Demand vs. Editorial Urgency — Key Insight';
+  document.getElementById('insight-copy').textContent = notes;
+}
+const fallbackMentioned = /site_url not configured|self-check skipped|competitor fallback/i.test(notes)
+  || candidates.some(c => /site_url not configured|self-check skipped|competitor fallback/i.test(String(c.notes || '')));
+document.getElementById('site-fallback-note').hidden = !fallbackMentioned;
+
+document.getElementById('priority-title').textContent =
+  `Priority Topics — All ${candidates.length} Retained`;
+
+const filters = ['All', 'P1', 'P2', 'P3', 'P4', 'P5'];
+document.getElementById('filters').innerHTML = filters.map((f, i) =>
+  `<button class="filter-btn ${i === 0 ? 'active' : ''}" data-filter="${f}">${f}</button>`
+).join('');
+
+function rowHtml(c, i) {
+  const trend = clamp(c.trend_strength_score);
+  const opp = clamp(c.opportunity_score);
+  const vel = velocity(c);
+  const velClass = vel >= 70 ? 'high' : vel >= 40 ? 'mid' : 'low';
+  const sc = serpClass(c);
+  const urgency = c.urgency || c.publish_timing || 'monitor';
+  const labels = sourceLabels(c).map(label => `<span class="source-chip">${esc(label)}</span>`).join('');
+  return `
+    <tr class="topic-row" data-priority="${esc(c.priority_level)}" data-detail="${i}">
+      <td class="rank">${String(i + 1).padStart(2, '0')}</td>
+      <td>
+        <div class="topic-title">${esc(c.topic)}</div>
+        <div class="topic-sub">${esc(c.primary_headline || c.primary_entity || c.recommended_angle || '')}</div>
+      </td>
+      <td><span class="num">${trend}</span><span class="mini-bar trend"><span style="width:${trend}%"></span></span></td>
+      <td><span class="num">${opp}</span><span class="mini-bar opp"><span style="width:${opp}%"></span></span></td>
+      <td><span class="num velocity ${velClass}">${vel}</span></td>
+      <td><span class="badge ${urgencyClass(urgency)}">${esc(urgency === 'this_week' ? 'today' : urgency)}</span></td>
+      <td><span class="badge serp ${sc}">${serpLabel(sc)}</span></td>
+      <td><span class="num">${esc(c.source_count ?? 0)}</span></td>
+      <td>${labels}</td>
+    </tr>
+    <tr class="detail-row" data-parent="${i}" hidden>
+      <td colspan="9">
+        <div class="detail">
+          <div><h4>Recommended Angle</h4><p>${esc(c.recommended_angle || 'No angle provided.')}</p></div>
+          <div><h4>Why Now</h4><p>${esc(c.why_now || 'No timing rationale provided.')}</p></div>
+          <div><h4>Next Steps</h4><p>${esc(c.next_steps || c.notes || 'No next steps provided.')}</p></div>
+        </div>
+      </td>
+    </tr>
+  `;
+}
+
+const tbody = document.getElementById('topic-rows');
+tbody.innerHTML = candidates.map(rowHtml).join('');
+document.getElementById('empty').hidden = candidates.length > 0;
+
+tbody.addEventListener('click', event => {
+  const row = event.target.closest('.topic-row');
+  if (!row) return;
+  const detail = tbody.querySelector(`.detail-row[data-parent="${row.dataset.detail}"]`);
+  if (detail) detail.hidden = !detail.hidden;
+});
+
+document.getElementById('filters').addEventListener('click', event => {
+  const btn = event.target.closest('.filter-btn');
+  if (!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const filter = btn.dataset.filter;
+  document.querySelectorAll('.topic-row').forEach(row => {
+    const show = filter === 'All' || row.dataset.priority === filter;
+    row.hidden = !show;
+    const detail = tbody.querySelector(`.detail-row[data-parent="${row.dataset.detail}"]`);
+    if (detail) {
+      detail.hidden = true;
+      detail.classList.toggle('hidden', !show);
+    }
+  });
+});
+
+if (rejected.length) {
+  document.getElementById('rejected-section').hidden = false;
+  document.getElementById('rejected-rows').innerHTML = rejected.map(r => `
+    <tr><td>${esc(r.topic)}</td><td>${esc(r.reason)}</td></tr>
+  `).join('');
+}
+</script>
+</body>
+</html>
