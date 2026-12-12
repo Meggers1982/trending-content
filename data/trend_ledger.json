@@ -2411,6 +2411,11 @@
      "date": "2026-12-09",
      "detail": "H5N5 avian flu — suspected cluster escalation",
      "event": "new-signal"
+    },
+    {
+     "date": "2026-12-12",
+     "detail": "H5N5 avian flu — second confirmed case in cluster",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "This would be a real escalation from the single case covered Nov 8, which is why it gets a new item rather than being attached to that one. The only support is one newsroom feed and the generic CDC avian flu page, with fact check marked unverifiable. Confirm the exact CDC wording before it runs. If CDC hasn't said it, the item dies.",
@@ -2420,6 +2425,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "h5n5 avian flu second confirmed case in cluster",
     "h5n5 avian flu suspected cluster escalation",
     "h5n5 avian influenza risk level raised suspected transmission cluster"
    ],
@@ -2664,6 +2670,60 @@
    ],
    "title": "Is it real? 'Most New Year's gym memberships are dead by February': tracing the attrition stat everyone repeats",
    "why_now": "Resolution season starts in three weeks. A late-December Wednesday post would land just before the January gym surge, when the stat gets repeated everywhere."
+  },
+  "2026-12-12-fda-flags-an-antidepressant-decongestant-interacti": {
+   "angle": "A short, useful item for the many people on antidepressants who grab an over-the-counter cold medicine without a second thought. Name which antidepressant classes and which decongestants are involved, what the risk actually is (blood pressure spikes, serotonin effects), and which pharmacist-approved alternatives exist.",
+   "beat": "women's health and the mind",
+   "confidence": "medium",
+   "created": "2026-12-12",
+   "evidence": [
+    "https://www.fda.gov/drugs/drug-safety-and-availability"
+   ],
+   "history": [
+    {
+     "date": "2026-12-12",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Unverified. The source is the general FDA drug safety page, not the notice itself. The MAOI–pseudoephedrine interaction is long established, so the key check is whether this notice is new and covers broader classes such as SSRIs and SNRIs, or simply restates old labeling. Run it only if the actual notice is found.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "fda warns of antidepressant decongestant interaction risk"
+   ],
+   "title": "FDA flags an antidepressant–decongestant interaction just as cold season peaks: which meds, which cold pills, and what to take instead",
+   "why_now": "It is a new FDA safety notice arriving during peak cold-and-flu self-medication."
+  },
+  "2026-12-12-the-us-loses-measles-elimination-status-what-the-d": {
+   "angle": "Explain what elimination status means: 12 months of continuous transmission of one chain, judged against international criteria and not just a case count. Then cover what losing it changes in practice, from surveillance funding and travel advisories to vaccine policy and international standing. This is a policy story, not another case-count update.",
+   "beat": "public health",
+   "confidence": "medium",
+   "created": "2026-12-12",
+   "evidence": [
+    "https://www.cdc.gov/"
+   ],
+   "history": [
+    {
+     "date": "2026-12-12",
+     "detail": "pitch",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Shaky until verified. The only source is the cdc.gov homepage, and the fact-check came back unverifiable. Loss of elimination status is normally assessed through PAHO/WHO verification, not a CDC announcement alone, so who made the determination and whether it is final must be confirmed before anything is drafted. The '17th state' figure also needs a primary source. If the determination is real, an outlet would pay for the explainer. If it is only being discussed or projected, this becomes a 'how close are we' story instead.",
+   "route": "pitch",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "measles outbreak elimination status formally revoked 17th state"
+   ],
+   "title": "The US loses measles elimination status: what the designation is, who decides, and what actually changes now",
+   "why_now": "A formal elimination-status determination would be the first loss since the US was declared measles-free in 2000. That is a new, distinct beat beyond the 12-08 roundup on the first child death and 15th state."
   }
  },
  "runs": [
@@ -3515,6 +3575,26 @@
     "tfm": 1
    },
    "watching": 0
+  },
+  {
+   "collected": {
+    "newsroom": 20,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1367,
+   "date": "2026-12-12",
+   "dropped": 5,
+   "due": 9,
+   "ideas": 2,
+   "model": "claude-opus-5-5",
+   "notes": "All nine terms came from a single newsroom pipeline with no search-side corroboration, and every one has an unverifiable fact-check, so nothing is high confidence today. Several are continuations of stories already in the queue: H5N5, deli meat Listeria, exercise snacks, and the flu, RSV and norovirus pieces now repackaged as a 'quad-demic'. The deli recall names no brand and no notice was retrieved, so it could be the November recall resurfacing. Magnesium glycinate is a good 'is it real?' candidate, but TFM already has two ideas routed this week; if it keeps rising, consider it for TFM or a menopause sleep brief.",
+   "routes": {
+    "pitch": 1,
+    "roundup": 1
+   },
+   "watching": 1
   }
  ],
  "terms": {
@@ -11110,6 +11190,25 @@
    ],
    "status": "kept",
    "term": "CDC surveillance: infant RSV hospitalizations running ahead of the last three seasons"
+  },
+  "cdc teen vaping rates hit record low": {
+   "drop_reason": "not-selected",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 56,
+     "profile": "daily-pipeline",
+     "score": 50,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "CDC: teen vaping rates hit record low"
   },
   "cdc updates rsv vaccine guidance for older adults": {
    "drop_reason": null,
@@ -20019,6 +20118,25 @@
    "status": "pending",
    "term": "Exercise and Alzheimer's Risk: The Mechanism Scientists Just Discovered"
   },
+  "exercise snacking cuts dementia risk new study": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 66,
+     "profile": "daily-pipeline",
+     "score": 68,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Exercise snacking cuts dementia risk — new study"
+  },
   "exercise snacks mortality risk meta analysis": {
    "drop_reason": null,
    "first_seen": "2026-12-03",
@@ -22025,6 +22143,25 @@
    "status": "kept",
    "term": "FDA warns consumers after counterfeit semaglutide/tirzepatide vials test positive for contamination"
   },
+  "fda warns of antidepressant decongestant interaction risk": {
+   "drop_reason": null,
+   "first_seen": "2026-12-12",
+   "idea": "2026-12-12-fda-flags-an-antidepressant-decongestant-interacti",
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 65,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "FDA warns of antidepressant–decongestant interaction risk"
+  },
   "featherstone nutrition": {
    "drop_reason": null,
    "first_seen": "2026-10-10",
@@ -24001,6 +24138,25 @@
    "status": "pending",
    "term": "glp-1 medications beyond weight management"
   },
+  "glp 1 ozempic demand surge ahead of new year resolutions": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 60,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "GLP-1/Ozempic demand surge ahead of New Year resolutions"
+  },
   "glp 1 receptor agonists and cardiovascular outcomes landmark nejm rct results august 2026": {
    "drop_reason": null,
    "first_seen": "2026-08-05",
@@ -25072,6 +25228,25 @@
    ],
    "status": "pending",
    "term": "H5N1 bird flu — new human exposure cases and farm worker surveillance data"
+  },
+  "h5n5 avian flu second confirmed case in cluster": {
+   "drop_reason": null,
+   "first_seen": "2026-12-12",
+   "idea": "2026-12-08-cdc-raises-its-h5n5-bird-flu-risk-level-over-a-sus",
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 75,
+     "profile": "daily-pipeline",
+     "score": 86,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "H5N5 avian flu — second confirmed case in cluster"
   },
   "h5n5 avian flu suspected cluster escalation": {
    "drop_reason": null,
@@ -27733,6 +27908,25 @@
    ],
    "status": "pending",
    "term": "holafly us states natural beauty"
+  },
+  "holiday deli meat listeria recall": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 80,
+     "profile": "daily-pipeline",
+     "score": 84,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Holiday deli meat Listeria recall"
   },
   "holiday gathering food safety norovirus foodborne illness": {
    "drop_reason": "already-covered",
@@ -35000,6 +35194,25 @@
    "status": "held",
    "term": "Magnesium glycinate for sleep and anxiety (social trend)"
   },
+  "magnesium glycinate sleep trend does it work": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 64,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Magnesium glycinate sleep trend — does it work?"
+  },
   "magnesium supplement recall fda announces removal of popular magnesium product": {
    "drop_reason": null,
    "first_seen": "2026-06-24",
@@ -35932,6 +36145,25 @@
    ],
    "status": "kept",
    "term": "Measles outbreak — 16th state, elimination status at risk"
+  },
+  "measles outbreak elimination status formally revoked 17th state": {
+   "drop_reason": null,
+   "first_seen": "2026-12-12",
+   "idea": "2026-12-12-the-us-loses-measles-elimination-status-what-the-d",
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 78,
+     "profile": "daily-pipeline",
+     "score": 89,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Measles outbreak — elimination status formally revoked, 17th state"
   },
   "measles outbreak expands to new exposure site": {
    "drop_reason": "too-thin",
@@ -60598,6 +60830,25 @@
    ],
    "status": "dropped",
    "term": "Winter indoor air quality and respiratory health"
+  },
+  "winter quad demic flu rsv covid norovirus convergence straining ers": {
+   "drop_reason": "already-covered",
+   "first_seen": "2026-12-12",
+   "idea": null,
+   "judged_on": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 72,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Winter 'quad-demic' — flu/RSV/COVID/norovirus convergence straining ERs"
   },
   "winter respiratory virus season flu rsv covid": {
    "drop_reason": "too-thin",

@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "id": "2026-12-12-fda-flags-an-antidepressant-decongestant-interacti",
+   "title": "FDA flags an antidepressant–decongestant interaction just as cold season peaks: which meds, which cold pills, and what to take instead",
+   "created": "2026-12-12",
+   "angle": "A short, useful item for the many people on antidepressants who grab an over-the-counter cold medicine without a second thought. Name which antidepressant classes and which decongestants are involved, what the risk actually is (blood pressure spikes, serotonin effects), and which pharmacist-approved alternatives exist.",
+   "why_now": "It is a new FDA safety notice arriving during peak cold-and-flu self-medication.",
+   "is_it_real": "Unverified. The source is the general FDA drug safety page, not the notice itself. The MAOI–pseudoephedrine interaction is long established, so the key check is whether this notice is new and covers broader classes such as SSRIs and SNRIs, or simply restates old labeling. Run it only if the actual notice is found.",
+   "evidence": [
+    "https://www.fda.gov/drugs/drug-safety-and-availability"
+   ],
+   "terms": [
+    "FDA warns of antidepressant–decongestant interaction risk"
+   ],
+   "status": "routed"
+  },
   {
    "id": "2026-12-10-a-new-multi-state-egg-recall-over-salmonella-which",
    "title": "A new multi-state egg recall over Salmonella: which eggs, which stores, and what to do if you already ate them",
@@ -51,6 +66,7 @@
     "https://www.cdc.gov/flu/avianflu"
    ],
    "terms": [
+    "H5N5 avian flu — second confirmed case in cluster",
     "H5N5 avian flu — suspected cluster escalation",
     "H5N5 avian influenza — risk level raised, suspected transmission cluster"
    ],

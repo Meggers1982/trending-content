@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-12",
+ "ideas": [
+  {
+   "id": "2026-12-12-the-us-loses-measles-elimination-status-what-the-d",
+   "title": "The US loses measles elimination status: what the designation is, who decides, and what actually changes now",
+   "created": "2026-12-12",
+   "route": "pitch",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "Explain what elimination status means: 12 months of continuous transmission of one chain, judged against international criteria and not just a case count. Then cover what losing it changes in practice, from surveillance funding and travel advisories to vaccine policy and international standing. This is a policy story, not another case-count update.",
+   "why_now": "A formal elimination-status determination would be the first loss since the US was declared measles-free in 2000. That is a new, distinct beat beyond the 12-08 roundup on the first child death and 15th state.",
+   "is_it_real": "Shaky until verified. The only source is the cdc.gov homepage, and the fact-check came back unverifiable. Loss of elimination status is normally assessed through PAHO/WHO verification, not a CDC announcement alone, so who made the determination and whether it is final must be confirmed before anything is drafted. The '17th state' figure also needs a primary source. If the determination is real, an outlet would pay for the explainer. If it is only being discussed or projected, this becomes a 'how close are we' story instead.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.cdc.gov/"
+   ],
+   "terms": [
+    "measles outbreak elimination status formally revoked 17th state"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "event": "routed",
+     "detail": "pitch"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Measles outbreak — elimination status formally revoked, 17th state",
+     "speed": "new",
+     "first_seen": "2026-12-12",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-12",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 89,
+       "opportunity": 78
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-fda-flags-an-antidepressant-decongestant-interacti",
+   "title": "FDA flags an antidepressant–decongestant interaction just as cold season peaks: which meds, which cold pills, and what to take instead",
+   "created": "2026-12-12",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "women's health and the mind",
+   "angle": "A short, useful item for the many people on antidepressants who grab an over-the-counter cold medicine without a second thought. Name which antidepressant classes and which decongestants are involved, what the risk actually is (blood pressure spikes, serotonin effects), and which pharmacist-approved alternatives exist.",
+   "why_now": "It is a new FDA safety notice arriving during peak cold-and-flu self-medication.",
+   "is_it_real": "Unverified. The source is the general FDA drug safety page, not the notice itself. The MAOI–pseudoephedrine interaction is long established, so the key check is whether this notice is new and covers broader classes such as SSRIs and SNRIs, or simply restates old labeling. Run it only if the actual notice is found.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.fda.gov/drugs/drug-safety-and-availability"
+   ],
+   "terms": [
+    "fda warns of antidepressant decongestant interaction risk"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "FDA warns of antidepressant–decongestant interaction risk",
+     "speed": "new",
+     "first_seen": "2026-12-12",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-12",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 65,
+       "opportunity": 68
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 5,
+ "watching": 1,
+ "notes": "All nine terms came from a single newsroom pipeline with no search-side corroboration, and every one has an unverifiable fact-check, so nothing is high confidence today. Several are continuations of stories already in the queue: H5N5, deli meat Listeria, exercise snacks, and the flu, RSV and norovirus pieces now repackaged as a 'quad-demic'. The deli recall names no brand and no notice was retrieved, so it could be the November recall resurfacing. Magnesium glycinate is a good 'is it real?' candidate, but TFM already has two ideas routed this week; if it keeps rising, consider it for TFM or a menopause sleep brief.",
+ "cost_usd": 0.1367
+}
