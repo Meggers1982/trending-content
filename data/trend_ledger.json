@@ -2724,6 +2724,31 @@
    ],
    "title": "The US loses measles elimination status: what the designation is, who decides, and what actually changes now",
    "why_now": "A formal elimination-status determination would be the first loss since the US was declared measles-free in 2000. That is a new, distinct beat beyond the 12-08 roundup on the first child death and 15th state."
+  },
+  "2026-12-13-holiday-heart-syndrome-how-a-night-of-heavy-party": {
+   "angle": "A short, useful item for the holiday-season Friday issue. Name the pattern: binge drinking, not a glass of wine, is linked to acute atrial fibrillation in people with no heart disease. Give the symptoms worth an ER trip (racing or irregular heartbeat, chest pain, fainting), and frame it alongside the issue's other holiday health items.",
+   "beat": "aging, body and metabolism / cardiometabolic",
+   "confidence": "medium",
+   "created": "2026-12-13",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-13",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "The phenomenon is a long-recognized clinical term with an established literature tying binge-pattern drinking to acute AFib episodes. This trend, though, is a newsroom-generated seasonal angle with no search-spike data and no sources attached. There is no new study or news peg, so it's an evergreen reminder, not news. The writer needs to source the mechanism and the binge-pattern caveat from primary literature and avoid implying moderate drinking causes arrhythmia.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "holiday heart syndrome alcohol triggered arrhythmia during the holidays"
+   ],
+   "title": "'Holiday heart syndrome': how a night of heavy party drinking can tip a healthy heart into AFib, and what the warning signs are",
+   "why_now": "Peak office-party and New Year's drinking runs from mid-December through Dec 31. The item lands in the Friday issues before both."
   }
  },
  "runs": [
@@ -3595,6 +3620,25 @@
     "roundup": 1
    },
    "watching": 1
+  },
+  {
+   "collected": {
+    "newsroom": 16,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.0793,
+   "date": "2026-12-13",
+   "dropped": 2,
+   "due": 3,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "A light day: all three terms are self-generated seasonal angles from the newsroom radar, not observed search spikes, and none came with sources. Holiday heart syndrome clears the roundup bar as a timely, useful item. The cold-snap piece hinges on an unconfirmed weather event and is generic. The intermittent fasting idea is a predictable January pattern on a saturated topic that we touched in a November roundup; if a new IF study lands in January, that's the story to catch instead.",
+   "routes": {
+    "roundup": 1
+   },
+   "watching": 0
   }
  ],
  "terms": {
@@ -23322,6 +23366,25 @@
    "status": "pending",
    "term": "fromm dog food"
   },
+  "frostbite hypothermia risk during december cold snap": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-13",
+   "idea": null,
+   "judged_on": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "opportunity": 72,
+     "profile": "daily-pipeline",
+     "score": 63,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Frostbite/hypothermia risk during December cold snap"
+  },
   "frozen blueberry e coli outbreak grows to 17 illnesses across 19 states": {
    "drop_reason": null,
    "first_seen": "2026-09-06",
@@ -27946,6 +28009,25 @@
    ],
    "status": "dropped",
    "term": "Holiday Gathering Food Safety (Norovirus/Foodborne Illness)"
+  },
+  "holiday heart syndrome alcohol triggered arrhythmia during the holidays": {
+   "drop_reason": null,
+   "first_seen": "2026-12-13",
+   "idea": "2026-12-13-holiday-heart-syndrome-how-a-night-of-heavy-party",
+   "judged_on": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "opportunity": 76,
+     "profile": "daily-pipeline",
+     "score": 60,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Holiday Heart Syndrome — alcohol-triggered arrhythmia during the holidays"
   },
   "holiday stress and the gut brain axis": {
    "drop_reason": "too-thin",
@@ -60518,6 +60600,25 @@
    ],
    "status": "dropped",
    "term": "Why heart attacks spike in cold weather — what the data actually shows"
+  },
+  "why intermittent fasting searches spike every january": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-13",
+   "idea": null,
+   "judged_on": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "sightings": [
+    {
+     "date": "2026-12-13",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 52,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Why intermittent fasting searches spike every January"
   },
   "why is desantis not running for governor": {
    "drop_reason": null,

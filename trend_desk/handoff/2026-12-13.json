@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-13",
+ "ideas": [
+  {
+   "id": "2026-12-13-holiday-heart-syndrome-how-a-night-of-heavy-party",
+   "title": "'Holiday heart syndrome': how a night of heavy party drinking can tip a healthy heart into AFib, and what the warning signs are",
+   "created": "2026-12-13",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "aging, body and metabolism / cardiometabolic",
+   "angle": "A short, useful item for the holiday-season Friday issue. Name the pattern: binge drinking, not a glass of wine, is linked to acute atrial fibrillation in people with no heart disease. Give the symptoms worth an ER trip (racing or irregular heartbeat, chest pain, fainting), and frame it alongside the issue's other holiday health items.",
+   "why_now": "Peak office-party and New Year's drinking runs from mid-December through Dec 31. The item lands in the Friday issues before both.",
+   "is_it_real": "The phenomenon is a long-recognized clinical term with an established literature tying binge-pattern drinking to acute AFib episodes. This trend, though, is a newsroom-generated seasonal angle with no search-spike data and no sources attached. There is no new study or news peg, so it's an evergreen reminder, not news. The writer needs to source the mechanism and the binge-pattern caveat from primary literature and avoid implying moderate drinking causes arrhythmia.",
+   "confidence": "medium",
+   "evidence": [],
+   "terms": [
+    "holiday heart syndrome alcohol triggered arrhythmia during the holidays"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Holiday Heart Syndrome — alcohol-triggered arrhythmia during the holidays",
+     "speed": "new",
+     "first_seen": "2026-12-13",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-13",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 60,
+       "opportunity": 76
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 2,
+ "watching": 0,
+ "notes": "A light day: all three terms are self-generated seasonal angles from the newsroom radar, not observed search spikes, and none came with sources. Holiday heart syndrome clears the roundup bar as a timely, useful item. The cold-snap piece hinges on an unconfirmed weather event and is generic. The intermittent fasting idea is a predictable January pattern on a saturated topic that we touched in a November roundup; if a new IF study lands in January, that's the story to catch instead.",
+ "cost_usd": 0.0793
+}
