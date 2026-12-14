@@ -3639,6 +3639,23 @@
     "roundup": 1
    },
    "watching": 0
+  },
+  {
+   "collected": {
+    "newsroom": 14,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.065,
+   "date": "2026-12-14",
+   "dropped": 2,
+   "due": 2,
+   "ideas": 0,
+   "model": "claude-opus-5-5",
+   "notes": "Both terms today came from the newsroom pipeline rather than search or news radars. Neither has an attached source, the fact-checks are marked unverifiable, and there is no news peg. The blood-sugar 'rebound' assumes holiday eating causes measurable insulin resistance, which needs a primary study before anyone writes it. The January injury 'spike' has no injury data behind it and sits close to the Dec 11 gym-attrition TFM post. If a real dataset turns up (CPSC/NEISS sports-injury counts by month, or a study on short-term overfeeding and glucose), either could come back as a roundup item in early January. Zero ideas is the right call today.",
+   "routes": {},
+   "watching": 0
   }
  ],
  "terms": {
@@ -45013,6 +45030,25 @@
    "status": "kept",
    "term": "Post-approval access and cost questions for new anti-amyloid Alzheimer's drug"
   },
+  "post holiday blood sugar rebound why glucose spikes after new year s indulgence": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-14",
+   "idea": null,
+   "judged_on": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "opportunity": 58,
+     "profile": "daily-pipeline",
+     "score": 42,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Post-Holiday Blood Sugar Rebound — why glucose spikes after New Year's indulgence"
+  },
   "post pop depression": {
    "drop_reason": "off-beat",
    "first_seen": "2026-11-04",
@@ -53269,6 +53305,25 @@
    ],
    "status": "kept",
    "term": "The holiday weight gain myth — what research actually shows about seasonal weight change"
+  },
+  "the injury spike behind january gym comebacks why returning to exercise injuries rise not just dropout": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-14",
+   "idea": null,
+   "judged_on": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "sightings": [
+    {
+     "date": "2026-12-14",
+     "opportunity": 56,
+     "profile": "daily-pipeline",
+     "score": 40,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "The Injury Spike Behind January Gym Comebacks — why returning-to-exercise injuries rise, not just dropout"
   },
   "the lion zen wellness spa": {
    "drop_reason": null,
