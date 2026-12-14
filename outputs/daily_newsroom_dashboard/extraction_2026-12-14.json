@@ -1,0 +1,141 @@
+{
+  "run_date": "2026-12-14",
+  "niche": "Health & Wellness",
+  "signal_summary": {
+    "total_reviewed": 7,
+    "total_retained": 2,
+    "total_rejected": 5,
+    "tools_active": [
+      "recent_coverage_log"
+    ],
+    "tools_unavailable": [
+      "SERPAPI_NEWS_SEARCH",
+      "SERPAPI_SEARCH",
+      "COMPOSIO_SEARCH_TRENDS",
+      "ExaSearch",
+      "Reddit",
+      "Google News Radar"
+    ],
+    "notes": "Degraded mode run — no live SerpAPI, Google Trends, or Google News Radar data available. Both retained candidates are evergreen, low-confidence (P4) pending live verification. Recurring measles and H5N5 topics flagged as stale without fresh development confirmation. Recommend re-run via run_pipeline.py for full instrumentation."
+  },
+  "candidates": [
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "Post-Holiday Blood Sugar Rebound — why glucose spikes after New Year's indulgence",
+      "primary_entity": "blood glucose / postprandial glycemic response",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 42,
+      "opportunity_score": 58,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "Explain the physiological mechanism (insulin resistance after sustained holiday eating) rather than another 'detox' framing — distinct from Dry January/fasting coverage already published.",
+      "why_now": "Seasonal evergreen window (early-mid January content needs to be built now); no fresh news hook — relies on recurring annual search pattern, not a breaking signal.",
+      "primary_headline": "Why Your Blood Sugar Spikes After the Holidays (And What Actually Resets It)",
+      "next_steps": "Hold for live SerpAPI/Trends confirmation of search velocity before scheduling; source CDC/ADA guidance + an RDN quote at brief stage.",
+      "integrity_flags": [
+        "Do not publish without sourcing CDC/ADA guidance or a peer-reviewed reference — no primary source attached yet."
+      ],
+      "trend_score_reason": "Estimated score based on seasonal evergreen pattern; no live Google Trends velocity data available this run.",
+      "opportunity_score_reason": "Distinct angle vs. saturated Dry January/fasting coverage; moderate editorial gap but limited news hook confidence.",
+      "discover_score_reason": "Evergreen search topic with recurring seasonal demand; low discovery novelty without live SERP verification.",
+      "notes": "Estimated scores only — no live Google Trends or news data available this run. Confidence capped low. Requires live SerpAPI/Trends confirmation before moving past P4.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run; claims about glycemic mechanism cannot be checked either way, consistent with existing flag noting missing CDC/ADA or peer-reviewed sourcing."
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "The Injury Spike Behind January Gym Comebacks — why returning-to-exercise injuries rise, not just dropout",
+      "primary_entity": "exercise-related injury (deconditioning)",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "fitness and exercise science",
+      "trend_strength_score": 40,
+      "opportunity_score": 56,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 0,
+      "source_urls": [],
+      "recommended_angle": "Distinct from the already-published 'why memberships fail by February' adherence angle — this one is injury/physiology-focused (deconditioning, overuse, form breakdown after a layoff).",
+      "why_now": "Companion evergreen piece to the Dec 11 gym-adherence story; same seasonal window, different reader need (safety, not motivation).",
+      "primary_headline": "The Real Reason January Gym Comebacks Lead to Injury",
+      "next_steps": "Confirm this doesn't read as duplicative of the Dec 11 piece at the brief stage; source a sports-medicine physician or PT quote; needs live SERP gap check.",
+      "integrity_flags": [
+        "Verify this doesn't overlap materially with the Dec 11 gym-adherence story before assigning — check SERP/self-coverage with live tools first."
+      ],
+      "trend_score_reason": "Estimated score based on seasonal gym-return pattern; no live Google Trends velocity data available this run.",
+      "opportunity_score_reason": "Safety angle differentiates from existing adherence coverage; moderate opportunity pending duplicate-detection confirmation.",
+      "discover_score_reason": "Evergreen seasonal topic with recurring January demand; low discovery novelty without live SERP verification.",
+      "notes": "Estimated scores only — no live data this run. Confidence capped low. Requires direct comparison check against Dec 11 gym-adherence piece before commissioning to confirm true differentiation.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run; no evidence available to confirm or refute the injury-spike claim or its distinctness from the Dec 11 adherence story, as already flagged."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Measles outbreak (further escalation)",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "H5N5 avian flu cluster update",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Winter quad-demic (flu/RSV/COVID/norovirus)",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "GLP-1/Ozempic New Year demand surge",
+      "reason": "duplicate"
+    },
+    {
+      "topic": "Dry January / intermittent fasting seasonal spike",
+      "reason": "duplicate"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 2
+  },
+  "run_cost": {
+    "total_usd": 0.3444,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2380,
+        "output_tokens": 9944,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.3235
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 6020,
+        "output_tokens": 1156,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0118
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 1659,
+        "output_tokens": 272,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0091
+      }
+    ]
+  }
+}
