@@ -3,6 +3,42 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-15'
+  niche: health and wellness
+  signals_reviewed: 16
+  topics_retained: 7
+  topics_rejected: 9
+  p1_count: 1
+  p2_count: 3
+  p3_count: 2
+  p4_count: 1
+  p5_count: 0
+  integrity_flags: 4
+  top_topic: H5N5 avian flu — risk assessment raised amid suspected transmission cluster
+  key_themes:
+  - H5N5 avian flu — risk assessment raised amid suspected transmission cluster
+  - Measles outbreak expands to an additional state; case milestone reached
+  - Walking pneumonia (Mycoplasma) cases rising among school-age kids this winter
+  - Children's antibiotic and fever-reducer shortages during peak quad-demic season
+  - New study links ultra-processed food intake to elevated depression risk
+  - NYE alcohol poisoning and binge-drinking ER visits — what the data shows
+  - '''Protein maxing'' — high-protein diet searches spike ahead of New Year resolutions'
+  tools_used:
+  - web_search
+  tools_unavailable:
+  - serpapi
+  - google_trends
+  - rss_reader
+  - reddit_api
+  - social_search
+  - exa_search
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-15.html
+  estimated_cost_usd: 0.4887
+  notes: No live SerpAPI or Google Trends data available this session; all candidates scored on estimated
+    search velocity. Measles and H5N5 flagged recurring (3+ prior runs) — retain today pending verified
+    new development. Five duplicates rejected against Dec 12 ledger; one supplement claim rejected at
+    Skill 02b gate. Confidence capped medium-or-lower across all candidates. This run is a structured
+    draft board, not publish-ready output.
 - run_date: '2026-12-14'
   niche: Health & Wellness
   signals_reviewed: 7

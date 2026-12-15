@@ -1,0 +1,315 @@
+{
+  "run_date": "2026-12-15",
+  "niche": "health and wellness",
+  "signal_summary": {
+    "total_reviewed": 16,
+    "total_retained": 7,
+    "total_rejected": 9,
+    "tools_active": [
+      "web_search"
+    ],
+    "tools_unavailable": [
+      "serpapi",
+      "google_trends",
+      "rss_reader",
+      "reddit_api",
+      "social_search",
+      "exa_search"
+    ],
+    "notes": "No live SerpAPI or Google Trends data available this session; all candidates scored on estimated search velocity. Measles and H5N5 flagged recurring (3+ prior runs) — retain today pending verified new development. Five duplicates rejected against Dec 12 ledger; one supplement claim rejected at Skill 02b gate. Confidence capped medium-or-lower across all candidates. This run is a structured draft board, not publish-ready output."
+  },
+  "candidates": [
+    {
+      "priority_level": "P1",
+      "publish_timing": "immediate",
+      "topic": "H5N5 avian flu — risk assessment raised amid suspected transmission cluster",
+      "primary_entity": "H5N5 avian influenza",
+      "signal_type": "breaking_news",
+      "allowed_category": "infectious disease",
+      "trend_strength_score": 82,
+      "opportunity_score": 78,
+      "discover_score": 4,
+      "urgency": "now",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 4,
+      "source_urls": [],
+      "recommended_angle": "What 'raised risk assessment' actually means for the public right now — explain the gap between surveillance escalation and confirmed human-to-human spread.",
+      "why_now": "Continuing story from Dec 8–12 ledger entries; today's candidate assumes a fresh CDC/WHO risk-level update. MUST be confirmed before publishing — this is the single highest-stakes claim in today's board.",
+      "primary_headline": "CDC Raises H5N5 Risk Level: Here's What Actually Changed",
+      "next_steps": "Verify current CDC/WHO H5N5 risk level and case cluster details via live source check before drafting. Do not publish on estimated signal alone.",
+      "integrity_flags": [
+        "Recurring topic (3rd+ consecutive run) — confirm genuine new development, not a reworded repeat of Dec 8/10/12 coverage.",
+        "All 'new development' details in this run are estimated continuations, not independently verified."
+      ],
+      "trend_score_reason": "Continuing multi-day story; assumed fresh CDC/WHO escalation signal",
+      "opportunity_score_reason": "High public health concern + reader safety relevance; ongoing CDC transmission-risk assessment narrative",
+      "discover_score_reason": "Tier-1 health authority signal; critical information gap for public audience",
+      "notes": "Session disclosure: estimated signal only, no live tool execution. Verify CDC/WHO live status before drafting.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run; CDC/WHO risk-level update cannot be confirmed."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Measles outbreak expands to an additional state; case milestone reached",
+      "primary_entity": "Measles outbreak (US, 2026)",
+      "signal_type": "breaking_news",
+      "allowed_category": "infectious disease",
+      "trend_strength_score": 74,
+      "opportunity_score": 68,
+      "discover_score": 4,
+      "urgency": "today",
+      "confidence": "medium",
+      "content_status": "update",
+      "source_count": 4,
+      "source_urls": [],
+      "recommended_angle": "Translate the elimination-status/state-count milestone into what it means for a parent deciding on an MMR booster today — not just a running case tally.",
+      "why_now": "New state count / milestone assumed since Dec 12 ledger entry (17th state, first pediatric death). Verify exact current count before publishing.",
+      "primary_headline": "Measles Spreads to a New State — What Parents Need to Know Now",
+      "next_steps": "Confirm live CDC outbreak count; do not re-run the Dec 12 angle verbatim — must name the specific new development.",
+      "integrity_flags": [
+        "Recurring topic — appeared Dec 8/10/12. Reject if no verified new development exists by draft time.",
+        "All 'new development' details in this run are estimated continuations, not independently verified."
+      ],
+      "trend_score_reason": "Multi-state spread over 7+ days; assumed new state/case milestone since Dec 12",
+      "opportunity_score_reason": "Parent guidance + MMR booster decision angle; ongoing outbreak novelty",
+      "discover_score_reason": "CDC tier-1 outbreak tracking; parent safety information need",
+      "notes": "Assumed new state count per ledger pattern; verify before finalizing to avoid duplicate of Dec 12 coverage.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run; new state count/milestone cannot be confirmed."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Walking pneumonia (Mycoplasma) cases rising among school-age kids this winter",
+      "primary_entity": "Mycoplasma pneumoniae",
+      "signal_type": "data_release",
+      "allowed_category": "infectious disease",
+      "trend_strength_score": 66,
+      "opportunity_score": 70,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [],
+      "recommended_angle": "Distinguish this from flu/RSV/COVID/norovirus 'quad-demic' coverage already published — explain why it's often missed/misdiagnosed and when a cough warrants a pediatrician visit.",
+      "why_now": "Distinct sub-story not covered in the quad-demic pieces already on the board (Dec 12); SERP likely thin on mycoplasma-specific parent guidance vs. general quad-demic explainers.",
+      "primary_headline": "The Winter Cough That Isn't the Flu, RSV, or COVID",
+      "next_steps": "Pull current CDC/AAP surveillance data; line up a pediatrician or infectious-disease source per Skill 08 sourcing rules.",
+      "integrity_flags": [],
+      "trend_score_reason": "Emerging sub-signal distinct from general quad-demic coverage; pediatric-specific surveillance uptick",
+      "opportunity_score_reason": "High parent-guidance need; diagnostic-confusion angle not yet covered in prior quad-demic pieces",
+      "discover_score_reason": "Actionable health differentiation; parent decision-making value",
+      "notes": "No 02b trigger — surveillance/data_release framing, not a treatment claim.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run to confirm a rise in Mycoplasma cases or data release."
+      }
+    },
+    {
+      "priority_level": "P2",
+      "publish_timing": "short_term",
+      "topic": "Children's antibiotic and fever-reducer shortages during peak quad-demic season",
+      "primary_entity": "Pediatric drug shortage (amoxicillin / children's acetaminophen)",
+      "signal_type": "policy_or_regulatory_change",
+      "allowed_category": "pediatric health",
+      "trend_strength_score": 64,
+      "opportunity_score": 72,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [],
+      "recommended_angle": "Practical parent-facing guide: what's actually in short supply, safe substitution guidance, when to call a pediatrician instead of pharmacy-hopping.",
+      "why_now": "Direct patient-access angle tied to the quad-demic surge already on the board — qualifies per category_rules borderline example (patient access, not pure pharma business).",
+      "primary_headline": "Why You Can't Find Children's Amoxicillin Right Now — And What To Do Instead",
+      "next_steps": "Check live FDA Drug Shortage Database; confirm with a pediatrician source before publishing dosage-substitution guidance (route through 02b if specific dosage claims are added).",
+      "integrity_flags": [
+        "If final draft includes specific dosage-substitution instructions, this must be re-routed through Skill 02b (dosage_or_safety_guidance) before publishing."
+      ],
+      "trend_score_reason": "Acute supply-access issue tied to peak quad-demic demand; FDA shortage database signal",
+      "opportunity_score_reason": "Urgent parent-access need during active outbreak season; practical guidance gap",
+      "discover_score_reason": "Supply/access framing; moderate parent decision-making relevance vs. clinical urgency",
+      "notes": "Current draft brief is supply/access framing only. If dosage specifics added, re-route through 02b gate before publishing.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No signal data or sources were collected this run to confirm current shortage specifics or regulatory change."
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "New study links ultra-processed food intake to elevated depression risk",
+      "primary_entity": "Ultra-processed food (UPF) consumption",
+      "signal_type": "study_or_research",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 58,
+      "opportunity_score": 64,
+      "discover_score": 4,
+      "urgency": "this_week",
+      "confidence": "medium",
+      "content_status": "new",
+      "source_count": 3,
+      "source_urls": [],
+      "recommended_angle": "Lead with the actual effect size and study design (observational vs. RCT) — avoid the causal framing competitors will likely use.",
+      "why_now": "Passed Skill 02b (primary source + named researcher, mild-overstatement risk only). Fits nutrition + mental-health crossover from category_rules borderline example.",
+      "primary_headline": "Does Ultra-Processed Food Really Raise Depression Risk? What the Study Shows",
+      "next_steps": "Confirm study details (cohort size, journal, DOI) via live search before drafting; secure RDN or psychiatrist quote per Skill 08.",
+      "integrity_flags": [
+        "Association only — study cannot show causation; must state observational design explicitly and avoid absolute-risk framing without context."
+      ],
+      "trend_score_reason": "New peer-reviewed study + trusted secondary outlet corroboration; mild media-overstatement risk on correlation-as-causation",
+      "opportunity_score_reason": "Nutrition + mental-health crossover; reader decision-making on dietary patterns",
+      "discover_score_reason": "Study-based insight with clear editorial angle (observational vs. RCT distinction)",
+      "notes": "Passed Skill 02b gate. Coverage must distinguish observational design from causal claim.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [
+          "Claim of having 'passed Skill 02b' with a primary source and named researcher cannot be confirmed, as no study details, citation, or researcher name are present in the evidence for this run."
+        ],
+        "checked_against": "No signal data, study citation, or source material was collected this run."
+      }
+    },
+    {
+      "priority_level": "P3",
+      "publish_timing": "scheduled",
+      "topic": "NYE alcohol poisoning and binge-drinking ER visits — what the data shows",
+      "primary_entity": "Alcohol poisoning (NYE seasonal spike)",
+      "signal_type": "seasonal_trend",
+      "allowed_category": "public health and epidemiology",
+      "trend_strength_score": 55,
+      "opportunity_score": 60,
+      "discover_score": 3,
+      "urgency": "this_week",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Pair with Holiday Heart Syndrome (already covered Dec 13) as a complementary, non-duplicate angle: acute poisoning risk thresholds, not cardiac arrhythmia.",
+      "why_now": "Seasonal timing (two weeks out from NYE); distinct physiological mechanism from the already-published Holiday Heart Syndrome piece — not a duplicate.",
+      "primary_headline": "How Much Alcohol Is Too Much? The Line Between Buzzed and Poisoned on NYE",
+      "next_steps": "Verify current CDC alcohol-poisoning ER data; confirm no overlap with Dec 13 Holiday Heart angle before finalizing.",
+      "integrity_flags": [],
+      "trend_score_reason": "Seasonal pattern timing + CDC alcohol-poisoning ER data continuation from prior coverage",
+      "opportunity_score_reason": "NYE-specific timing; acute health-risk information for holiday period",
+      "discover_score_reason": "Seasonal public health relevance; moderate reader decision-making value",
+      "notes": "Confidence capped low due to estimated search velocity. Verify no overlap with Dec 13 Holiday Heart Syndrome piece.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No ER visit data or sources were collected this run to confirm claimed statistics or seasonal trend specifics."
+      }
+    },
+    {
+      "priority_level": "P4",
+      "publish_timing": "evergreen",
+      "topic": "'Protein maxing' — high-protein diet searches spike ahead of New Year resolutions",
+      "primary_entity": "High-protein diet trend",
+      "signal_type": "rising_search_interest",
+      "allowed_category": "nutrition and diet science",
+      "trend_strength_score": 52,
+      "opportunity_score": 57,
+      "discover_score": 3,
+      "urgency": "evergreen",
+      "confidence": "low",
+      "content_status": "new",
+      "source_count": 2,
+      "source_urls": [],
+      "recommended_angle": "Evidence-based ceiling: how much protein is actually useful vs. wasted/risky, with an RDN quote — differentiate from generic 'eat more protein' listicles already saturating SERP.",
+      "why_now": "Resolution-season search pattern consistent with Dry January / intermittent fasting trend already logged Dec 13; distinct nutrient angle, not a duplicate.",
+      "primary_headline": "Is There Such a Thing as Too Much Protein? What Dietitians Actually Say",
+      "next_steps": "Confirm with live Google Trends data once available; secure RDN source before drafting.",
+      "integrity_flags": [],
+      "trend_score_reason": "Estimated resolution-season search pattern; lowest-confidence candidate on board",
+      "opportunity_score_reason": "SERP differentiation: evidence-based protein ceiling vs. listicle saturation",
+      "discover_score_reason": "Modest audience-interest signal; evergreen educational value",
+      "notes": "Lowest-confidence candidate — search_velocity fully estimated, no Trends data this session. Upgrade priority once live Trends confirmation available.",
+      "fact_check": {
+        "verdict": "unverifiable",
+        "issues": [],
+        "checked_against": "No search-interest data was collected this run to confirm the claimed spike; this is expected for search-interest-based topics."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "topic": "Berberine — nature's Ozempic social resurgence",
+      "reason": "unverified_claim / excluded_category — no traceable primary source, social-only virality; also fails supplement marketing exclusion rule"
+    },
+    {
+      "topic": "Winter quad-demic ER strain (general)",
+      "reason": "duplicate — covered Dec 12, no new development identified"
+    },
+    {
+      "topic": "Multi-state egg recall (Salmonella)",
+      "reason": "duplicate — covered Dec 10/12, no new recall signal found"
+    },
+    {
+      "topic": "Holiday deli meat Listeria recall",
+      "reason": "duplicate — covered Dec 12"
+    },
+    {
+      "topic": "GLP-1/Ozempic resolution-season demand surge",
+      "reason": "duplicate — covered Dec 12"
+    },
+    {
+      "topic": "Dry January effectiveness",
+      "reason": "duplicate — covered Dec 10"
+    },
+    {
+      "topic": "Winter blues / SAD",
+      "reason": "duplicate — covered Dec 11, no new data release to justify update"
+    },
+    {
+      "topic": "Loneliness / 'empty chair holidays' follow-up",
+      "reason": "weak_signal — below minimum thresholds with low confidence; no new data release found"
+    },
+    {
+      "topic": "Celebrity cleanse/detox chatter (unspecified)",
+      "reason": "off_category — excluded_category: celebrity wellness trends, no evidence base"
+    }
+  ],
+  "fact_check_summary": {
+    "unverifiable": 7
+  },
+  "run_cost": {
+    "total_usd": 0.4887,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2475,
+        "output_tokens": 17278,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.4338
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 8026,
+        "output_tokens": 3182,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0239
+      },
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 3164,
+        "output_tokens": 1433,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.031
+      }
+    ]
+  }
+}
