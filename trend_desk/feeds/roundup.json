@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "id": "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a",
+   "title": "FDA lets in imported children's medicine to ease a shortage: what's different about the foreign version, and what parents should ask the pharmacist before dosing",
+   "created": "2026-12-16",
+   "angle": "Move past 'there's a shortage' to the fix. Imported products can carry different labels, strengths or dosing devices, so the useful item is a short checklist for parents at the pharmacy counter.",
+   "why_now": "A new FDA action announced today, ahead of peak winter illness season for kids.",
+   "is_it_real": "Temporary importation is a real FDA tool that has been used in past shortages. But the input doesn't name the drug, links only to the FDA homepage, and the fact check is unverifiable. Identify the specific product and the FDA notice before writing. It could become a pitch if the labeling differences turn out to be significant.",
+   "evidence": [
+    "https://www.fda.gov"
+   ],
+   "terms": [
+    "FDA authorizes temporary import to ease pediatric medication shortage"
+   ],
+   "status": "routed"
+  },
+  {
+   "id": "2026-12-16-a-new-study-links-a-misaligned-body-clock-to-earli",
+   "title": "A new study links a misaligned body clock to earlier menopause: what it measured, and why it doesn't mean your sleep schedule sets your menopause age",
+   "created": "2026-12-16",
+   "angle": "A short item explaining a correlational finding: who was studied, how 'misalignment' was measured (shift work, chronotype, sleep timing), and why association isn't cause.",
+   "why_now": "A new peer-reviewed study, according to the newsroom radar.",
+   "is_it_real": "Unverified. No journal, authors or link were supplied. Locate the actual paper and confirm it is observational before writing. If it can't be found, drop it. If it holds up and gets broader coverage, it could also seed a menopause-site brief later.",
+   "evidence": [],
+   "terms": [
+    "Circadian misalignment linked to earlier menopause onset"
+   ],
+   "status": "routed"
+  },
   {
    "id": "2026-12-13-holiday-heart-syndrome-how-a-night-of-heavy-party",
    "title": "'Holiday heart syndrome': how a night of heavy party drinking can tip a healthy heart into AFib, and what the warning signs are",
@@ -79,6 +107,7 @@
     "https://www.cdc.gov/flu/avianflu"
    ],
    "terms": [
+    "H5N5 avian flu cluster escalation",
     "H5N5 avian flu — second confirmed case in cluster",
     "H5N5 avian flu — suspected cluster escalation",
     "H5N5 avian influenza — risk level raised, suspected transmission cluster"
@@ -155,7 +184,8 @@
     "https://www.cdc.gov/flu/weekly"
    ],
    "terms": [
-    "CDC flu season severity update (H3N2 dominant)"
+    "CDC flu season severity update (H3N2 dominant)",
+    "CDC mid-season flu vaccine effectiveness report"
    ],
    "status": "routed"
   },

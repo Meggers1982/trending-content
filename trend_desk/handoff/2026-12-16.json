@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-16",
+ "ideas": [
+  {
+   "id": "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a",
+   "title": "FDA lets in imported children's medicine to ease a shortage: what's different about the foreign version, and what parents should ask the pharmacist before dosing",
+   "created": "2026-12-16",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health / FDA",
+   "angle": "Move past 'there's a shortage' to the fix. Imported products can carry different labels, strengths or dosing devices, so the useful item is a short checklist for parents at the pharmacy counter.",
+   "why_now": "A new FDA action announced today, ahead of peak winter illness season for kids.",
+   "is_it_real": "Temporary importation is a real FDA tool that has been used in past shortages. But the input doesn't name the drug, links only to the FDA homepage, and the fact check is unverifiable. Identify the specific product and the FDA notice before writing. It could become a pitch if the labeling differences turn out to be significant.",
+   "confidence": "medium",
+   "evidence": [
+    "https://www.fda.gov"
+   ],
+   "terms": [
+    "fda authorizes temporary import to ease pediatric medication shortage"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "FDA authorizes temporary import to ease pediatric medication shortage",
+     "speed": "new",
+     "first_seen": "2026-12-16",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-16",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 58,
+       "opportunity": 66
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-is-it-real-do-you-need-a-glucose-monitor-if-you-do",
+   "title": "Is it real? Do you need a glucose monitor if you don't have diabetes?",
+   "created": "2026-12-16",
+   "route": "tfm",
+   "speed": "new",
+   "beat": "the body / viral wellness claims",
+   "angle": "Over-the-counter CGMs are being sold to non-diabetics as a way to 'see your spikes.' Check whether the spikes people panic about are abnormal at all, and whether tracking changes any health outcome. This draws on her own weight-loss experience and the resolution-season wellness push.",
+   "why_now": "Resolution season is when wellness gadgets get bought and gifted, and non-diabetic CGM use is moving from biohacker circles into mainstream feeds.",
+   "is_it_real": "Over-the-counter CGMs for people without diabetes do exist. But this term is brand new, with no sources and no search data, so 'going mainstream' is asserted, not shown. The 'is it real' question is checkable against published research on glucose in non-diabetic people, which the post must cite directly. It is the strongest 'is it real?' candidate this week. It could be rerouted to a pitch if a news peg appears.",
+   "confidence": "medium",
+   "evidence": [],
+   "terms": [
+    "otc continuous glucose monitors go mainstream for non diabetics"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "routed",
+     "detail": "tfm"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "OTC continuous glucose monitors go mainstream for non-diabetics",
+     "speed": "new",
+     "first_seen": "2026-12-16",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-16",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 52,
+       "opportunity": 62
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-a-new-study-links-a-misaligned-body-clock-to-earli",
+   "title": "A new study links a misaligned body clock to earlier menopause: what it measured, and why it doesn't mean your sleep schedule sets your menopause age",
+   "created": "2026-12-16",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "women's health / menopause",
+   "angle": "A short item explaining a correlational finding: who was studied, how 'misalignment' was measured (shift work, chronotype, sleep timing), and why association isn't cause.",
+   "why_now": "A new peer-reviewed study, according to the newsroom radar.",
+   "is_it_real": "Unverified. No journal, authors or link were supplied. Locate the actual paper and confirm it is observational before writing. If it can't be found, drop it. If it holds up and gets broader coverage, it could also seed a menopause-site brief later.",
+   "confidence": "low",
+   "evidence": [],
+   "terms": [
+    "circadian misalignment linked to earlier menopause onset"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "Circadian misalignment linked to earlier menopause onset",
+     "speed": "new",
+     "first_seen": "2026-12-16",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-16",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 50,
+       "opportunity": 60
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 0,
+ "watching": 0,
+ "notes": "Today is a thin, all-newsroom day: five 'new' terms, none with search-volume history, and the only sources are agency homepages or nothing at all. Two terms are follow-ons to stories already in the queue (H5N5, flu season), so they are attached rather than duplicated. The glucose-monitor item is the one strong 'is it real?' candidate for this week's Wednesday slot. The pediatric shortage and menopause study both hinge on finding the actual FDA notice and paper first.",
+ "cost_usd": 0.1296
+}

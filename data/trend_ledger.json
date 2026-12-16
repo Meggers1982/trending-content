@@ -2354,6 +2354,11 @@
      "date": "2026-12-04",
      "detail": "roundup",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-16",
+     "detail": "CDC mid-season flu vaccine effectiveness report",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "Plausible and timely, but unconfirmed. The input cites only the generic FluView landing page, and the fact check is marked unverifiable. The H3N2 dominance and pediatric severity claims must be pulled directly from the current weekly report before the item is written. Do not extrapolate beyond what CDC published.",
@@ -2363,7 +2368,8 @@
    "speed": "new",
    "status": "routed",
    "terms": [
-    "cdc flu season severity update h3n2 dominant"
+    "cdc flu season severity update h3n2 dominant",
+    "cdc mid season flu vaccine effectiveness report"
    ],
    "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
    "why_now": "Early December is when the season's shape becomes visible, and the holidays are a natural moment to remind readers it is not too late to get vaccinated."
@@ -2416,6 +2422,11 @@
      "date": "2026-12-12",
      "detail": "H5N5 avian flu — second confirmed case in cluster",
      "event": "new-signal"
+    },
+    {
+     "date": "2026-12-16",
+     "detail": "H5N5 avian flu cluster escalation",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "This would be a real escalation from the single case covered Nov 8, which is why it gets a new item rather than being attached to that one. The only support is one newsroom feed and the generic CDC avian flu page, with fact check marked unverifiable. Confirm the exact CDC wording before it runs. If CDC hasn't said it, the item dies.",
@@ -2425,6 +2436,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "h5n5 avian flu cluster escalation",
     "h5n5 avian flu second confirmed case in cluster",
     "h5n5 avian flu suspected cluster escalation",
     "h5n5 avian influenza risk level raised suspected transmission cluster"
@@ -2749,6 +2761,83 @@
    ],
    "title": "'Holiday heart syndrome': how a night of heavy party drinking can tip a healthy heart into AFib, and what the warning signs are",
    "why_now": "Peak office-party and New Year's drinking runs from mid-December through Dec 31. The item lands in the Friday issues before both."
+  },
+  "2026-12-16-a-new-study-links-a-misaligned-body-clock-to-earli": {
+   "angle": "A short item explaining a correlational finding: who was studied, how 'misalignment' was measured (shift work, chronotype, sleep timing), and why association isn't cause.",
+   "beat": "women's health / menopause",
+   "confidence": "low",
+   "created": "2026-12-16",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-16",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Unverified. No journal, authors or link were supplied. Locate the actual paper and confirm it is observational before writing. If it can't be found, drop it. If it holds up and gets broader coverage, it could also seed a menopause-site brief later.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "circadian misalignment linked to earlier menopause onset"
+   ],
+   "title": "A new study links a misaligned body clock to earlier menopause: what it measured, and why it doesn't mean your sleep schedule sets your menopause age",
+   "why_now": "A new peer-reviewed study, according to the newsroom radar."
+  },
+  "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a": {
+   "angle": "Move past 'there's a shortage' to the fix. Imported products can carry different labels, strengths or dosing devices, so the useful item is a short checklist for parents at the pharmacy counter.",
+   "beat": "public health / FDA",
+   "confidence": "medium",
+   "created": "2026-12-16",
+   "evidence": [
+    "https://www.fda.gov"
+   ],
+   "history": [
+    {
+     "date": "2026-12-16",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Temporary importation is a real FDA tool that has been used in past shortages. But the input doesn't name the drug, links only to the FDA homepage, and the fact check is unverifiable. Identify the specific product and the FDA notice before writing. It could become a pitch if the labeling differences turn out to be significant.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "fda authorizes temporary import to ease pediatric medication shortage"
+   ],
+   "title": "FDA lets in imported children's medicine to ease a shortage: what's different about the foreign version, and what parents should ask the pharmacist before dosing",
+   "why_now": "A new FDA action announced today, ahead of peak winter illness season for kids."
+  },
+  "2026-12-16-is-it-real-do-you-need-a-glucose-monitor-if-you-do": {
+   "angle": "Over-the-counter CGMs are being sold to non-diabetics as a way to 'see your spikes.' Check whether the spikes people panic about are abnormal at all, and whether tracking changes any health outcome. This draws on her own weight-loss experience and the resolution-season wellness push.",
+   "beat": "the body / viral wellness claims",
+   "confidence": "medium",
+   "created": "2026-12-16",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-16",
+     "detail": "tfm",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Over-the-counter CGMs for people without diabetes do exist. But this term is brand new, with no sources and no search data, so 'going mainstream' is asserted, not shown. The 'is it real' question is checkable against published research on glucose in non-diabetic people, which the post must cite directly. It is the strongest 'is it real?' candidate this week. It could be rerouted to a pitch if a news peg appears.",
+   "route": "tfm",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "otc continuous glucose monitors go mainstream for non diabetics"
+   ],
+   "title": "Is it real? Do you need a glucose monitor if you don't have diabetes?",
+   "why_now": "Resolution season is when wellness gadgets get bought and gifted, and non-diabetic CGM use is moving from biohacker circles into mainstream feeds."
   }
  },
  "runs": [
@@ -3673,6 +3762,26 @@
    "notes": "Zero ideas today. All seven terms came from one newsroom pipeline with no sources and every fact check marked unverifiable. Several of the 'new developments' are its own guesses at what happened next in stories already on the board. H5N5 (Dec 8), measles (Dec 8 and Dec 12) and walking pneumonia (Nov 11) are already covered, and nothing confirms a real update. The pediatric drug shortage and protein-maxing terms are on watch: either could become a story or a TFM 'is it real?' post if an FDA shortage listing or real search data shows up. The UPF–depression study can come back once someone names the actual paper.",
    "routes": {},
    "watching": 2
+  },
+  {
+   "collected": {
+    "newsroom": 14,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1296,
+   "date": "2026-12-16",
+   "dropped": 0,
+   "due": 5,
+   "ideas": 3,
+   "model": "claude-opus-5-5",
+   "notes": "Today is a thin, all-newsroom day: five 'new' terms, none with search-volume history, and the only sources are agency homepages or nothing at all. Two terms are follow-ons to stories already in the queue (H5N5, flu season), so they are attached rather than duplicated. The glucose-monitor item is the one strong 'is it real?' candidate for this week's Wednesday slot. The pediatric shortage and menopause study both hinge on finding the actual FDA notice and paper first.",
+   "routes": {
+    "roundup": 2,
+    "tfm": 1
+   },
+   "watching": 0
   }
  ],
  "terms": {
@@ -11231,6 +11340,25 @@
    "status": "kept",
    "term": "CDC investigates possible human-to-human H5N5 transmission in household cluster"
   },
+  "cdc mid season flu vaccine effectiveness report": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
+   "judged_on": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 64,
+     "profile": "daily-pipeline",
+     "score": 60,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "CDC mid-season flu vaccine effectiveness report"
+  },
   "cdc norostat data 5 year high": {
    "drop_reason": null,
    "first_seen": "2026-12-08",
@@ -12232,6 +12360,25 @@
    ],
    "status": "held",
    "term": "circadian depression"
+  },
+  "circadian misalignment linked to earlier menopause onset": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-16-a-new-study-links-a-misaligned-body-clock-to-earli",
+   "judged_on": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 60,
+     "profile": "daily-pipeline",
+     "score": 50,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Circadian misalignment linked to earlier menopause onset"
   },
   "circle wellness": {
    "drop_reason": null,
@@ -21028,6 +21175,25 @@
    "status": "pending",
    "term": "FDA approves daraxonrasib for pancreatic cancer"
   },
+  "fda authorizes temporary import to ease pediatric medication shortage": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a",
+   "judged_on": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 66,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "FDA authorizes temporary import to ease pediatric medication shortage"
+  },
   "fda baxter international voluntary recall": {
    "drop_reason": null,
    "first_seen": "2026-09-01",
@@ -25344,6 +25510,25 @@
    ],
    "status": "pending",
    "term": "H5N1 bird flu — new human exposure cases and farm worker surveillance data"
+  },
+  "h5n5 avian flu cluster escalation": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-08-cdc-raises-its-h5n5-bird-flu-risk-level-over-a-sus",
+   "judged_on": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 78,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "H5N5 avian flu cluster escalation"
   },
   "h5n5 avian flu risk assessment raised amid suspected transmission cluster": {
    "drop_reason": "already-covered",
@@ -43179,6 +43364,25 @@
    ],
    "status": "dropped",
    "term": "ossoff"
+  },
+  "otc continuous glucose monitors go mainstream for non diabetics": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-16-is-it-real-do-you-need-a-glucose-monitor-if-you-do",
+   "judged_on": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 52,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "OTC continuous glucose monitors go mainstream for non-diabetics"
   },
   "otc skin cream recalls fda manufacturing violations": {
    "drop_reason": null,
