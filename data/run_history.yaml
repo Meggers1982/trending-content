@@ -4,39 +4,36 @@
 
 runs:
 - run_date: '2026-12-16'
-  niche: health and wellness
-  signals_reviewed: 13
-  topics_retained: 5
-  topics_rejected: 6
-  p1_count: 1
-  p2_count: 2
+  niche: Health & Wellness
+  signals_reviewed: 34
+  topics_retained: 3
+  topics_rejected: 10
+  p1_count: 0
+  p2_count: 1
   p3_count: 2
   p4_count: 0
   p5_count: 0
-  integrity_flags: 5
-  top_topic: H5N5 avian flu cluster escalation
+  integrity_flags: 3
+  top_topic: Holiday Weight Gain Myth — What the Research Actually Shows
   key_themes:
-  - H5N5 avian flu cluster escalation
-  - CDC mid-season flu vaccine effectiveness report
-  - FDA authorizes temporary import to ease pediatric medication shortage
-  - OTC continuous glucose monitors go mainstream for non-diabetics
-  - Circadian misalignment linked to earlier menopause onset
+  - Holiday Weight Gain Myth — What the Research Actually Shows
+  - ER Visits for Kitchen/Cooking Injuries Spike Around Christmas & NYE
+  - Do Fitness Wearables Actually Improve New Year's Resolution Adherence?
   tools_used: []
   tools_unavailable:
-  - serpapi
-  - google_trends
-  - exasearch
-  - reddit
-  - social
-  - content_database
+  - SerpAPI Trends
+  - SerpAPI News
+  - SerpAPI Search
+  - ExaSearch
+  - Reddit
+  - Social/X
   dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-16.html
-  estimated_cost_usd: 0.4664
-  notes: 'No live collectors available this session. Candidate set and scores are editorial estimates
-    built from the 7-day coverage history provided, not live-scraped signals. All candidates require live
-    primary-source verification (CDC/WHO/FDA URLs, case counts, study citations) before publishing. Recurring-theme
-    watch: H5N5 and measles are 3+ consecutive-run stories — still escalating, not stale. New Year resolution
-    cluster (GLP-1/fasting/Dry January/gym injury) is saturated — hold further entries without materially
-    distinct angles.'
+  estimated_cost_usd: 0.4383
+  notes: No live SerpAPI or Google Trends data available this run. All scoring based on estimated search
+    velocity and editorial judgment from 7-day coverage log. Heavy duplicate pressure (27 of 34 signals
+    matched existing coverage with no verifiable new development). Run proceeded in fallback mode per
+    authorization; confidence capped conservatively across all outputs. All retained candidates are evergreen-angle
+    rather than breaking-news driven.
 - run_date: '2026-12-15'
   niche: health and wellness
   signals_reviewed: 16
