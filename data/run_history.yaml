@@ -3,6 +3,40 @@
 # Format mirrors Daily Run workflow Step 9 schema.
 
 runs:
+- run_date: '2026-12-17'
+  niche: health and wellness
+  signals_reviewed: 9
+  topics_retained: 6
+  topics_rejected: 5
+  p1_count: 2
+  p2_count: 2
+  p3_count: 1
+  p4_count: 0
+  p5_count: 1
+  integrity_flags: 5
+  top_topic: H5N5 avian flu — CDC confirms limited human-to-human transmission, raises risk assessment
+  key_themes:
+  - H5N5 avian flu — CDC confirms limited human-to-human transmission, raises risk assessment
+  - Measles outbreak — first pediatric death reported
+  - FDA recall — contaminated OTC allergy/cold medication
+  - Oral GLP-1 drug (next-gen, pill form) — FDA regulatory update
+  - 'New study: evening chronotype (''night owl'' tendency) linked to elevated type 2 diabetes risk'
+  - '''Quit vaping for New Year''s'' search/resolution interest rising'
+  tools_used: []
+  tools_unavailable:
+  - serpapi
+  - google_trends
+  - google_news
+  - exa_search
+  - reddit
+  - rss_fetch
+  dashboard_file: outputs/daily_newsroom_dashboard/dashboard_2026-12-17.html
+  estimated_cost_usd: 0.4558
+  notes: 'No live SerpAPI, Google Trends, Google News Radar, or social-feed data available this session.
+    All scores are estimates pending live-tool confirmation. Recurring-topic check applied: H5N5 and measles
+    justified as updates due to genuine new developments (transmission escalation, pediatric death), not
+    staleness. Saturated clusters (holiday resolutions, quad-demic, RSV guidance) rejected; UPF-depression
+    duplicate rejected. Site URL not configured; competitor-list fallback used for dedup logic.'
 - run_date: '2026-12-16'
   niche: Health & Wellness
   signals_reviewed: 34
