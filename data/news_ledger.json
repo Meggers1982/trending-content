@@ -1681,6 +1681,665 @@
    "judged_on": "2026-11-08",
    "status": "dropped",
    "reason": "already-covered"
+  },
+  "press-tom-hanks-coffee-brand-launches-nationwide-t-hanks-veterans": {
+   "judged_on": "2026-11-09",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-manulife-john-hancock-and-great-gray-to-launch-target-date-c": {
+   "judged_on": "2026-11-09",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-mckinley-carter-named-to-cnbc-s-2026-financial-advisor-100": {
+   "judged_on": "2026-11-09",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-university-of-phoenix-launches-three-year-online-bachelor-s": {
+   "judged_on": "2026-11-09",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-keiser-launches-educational-framework-to-extend-the-performa": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-meals-on-wheels-america-launches-for-old-times-sake-holiday": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-john-hancock-launches-beacon-fixed-indexed-annuity-suite": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-investor-advisory-service-named-to-hulbert-honor-roll-for-17": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-certainteed-s-northgate-climateflex-shingles-win-a-good-hous": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-dallas-realtor-launches-collective-moves-for-senior-living-t": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-residential-home-health-and-hospice-earns-top-workplaces-hon": {
+   "judged_on": "2026-11-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-help-at-home-launches-independence-promise-for-veterans": {
+   "judged_on": "2026-11-11",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-eisai-and-linus-health-launch-new-online-resource-to-help-ad": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-constant-contact-introduces-catalyst-an-ai-marketing-solutio": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-distinkt-launches-as-a-california-licensed-talent-agency-bui": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "aw-cms-refreshed-dataset-hospital-general-information": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-birthing-friendly-hospitals-with-geocoded-addres": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-cms-medicare-psi-90-and-component-measures-six-d": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-inpatient-psychiatric-facility-quality-measure-d": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-medicare-spending-per-beneficiary-hospital": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-outpatient-and-ambulatory-surgery-consumer-asses": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-patient-survey-hcahps-hospital": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-healthcare-associated-infections-hospital": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "aw-cms-refreshed-dataset-patient-survey-pch-hcahps-pps-exempt-cancer-hosp": {
+   "judged_on": "2026-11-12",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "dataset refresh"
+  },
+  "press-nyse-celebrates-launch-of-extended-trading-hours-from-hong-k": {
+   "judged_on": "2026-12-07",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-fal-agent-launches-on-the-claude-marketplace": {
+   "judged_on": "2026-12-08",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-gravity-named-to-inc-s-2026-best-in-business-list-for-ai-imp": {
+   "judged_on": "2026-12-08",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-phill-lewis-reprises-his-hotel-lobby-persona-for-revisit-s-a": {
+   "judged_on": "2026-12-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-nutropx-launches-nine-free-browser-based-brain-exercises-wit": {
+   "judged_on": "2026-12-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-transamerica-institute-launches-new-insights-hub-on-health-a": {
+   "judged_on": "2026-12-10",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-olight-launches-arktac-ultra-premium-a-complete-gear-system": {
+   "judged_on": "2026-12-11",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-vaporesso-launches-vibe-pro-rechargeable-pod-system-in-uk-an": {
+   "judged_on": "2026-12-11",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-ecer-com-launches-ai-powered-lobster-writer-for-generative-e": {
+   "judged_on": "2026-12-11",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-lupus-la-launches-the-lupus-roadmap-digital-navigation-tool": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-wk-kellogg-co-launches-fun-in-the-making-holiday-recipe-prog": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-pascal-and-the-rolling-stones-launch-a-lab-grown-diamond-jew": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-simplicity-group-launches-ltclink-digital-long-term-care-pla": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-revitalign-launches-its-first-orthotic-grade-tall-boot": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-ribo-and-bayer-launch-heart-directed-sirna-collaboration": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-medical-guardian-launches-an-everyday-living-membership-for": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-catholic-health-services-wins-seven-2026-miami-favorites-awa": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-medstar-washington-hospital-center-and-dc-central-kitchen-la": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "aw-a-profile-of-adults-ages-55-64-who-are-uninsured": {
+   "judged_on": "2026-12-17",
+   "status": "kept",
+   "idea": "nd-2026-12-17-too-young-for-medicare-and-priced-hardest-on-the-a"
+  },
+  "aw-sleep-duration-and-daytime-sleepiness-among-adolescents": {
+   "judged_on": "2026-12-17",
+   "status": "kept",
+   "idea": "nd-2026-12-17-california-made-high-schools-start-later-a-new-ran"
+  },
+  "press-cpsc-posts-new-product-recalls-and-safety-warnings": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "rule",
+   "detail": "roundup: a release's own claim can't be a roundup fact"
+  },
+  "press-federal-data-underscore-need-to-sustain-progress-on-youth-su": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "rule",
+   "detail": "roundup: a release's own claim can't be a roundup fact"
+  },
+  "press-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-scramble-wr": {
+   "judged_on": "2026-12-17",
+   "status": "kept",
+   "idea": "nd-2026-12-17-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-s"
+  },
+  "aw-notice-of-annual-factors-for-determining-administrative-fees-for-the-s": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-sleep-health-among-black-adults-in-the-united-states-2015-2025": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-feeling-heard-and-understood-in-outpatient-palliative-care": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-national-health-spending-explorer": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-evaluating-california-s-behavioral-health-integrated-plans-for-older-a": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "press-audien-hearing-partners-with-usaging-to-expand-otc-hearing-a": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-disc-surgery-center-at-tarzana-goes-in-network-with-medicare": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-2026-innovations-in-alzheimer-s-caregiving-awards-announced": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "no-reader-stake"
+  },
+  "press-caregiver-action-network-spotlights-youth-caregivers-in-new": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "no-reader-stake"
+  },
+  "press-mpm-medical-expands-veteran-access-to-wound-care-products": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-vinitaly-international-academy-brings-italian-wine-ambassado": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-primrose-schools-preschoolers-donate-323-000-food-items": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-aarp-services-adds-new-member-benefits-for-gifting-and-year": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-purina-invests-in-veterinary-programs-at-utah-state-florida": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-soho-park-opens-as-an-85-residence-55-luxury-rental-communit": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-credit-union-foundations-fund-financial-literacy-in-classroo": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-femtoai-debuts-spu-150-chip-for-everyday-ai-devices": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "aw-medicare-program-renewal-of-the-medicare-evidence-development-coverage": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-section-8-housing-assistance-payments-program-annual-adjustment-factor": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-housing-opportunity-through-modernization-act-implementation-of-sectio": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-notice-of-regulatory-waiver-requests-granted-for-the-second-quarter-of": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-perspectives-on-prognostication-and-hospice-for-nursing-home-residents": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-are-individuals-prepared-for-family-risks-to-retirement-security": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-measuring-what-matters-incorporating-family-caregiver-impact-into-heal": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-petition-for-rulemaking-of-joseph-william-ramirez": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-petition-for-rulemaking-of-the-association-of-home-appliance-manufactu": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "watch"
+  },
+  "aw-petition-for-rulemaking-of-stephen-n-b-jones-jr": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-the-u-s-government-and-global-tuberculosis-efforts": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "aw-the-u-s-the-global-fund-to-fight-aids-tuberculosis-and-malaria": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "aw-potential-impacts-of-the-elimination-of-dei-initiatives-on-medical-edu": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-older-women-have-much-to-gain-if-congress-improves-key-programs": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-still-up-at-night-more-expert-views-on-ai-in-health-care": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "press-benbrook-senior-living-community-takes-aim-at-senior-lonelin": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-atomvie-delivers-first-clinical-dose-of-actithera-s-act319": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-dr-richard-berger-completes-20-000th-outpatient-joint-replac": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-medline-s-mpower-shows-measurable-impact-across-healthcare-s": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-global-study-finds-gen-z-and-millennials-driving-professiona": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-university-of-phoenix-publishes-peer-reviewed-study-on-onlin": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-university-of-oklahoma-engineering-sees-four-fold-jump-in-re": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-kaizen-house-of-athletics-opens-january-1-in-glendale": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-bicycle-experts-break-down-e-bike-class-differences": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-sandbox-vr-opens-new-phoenix-location-at-high-street": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-el-car-wash-opens-26th-central-florida-location": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-trua-senior-living-locators-expands-to-northeast-ohio": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-benchmark-opens-86-unit-assisted-living-community-in-scotch": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-what-families-should-know-about-dementia-care-at-home": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-home-care-agency-vs-private-caregiver-how-families-should-co": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-retirement-planning-by-age-what-to-focus-on-at-each-life-sta": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-how-homeowners-insurance-actually-handles-hail-damage-to-roo": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-academy-of-geroscience-names-2027-khazzam-communications-fel": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-new-soa-research-reveals-sharp-generational-splits-in-financ": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "press-tenera-care-debuts-tenera-connect-for-ai-powered-senior-livi": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-health-net-invests-2-million-toward-55-affordable-homes-for": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-trip-com-group-s-2027-forecast-points-to-a-boom-in-asia-s-un": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-kinepolis-disney-and-cj-4dplex-turn-five-theatres-into-aveng": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-48-75-million-family-separation-settlement-opens-claims": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-turbo-vpn-closes-out-2026-with-new-mac-privacy-tools-and-mob": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-tcl-brings-ai-for-real-to-ces-2027-with-display-innovations": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-x-square-robot-to-demo-parcel-sorting-at-1-911-units-an-hour": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-nuix-earns-iso-iec-42001-certification-for-ai-governance": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-immunofoco-presents-preclinical-data-on-dual-targeted-in-viv": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-the-mather-becomes-one-of-three-senior-living-communities-na": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-elliq-to-showcase-its-proactive-ai-companion-for-older-adult": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "watch"
+  },
+  "press-aarp-new-york-honors-34th-avenue-open-streets-coalition-volu": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-starbucks-opens-its-first-store-in-urumqi-xinjiang": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-miniso-opens-a-miniso-friends-store-at-carrousel-du-louvre-i": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-u-s-news-reveals-the-2027-best-vacations-rankings": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-ho-chi-minh-city-releases-a-mice-planner-s-toolkit": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-midosuji-runway-2026-draws-300-000-to-osaka-with-a-hanshin-t": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-cyberhero-brings-engineai-s-robotic-sports-platform-to-life": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-sinopec-s-annual-energy-outlook-sees-global-oil-demand-possi": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-softathome-and-gemtek-expand-partnership-on-wi-fi-7-and-wi-f": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-automobility-la-spotlights-hands-free-driving-smart-lane-cha": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-hikvision-ai-software-reshapes-how-security-teams-work": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-a": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-hoymiles-marks-ten-years-in-france-at-energa-a-2026-with-ful": {
+   "judged_on": "2026-12-17",
+   "status": "dropped",
+   "reason": "corporate-only"
   }
  },
  "ideas": {
@@ -3332,6 +3991,138 @@
    ],
    "term_details": [],
    "status": "routed"
+  },
+  "nd-2026-12-17-too-young-for-medicare-and-priced-hardest-on-the-a": {
+   "desk": "news",
+   "title": "Too young for Medicare and priced hardest on the ACA: who the 3.1 million uninsured 55-to-64-year-olds are, and what going without coverage costs them in care and money",
+   "created": "2026-12-17",
+   "route": "pitch",
+   "speed": "released 0 days ago",
+   "beat": "insurance / aging / ACA",
+   "angle": "Use KFF's new data note to profile the people just short of Medicare: why they lack coverage, and what that means for skipped care and medical debt. ACA age rating already charges them up to three times what younger adults pay, and that hits hardest the year after the enhanced premium subsidies changed. The open-enrollment deadline gives it a clock.",
+   "why_now": "KFF published the data note on Dec. 17, during ACA open enrollment. Most HealthCare.gov states close enrollment for 2027 coverage on Jan. 15.",
+   "is_it_real": "This is KFF's own independent analysis, and the 3.1 million figure is theirs. The summary gives no breakdown, so the drivers (cost, job loss, early retirement, Medicaid non-expansion states) still have to come from the note itself. Before the pitch claims what 2027 premiums are doing to this group, the current status of the enhanced premium tax credits needs checking.",
+   "primary_test": "The KFF data note's underlying survey data (likely ACS/CPS or NHIS), the HealthCare.gov 2027 OEP enrollment snapshots by age, and CMS's ACA age-rating rules (45 CFR 147.102)",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "The 2027 ACA open enrollment deadline (Jan. 15 in HealthCare.gov states) and the first full year after the enhanced premium tax credit changes",
+   "audience": "older adults",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-a-profile-of-adults-ages-55-64-who-are-uninsured"
+   ],
+   "items": [
+    {
+     "key": "aw-a-profile-of-adults-ages-55-64-who-are-uninsured",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "A Profile of Adults Ages 55–64 Who Are Uninsured",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/",
+     "released": "2026-12-17",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at why they lack coverage and what it means for their access to care and finances."
+    }
+   ],
+   "evidence": [
+    "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  "nd-2026-12-17-california-made-high-schools-start-later-a-new-ran": {
+   "desk": "news",
+   "title": "California made high schools start later. A new RAND study checks whether teens there actually sleep more than teens in other states, as other states back away from their own mandates",
+   "created": "2026-12-17",
+   "route": "pitch",
+   "speed": "released 0 days ago",
+   "beat": "sleep / adolescent health / policy",
+   "angle": "California's SB 328 (in effect since 2022) is the country's only real-world test of a statewide later school start, and this study compares California youths' sleep duration, timing and daytime sleepiness with peers in other states. The tension: is the law working, at the same moment other states, Florida among them, have retreated from similar mandates?",
+   "why_now": "The study came out Dec. 17. School-start bills come back every legislative session, and January sessions are about to open.",
+   "is_it_real": "This is a cross-sectional comparison from RAND researchers, not a trial. It can show California teens differ from teens elsewhere, but it cannot cleanly prove the law caused the difference. The summary gives no findings, so the direction and size of any effect are unknown until someone reads the paper. My recollection that Florida loosened its 2023 mandate in 2025 still needs checking against the bill text.",
+   "primary_test": "The published paper (check for JAMA Network Open or a similar journal via the RAND EP71595 page), California SB 328 statute text, and Florida's 2025 legislation amending its school start-time requirement",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "Other states' retreat from or debate over later-start mandates (verify Florida's 2025 rollback) ahead of 2027 legislative sessions",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-sleep-duration-and-daytime-sleepiness-among-adolescents"
+   ],
+   "items": [
+    {
+     "key": "aw-sleep-duration-and-daytime-sleepiness-among-adolescents",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Sleep Duration and Daytime Sleepiness Among Adolescents",
+     "publisher": "rand-research",
+     "url": "https://www.rand.org/pubs/external_publications/EP71595.html",
+     "released": "2026-12-17",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "This cross-sectional study describes sleep duration, timing, and daytime sleepiness among US youths aged 12 to 21 and compares California youths, after the state's later school start time mandate, with peers in other states."
+    }
+   ],
+   "evidence": [
+    "https://www.rand.org/pubs/external_publications/EP71595.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  "nd-2026-12-17-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-s": {
+   "desk": "news",
+   "title": "Amy's Kitchen recalls Gluten Free Breakfast Tofu Scramble Wraps for undeclared milk",
+   "created": "2026-12-17",
+   "route": "brief",
+   "speed": "released 2 days ago",
+   "beat": "food recalls",
+   "angle": "A recall-lookup page: which product, lot codes and dates, who is at risk (people with milk allergies, vegans buying it because it's dairy-free), and what to do. Amy's is a well-known brand with repeat recall searches.",
+   "why_now": "The recall was announced Dec. 15.",
+   "is_it_real": "This is the company's own recall notice, which is the normal primary form for a voluntary recall, but the 341-case count and lot details need matching to the FDA recall posting. It is a small recall: this is a lookup page, not a story.",
+   "primary_test": "The FDA recalls/market withdrawals posting for the Amy's Kitchen tofu scramble wrap",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "low",
+   "site": "recall-register",
+   "seed_keyword": "amy's kitchen tofu scramble wrap recall",
+   "keys": [
+    "press-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-scramble-wr"
+   ],
+   "items": [
+    {
+     "key": "press-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-scramble-wr",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "Amy's Kitchen recalls Gluten Free Breakfast Tofu Scramble Wraps over undeclared milk",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-to-undeclared-milk-302968631.html",
+     "released": "2026-12-15",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 2,
+     "source": "news digest",
+     "summary": "341 cases of a plant-based breakfast staple are being pulled for a dairy allergen risk, a notable safety issue for a brand whose core shoppers buy specifically for dietary restrictions."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-to-undeclared-milk-302968631.html"
+   ],
+   "term_details": [],
+   "status": "routed"
   }
  },
  "runs": [
@@ -3724,6 +4515,375 @@
    },
    "dropped": {
     "already-covered": 1
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "items": 192,
+   "candidates": 22,
+   "skipped": {
+    "already judged": 65,
+    "taken elsewhere": 19,
+    "older": 82,
+    "noise": 4
+   },
+   "sources": {
+    "news": "2026-11-09",
+    "agingwire": "2026-11-09"
+   },
+   "model": "opus",
+   "error": "judge-failed"
+  },
+  {
+   "date": "2026-11-10",
+   "items": 198,
+   "candidates": 37,
+   "skipped": {
+    "already judged": 54,
+    "taken elsewhere": 19,
+    "older": 81,
+    "noise": 7
+   },
+   "sources": {
+    "news": "2026-11-10",
+    "agingwire": "2026-11-10"
+   },
+   "model": "opus",
+   "error": "judge-failed"
+  },
+  {
+   "date": "2026-11-10",
+   "items": 198,
+   "candidates": 37,
+   "skipped": {
+    "already judged": 61,
+    "taken elsewhere": 19,
+    "older": 81,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-11-10",
+    "agingwire": "2026-11-10"
+   },
+   "model": "opus",
+   "error": "judge-failed"
+  },
+  {
+   "date": "2026-11-11",
+   "items": 203,
+   "candidates": 62,
+   "skipped": {
+    "already judged": 61,
+    "taken elsewhere": 4,
+    "older": 75,
+    "noise": 1
+   },
+   "sources": {
+    "news": "2026-11-11",
+    "agingwire": "2026-11-11"
+   },
+   "model": "opus",
+   "error": "judge-failed"
+  },
+  {
+   "date": "2026-11-12",
+   "items": 194,
+   "candidates": 59,
+   "skipped": {
+    "already judged": 53,
+    "taken elsewhere": 5,
+    "older": 65,
+    "noise": 12
+   },
+   "sources": {
+    "news": "2026-11-12",
+    "agingwire": "2026-11-12"
+   },
+   "model": "opus",
+   "error": "judge-failed"
+  },
+  {
+   "date": "2026-12-07",
+   "items": 175,
+   "candidates": 38,
+   "skipped": {
+    "already judged": 11,
+    "taken elsewhere": 6,
+    "older": 119,
+    "noise": 1
+   },
+   "sources": {
+    "news": "2026-12-06",
+    "agingwire": "2026-12-06"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-07",
+   "items": 191,
+   "candidates": 40,
+   "skipped": {
+    "already judged": 12,
+    "taken elsewhere": 24,
+    "older": 115,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-07",
+    "agingwire": "2026-12-07"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-08",
+   "items": 199,
+   "candidates": 36,
+   "skipped": {
+    "already judged": 12,
+    "taken elsewhere": 21,
+    "older": 128,
+    "noise": 2
+   },
+   "sources": {
+    "news": "2026-12-08",
+    "agingwire": "2026-12-08"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-08",
+   "items": 199,
+   "candidates": 36,
+   "skipped": {
+    "already judged": 14,
+    "taken elsewhere": 21,
+    "older": 128,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-08",
+    "agingwire": "2026-12-08"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-09",
+   "items": 183,
+   "candidates": 19,
+   "skipped": {
+    "already judged": 13,
+    "taken elsewhere": 20,
+    "older": 131,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-08",
+    "agingwire": "2026-12-08"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-09",
+   "items": 179,
+   "candidates": 26,
+   "skipped": {
+    "already judged": 9,
+    "taken elsewhere": 20,
+    "older": 124,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-08",
+    "agingwire": "2026-12-10"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-09",
+   "items": 179,
+   "candidates": 26,
+   "skipped": {
+    "already judged": 9,
+    "taken elsewhere": 20,
+    "older": 124,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-08",
+    "agingwire": "2026-12-10"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-10",
+   "items": 179,
+   "candidates": 40,
+   "skipped": {
+    "already judged": 9,
+    "taken elsewhere": 3,
+    "older": 124,
+    "noise": 3
+   },
+   "sources": {
+    "news": "2026-12-10",
+    "agingwire": "2026-12-10"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-10",
+   "items": 179,
+   "candidates": 40,
+   "skipped": {
+    "already judged": 12,
+    "taken elsewhere": 3,
+    "older": 124,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-10",
+    "agingwire": "2026-12-10"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-10",
+   "items": 179,
+   "candidates": 40,
+   "skipped": {
+    "already judged": 12,
+    "taken elsewhere": 3,
+    "older": 124,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-10",
+    "agingwire": "2026-12-10"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-11",
+   "items": 188,
+   "candidates": 56,
+   "skipped": {
+    "already judged": 10,
+    "taken elsewhere": 5,
+    "older": 114,
+    "noise": 3
+   },
+   "sources": {
+    "news": "2026-12-11",
+    "agingwire": "2026-12-11"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-12",
+   "items": 150,
+   "candidates": 26,
+   "skipped": {
+    "already judged": 7,
+    "taken elsewhere": 0,
+    "older": 117,
+    "noise": 0
+   },
+   "sources": {
+    "news": "error",
+    "agingwire": "2026-12-12"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-13",
+   "items": 150,
+   "candidates": 27,
+   "skipped": {
+    "already judged": 7,
+    "taken elsewhere": 0,
+    "older": 116,
+    "noise": 0
+   },
+   "sources": {
+    "news": "error",
+    "agingwire": "2026-12-13"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-13",
+   "items": 150,
+   "candidates": 27,
+   "skipped": {
+    "already judged": 7,
+    "taken elsewhere": 0,
+    "older": 116,
+    "noise": 0
+   },
+   "sources": {
+    "news": "error",
+    "agingwire": "2026-12-14"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-17",
+   "items": 223,
+   "candidates": 81,
+   "skipped": {
+    "already judged": 6,
+    "taken elsewhere": 8,
+    "older": 119,
+    "noise": 9
+   },
+   "sources": {
+    "news": "2026-12-17",
+    "agingwire": "2026-12-17"
+   },
+   "model": "opus",
+   "error": "limit"
+  },
+  {
+   "date": "2026-12-17",
+   "items": 223,
+   "candidates": 81,
+   "skipped": {
+    "already judged": 15,
+    "taken elsewhere": 8,
+    "older": 119,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-17",
+    "agingwire": "2026-12-17"
+   },
+   "model": "opus",
+   "ideas": 3,
+   "routes": {
+    "pitch": 2,
+    "brief": 1
+   },
+   "dropped": {
+    "rule": 2,
+    "too-thin": 18,
+    "corporate-only": 40,
+    "no-reader-stake": 2,
+    "off-beat": 14,
+    "watch": 2
    }
   }
  ],

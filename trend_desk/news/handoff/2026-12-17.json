@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-17",
+ "ideas": [
+  {
+   "id": "nd-2026-12-17-too-young-for-medicare-and-priced-hardest-on-the-a",
+   "desk": "news",
+   "title": "Too young for Medicare and priced hardest on the ACA: who the 3.1 million uninsured 55-to-64-year-olds are, and what going without coverage costs them in care and money",
+   "created": "2026-12-17",
+   "route": "pitch",
+   "speed": "released 0 days ago",
+   "beat": "insurance / aging / ACA",
+   "angle": "Use KFF's new data note to profile the people just short of Medicare: why they lack coverage, and what that means for skipped care and medical debt. ACA age rating already charges them up to three times what younger adults pay, and that hits hardest the year after the enhanced premium subsidies changed. The open-enrollment deadline gives it a clock.",
+   "why_now": "KFF published the data note on Dec. 17, during ACA open enrollment. Most HealthCare.gov states close enrollment for 2027 coverage on Jan. 15.",
+   "is_it_real": "This is KFF's own independent analysis, and the 3.1 million figure is theirs. The summary gives no breakdown, so the drivers (cost, job loss, early retirement, Medicaid non-expansion states) still have to come from the note itself. Before the pitch claims what 2027 premiums are doing to this group, the current status of the enhanced premium tax credits needs checking.",
+   "primary_test": "The KFF data note's underlying survey data (likely ACS/CPS or NHIS), the HealthCare.gov 2027 OEP enrollment snapshots by age, and CMS's ACA age-rating rules (45 CFR 147.102)",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "The 2027 ACA open enrollment deadline (Jan. 15 in HealthCare.gov states) and the first full year after the enhanced premium tax credit changes",
+   "audience": "older adults",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-a-profile-of-adults-ages-55-64-who-are-uninsured"
+   ],
+   "items": [
+    {
+     "key": "aw-a-profile-of-adults-ages-55-64-who-are-uninsured",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "A Profile of Adults Ages 55–64 Who Are Uninsured",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/",
+     "released": "2026-12-17",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "Who are the 3.1 million uninsured adults ages 55-64? A new data note looks at why they lack coverage and what it means for their access to care and finances."
+    }
+   ],
+   "evidence": [
+    "https://www.kff.org/uninsured/a-profile-of-adults-ages-55-64-who-are-uninsured/"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-17-california-made-high-schools-start-later-a-new-ran",
+   "desk": "news",
+   "title": "California made high schools start later. A new RAND study checks whether teens there actually sleep more than teens in other states, as other states back away from their own mandates",
+   "created": "2026-12-17",
+   "route": "pitch",
+   "speed": "released 0 days ago",
+   "beat": "sleep / adolescent health / policy",
+   "angle": "California's SB 328 (in effect since 2022) is the country's only real-world test of a statewide later school start, and this study compares California youths' sleep duration, timing and daytime sleepiness with peers in other states. The tension: is the law working, at the same moment other states, Florida among them, have retreated from similar mandates?",
+   "why_now": "The study came out Dec. 17. School-start bills come back every legislative session, and January sessions are about to open.",
+   "is_it_real": "This is a cross-sectional comparison from RAND researchers, not a trial. It can show California teens differ from teens elsewhere, but it cannot cleanly prove the law caused the difference. The summary gives no findings, so the direction and size of any effect are unknown until someone reads the paper. My recollection that Florida loosened its 2023 mandate in 2025 still needs checking against the bill text.",
+   "primary_test": "The published paper (check for JAMA Network Open or a similar journal via the RAND EP71595 page), California SB 328 statute text, and Florida's 2025 legislation amending its school start-time requirement",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "Other states' retreat from or debate over later-start mandates (verify Florida's 2025 rollback) ahead of 2027 legislative sessions",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-sleep-duration-and-daytime-sleepiness-among-adolescents"
+   ],
+   "items": [
+    {
+     "key": "aw-sleep-duration-and-daytime-sleepiness-among-adolescents",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Sleep Duration and Daytime Sleepiness Among Adolescents",
+     "publisher": "rand-research",
+     "url": "https://www.rand.org/pubs/external_publications/EP71595.html",
+     "released": "2026-12-17",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "This cross-sectional study describes sleep duration, timing, and daytime sleepiness among US youths aged 12 to 21 and compares California youths, after the state's later school start time mandate, with peers in other states."
+    }
+   ],
+   "evidence": [
+    "https://www.rand.org/pubs/external_publications/EP71595.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-17-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-s",
+   "desk": "news",
+   "title": "Amy's Kitchen recalls Gluten Free Breakfast Tofu Scramble Wraps for undeclared milk",
+   "created": "2026-12-17",
+   "route": "brief",
+   "speed": "released 2 days ago",
+   "beat": "food recalls",
+   "angle": "A recall-lookup page: which product, lot codes and dates, who is at risk (people with milk allergies, vegans buying it because it's dairy-free), and what to do. Amy's is a well-known brand with repeat recall searches.",
+   "why_now": "The recall was announced Dec. 15.",
+   "is_it_real": "This is the company's own recall notice, which is the normal primary form for a voluntary recall, but the 341-case count and lot details need matching to the FDA recall posting. It is a small recall: this is a lookup page, not a story.",
+   "primary_test": "The FDA recalls/market withdrawals posting for the Amy's Kitchen tofu scramble wrap",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "low",
+   "site": "recall-register",
+   "seed_keyword": "amy's kitchen tofu scramble wrap recall",
+   "keys": [
+    "press-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-scramble-wr"
+   ],
+   "items": [
+    {
+     "key": "press-amy-s-kitchen-recalls-gluten-free-breakfast-tofu-scramble-wr",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "Amy's Kitchen recalls Gluten Free Breakfast Tofu Scramble Wraps over undeclared milk",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-to-undeclared-milk-302968631.html",
+     "released": "2026-12-15",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 2,
+     "source": "news digest",
+     "summary": "341 cases of a plant-based breakfast staple are being pulled for a dairy allergen risk, a notable safety issue for a brand whose core shoppers buy specifically for dietary restrictions."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-to-undeclared-milk-302968631.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  }
+ ],
+ "dropped": {
+  "rule": 2,
+  "too-thin": 18,
+  "corporate-only": 40,
+  "no-reader-stake": 2,
+  "off-beat": 14,
+  "watch": 2
+ }
+}
