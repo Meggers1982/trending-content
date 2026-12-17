@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-17",
+ "ideas": [
+  {
+   "id": "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person",
+   "title": "CDC says H5N5 bird flu has spread person to person in a limited way: what 'limited' means in CDC's own risk framework, and what it doesn't",
+   "created": "2026-12-17",
+   "route": "roundup",
+   "speed": "new",
+   "beat": "public health",
+   "angle": "Explain the step from the 12/08 'suspected cluster' to 'limited human-to-human transmission' using CDC's risk-assessment language: what limited versus sustained transmission means, what the raised assessment changes for the public (probably little), and what would signal real escalation.",
+   "why_now": "Reported today as a step up from the suspected cluster we already covered. If confirmed, it is the biggest bird flu development of the season and lands right before holiday travel.",
+   "is_it_real": "Unconfirmed. The only sources are the CDC and WHO homepages, with no specific statement or report, and the fact check came back unverifiable. The outline writer must find the actual CDC risk-assessment update before using the word 'confirmed'. If no such update exists, drop the item. Do not use pandemic framing that CDC and WHO are not using.",
+   "confidence": "low",
+   "evidence": [],
+   "terms": [
+    "h5n5 avian flu cdc confirms limited human to human transmission raises risk assessment"
+   ],
+   "site": "",
+   "seed_keyword": "",
+   "status": "routed",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "routed",
+     "detail": "roundup"
+    }
+   ],
+   "term_details": [
+    {
+     "term": "H5N5 avian flu — CDC confirms limited human-to-human transmission, raises risk assessment",
+     "speed": "new",
+     "first_seen": "2026-12-17",
+     "weeks_seen": 1,
+     "sources": [
+      "newsroom"
+     ],
+     "profiles": [
+      "daily-pipeline"
+     ],
+     "recent": [
+      {
+       "date": "2026-12-17",
+       "source": "newsroom",
+       "profile": "daily-pipeline",
+       "score": 88,
+       "opportunity": 82
+      }
+     ],
+     "previous_verdict": null,
+     "previous_reason": null
+    }
+   ]
+  }
+ ],
+ "dropped": 4,
+ "watching": 2,
+ "notes": "Every term today came from the newsroom pipeline with an 'unverifiable' fact check and no usable sources: homepage URLs, '[URL unverified]', or nothing at all. Treat the whole batch with suspicion. Two items repeat stories we already covered (the measles child death on 12/08, holiday weight gain on 12/06), and the measles 'first pediatric death' claim conflicts with our own 12/08 idea, which suggests the newsroom is re-flagging old news as new. The recall names no product. The oral GLP-1 item names neither the drug nor its regulatory stage, so it is on watch until a specific FDA action appears. The chronotype–diabetes study is on watch until someone can name the study. Wearables and resolutions could make a decent TFM later, but this week's slots already went to the gym-attrition and glucose-monitor posts.",
+ "cost_usd": 0.1213
+}

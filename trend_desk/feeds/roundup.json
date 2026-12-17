@@ -1,18 +1,16 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
   {
-   "id": "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a",
-   "title": "FDA lets in imported children's medicine to ease a shortage: what's different about the foreign version, and what parents should ask the pharmacist before dosing",
-   "created": "2026-12-16",
-   "angle": "Move past 'there's a shortage' to the fix. Imported products can carry different labels, strengths or dosing devices, so the useful item is a short checklist for parents at the pharmacy counter.",
-   "why_now": "A new FDA action announced today, ahead of peak winter illness season for kids.",
-   "is_it_real": "Temporary importation is a real FDA tool that has been used in past shortages. But the input doesn't name the drug, links only to the FDA homepage, and the fact check is unverifiable. Identify the specific product and the FDA notice before writing. It could become a pitch if the labeling differences turn out to be significant.",
-   "evidence": [
-    "https://www.fda.gov"
-   ],
+   "id": "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person",
+   "title": "CDC says H5N5 bird flu has spread person to person in a limited way: what 'limited' means in CDC's own risk framework, and what it doesn't",
+   "created": "2026-12-17",
+   "angle": "Explain the step from the 12/08 'suspected cluster' to 'limited human-to-human transmission' using CDC's risk-assessment language: what limited versus sustained transmission means, what the raised assessment changes for the public (probably little), and what would signal real escalation.",
+   "why_now": "Reported today as a step up from the suspected cluster we already covered. If confirmed, it is the biggest bird flu development of the season and lands right before holiday travel.",
+   "is_it_real": "Unconfirmed. The only sources are the CDC and WHO homepages, with no specific statement or report, and the fact check came back unverifiable. The outline writer must find the actual CDC risk-assessment update before using the word 'confirmed'. If no such update exists, drop the item. Do not use pandemic framing that CDC and WHO are not using.",
+   "evidence": [],
    "terms": [
-    "FDA authorizes temporary import to ease pediatric medication shortage"
+    "H5N5 avian flu — CDC confirms limited human-to-human transmission, raises risk assessment"
    ],
    "status": "routed"
   },
@@ -26,6 +24,21 @@
    "evidence": [],
    "terms": [
     "Circadian misalignment linked to earlier menopause onset"
+   ],
+   "status": "routed"
+  },
+  {
+   "id": "2026-12-16-fda-lets-in-imported-children-s-medicine-to-ease-a",
+   "title": "FDA lets in imported children's medicine to ease a shortage: what's different about the foreign version, and what parents should ask the pharmacist before dosing",
+   "created": "2026-12-16",
+   "angle": "Move past 'there's a shortage' to the fix. Imported products can carry different labels, strengths or dosing devices, so the useful item is a short checklist for parents at the pharmacy counter.",
+   "why_now": "A new FDA action announced today, ahead of peak winter illness season for kids.",
+   "is_it_real": "Temporary importation is a real FDA tool that has been used in past shortages. But the input doesn't name the drug, links only to the FDA homepage, and the fact check is unverifiable. Identify the specific product and the FDA notice before writing. It could become a pitch if the labeling differences turn out to be significant.",
+   "evidence": [
+    "https://www.fda.gov"
+   ],
+   "terms": [
+    "FDA authorizes temporary import to ease pediatric medication shortage"
    ],
    "status": "routed"
   },
@@ -156,7 +169,8 @@
    ],
    "terms": [
     "Measles outbreak — 16th state, elimination status at risk",
-    "Measles outbreak — first pediatric death, 15th state"
+    "Measles outbreak — first pediatric death, 15th state",
+    "Measles outbreak — first pediatric death reported"
    ],
    "status": "routed"
   },
@@ -169,6 +183,7 @@
    "is_it_real": "This is not a rising search trend. It is a newsroom-generated seasonal topic with no live search data and no sources attached, and the fact check is marked unverifiable. The claim that studies show about 1 lb on average needs to be confirmed against the primary studies before writing; no study is named in the input. The item should also follow the integrity flag: average gains can mask larger gains in people managing obesity or disordered eating.",
    "evidence": [],
    "terms": [
+    "Holiday Weight Gain Myth — What the Research Actually Shows",
     "The holiday weight gain myth — what research actually shows about seasonal weight change"
    ],
    "status": "routed"

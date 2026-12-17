@@ -2385,6 +2385,11 @@
      "date": "2026-12-06",
      "detail": "roundup",
      "event": "routed"
+    },
+    {
+     "date": "2026-12-17",
+     "detail": "Holiday Weight Gain Myth — What the Research Actually Shows",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "This is not a rising search trend. It is a newsroom-generated seasonal topic with no live search data and no sources attached, and the fact check is marked unverifiable. The claim that studies show about 1 lb on average needs to be confirmed against the primary studies before writing; no study is named in the input. The item should also follow the integrity flag: average gains can mask larger gains in people managing obesity or disordered eating.",
@@ -2394,6 +2399,7 @@
    "speed": "new",
    "status": "routed",
    "terms": [
+    "holiday weight gain myth what the research actually shows",
     "the holiday weight gain myth what research actually shows about seasonal weight change"
    ],
    "title": "Is the '5 to 10 pounds over the holidays' thing real? What the research says about seasonal weight gain",
@@ -2568,6 +2574,11 @@
      "date": "2026-12-09",
      "detail": "Measles outbreak — 16th state, elimination status at risk",
      "event": "new-signal"
+    },
+    {
+     "date": "2026-12-17",
+     "detail": "Measles outbreak — first pediatric death reported",
+     "event": "new-signal"
     }
    ],
    "is_it_real": "Measles outbreaks and deaths are well documented this year (see the Nov 3 NY death item). This specific death and the 15-state count come only from one newsroom feed, and the only link is the generic CDC outbreaks page. Before writing, confirm the death and its cause with the state health department, since comorbidities are possible.",
@@ -2578,7 +2589,8 @@
    "status": "routed",
    "terms": [
     "measles outbreak 16th state elimination status at risk",
-    "measles outbreak first pediatric death 15th state"
+    "measles outbreak first pediatric death 15th state",
+    "measles outbreak first pediatric death reported"
    ],
    "title": "The current measles outbreak records its first child death and reaches a 15th state: what vaccination thresholds explain that case counts don't",
    "why_now": "Reported today: the first pediatric death in the outbreak and spread to a 15th state, with updated CDC advisory language."
@@ -2838,6 +2850,31 @@
    ],
    "title": "Is it real? Do you need a glucose monitor if you don't have diabetes?",
    "why_now": "Resolution season is when wellness gadgets get bought and gifted, and non-diabetic CGM use is moving from biohacker circles into mainstream feeds."
+  },
+  "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person": {
+   "angle": "Explain the step from the 12/08 'suspected cluster' to 'limited human-to-human transmission' using CDC's risk-assessment language: what limited versus sustained transmission means, what the raised assessment changes for the public (probably little), and what would signal real escalation.",
+   "beat": "public health",
+   "confidence": "low",
+   "created": "2026-12-17",
+   "evidence": [],
+   "history": [
+    {
+     "date": "2026-12-17",
+     "detail": "roundup",
+     "event": "routed"
+    }
+   ],
+   "is_it_real": "Unconfirmed. The only sources are the CDC and WHO homepages, with no specific statement or report, and the fact check came back unverifiable. The outline writer must find the actual CDC risk-assessment update before using the word 'confirmed'. If no such update exists, drop the item. Do not use pandemic framing that CDC and WHO are not using.",
+   "route": "roundup",
+   "seed_keyword": "",
+   "site": "",
+   "speed": "new",
+   "status": "routed",
+   "terms": [
+    "h5n5 avian flu cdc confirms limited human to human transmission raises risk assessment"
+   ],
+   "title": "CDC says H5N5 bird flu has spread person to person in a limited way: what 'limited' means in CDC's own risk framework, and what it doesn't",
+   "why_now": "Reported today as a step up from the suspected cluster we already covered. If confirmed, it is the biggest bird flu development of the season and lands right before holiday travel."
   }
  },
  "runs": [
@@ -3782,6 +3819,25 @@
     "tfm": 1
    },
    "watching": 0
+  },
+  {
+   "collected": {
+    "newsroom": 16,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0.1213,
+   "date": "2026-12-17",
+   "dropped": 4,
+   "due": 9,
+   "ideas": 1,
+   "model": "claude-opus-5-5",
+   "notes": "Every term today came from the newsroom pipeline with an 'unverifiable' fact check and no usable sources: homepage URLs, '[URL unverified]', or nothing at all. Treat the whole batch with suspicion. Two items repeat stories we already covered (the measles child death on 12/08, holiday weight gain on 12/06), and the measles 'first pediatric death' claim conflicts with our own 12/08 idea, which suggests the newsroom is re-flagging old news as new. The recall names no product. The oral GLP-1 item names neither the drug nor its regulatory stage, so it is on watch until a specific FDA action appears. The chronotype–diabetes study is on watch until someone can name the study. Wearables and resolutions could make a decent TFM later, but this week's slots already went to the gym-attrition and glucose-monitor posts.",
+   "routes": {
+    "roundup": 1
+   },
+   "watching": 2
   }
  ],
  "terms": {
@@ -17384,6 +17440,25 @@
    "status": "pending",
    "term": "dj khaled weight loss"
   },
+  "do fitness wearables actually improve new year s resolution adherence": {
+   "drop_reason": "not-selected",
+   "first_seen": "2026-12-16",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 60,
+     "profile": "daily-pipeline",
+     "score": 55,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "Do Fitness Wearables Actually Improve New Year's Resolution Adherence?"
+  },
   "do i qualify for weight loss surgery quiz": {
    "drop_reason": null,
    "first_seen": "2026-09-22",
@@ -20021,6 +20096,25 @@
    "status": "pending",
    "term": "Epidemiologist critiques the wellness industry's use of pseudo-science"
   },
+  "er visits for kitchen cooking injuries spike around christmas nye": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-16",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 57,
+     "profile": "daily-pipeline",
+     "score": 52,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "ER Visits for Kitchen/Cooking Injuries Spike Around Christmas & NYE"
+  },
   "eric bauza": {
    "drop_reason": "celebrity-only",
    "first_seen": "2026-10-26",
@@ -21911,6 +22005,25 @@
    ],
    "status": "pending",
    "term": "fda pedigree dog food recall"
+  },
+  "fda recall contaminated otc allergy cold medication": {
+   "drop_reason": "unverifiable",
+   "first_seen": "2026-12-17",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 68,
+     "profile": "daily-pipeline",
+     "score": 72,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "FDA recall — contaminated OTC allergy/cold medication"
   },
   "fda recall nationwide levothyroxine thyroid tablets over superpotency risk": {
    "drop_reason": null,
@@ -25511,6 +25624,25 @@
    "status": "pending",
    "term": "H5N1 bird flu — new human exposure cases and farm worker surveillance data"
   },
+  "h5n5 avian flu cdc confirms limited human to human transmission raises risk assessment": {
+   "drop_reason": null,
+   "first_seen": "2026-12-17",
+   "idea": "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person",
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 82,
+     "profile": "daily-pipeline",
+     "score": 88,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "H5N5 avian flu — CDC confirms limited human-to-human transmission, raises risk assessment"
+  },
   "h5n5 avian flu cluster escalation": {
    "drop_reason": null,
    "first_seen": "2026-12-16",
@@ -28323,6 +28455,25 @@
    ],
    "status": "dropped",
    "term": "Holiday travel health risks amid five concurrent outbreaks"
+  },
+  "holiday weight gain myth what the research actually shows": {
+   "drop_reason": null,
+   "first_seen": "2026-12-16",
+   "idea": "2026-12-06-is-the-5-to-10-pounds-over-the-holidays-thing-real",
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-16",
+   "sightings": [
+    {
+     "date": "2026-12-16",
+     "opportunity": 62,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Holiday Weight Gain Myth — What the Research Actually Shows"
   },
   "holistic gut health doctor near me": {
    "drop_reason": null,
@@ -36561,6 +36712,25 @@
    "status": "kept",
    "term": "Measles outbreak — first pediatric death, 15th state"
   },
+  "measles outbreak first pediatric death reported": {
+   "drop_reason": null,
+   "first_seen": "2026-12-17",
+   "idea": "2026-12-08-the-current-measles-outbreak-records-its-first-chi",
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 78,
+     "profile": "daily-pipeline",
+     "score": 85,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "kept",
+   "term": "Measles outbreak — first pediatric death reported"
+  },
   "measles outbreak in pennsylvania unvaccinated woman s death linked to complications": {
    "drop_reason": null,
    "first_seen": "2026-09-14",
@@ -40721,6 +40891,25 @@
    "status": "pending",
    "term": "New study classifies atherosclerosis as an autoimmune disease"
   },
+  "new study evening chronotype night owl tendency linked to elevated type 2 diabetes risk": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-17",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 65,
+     "profile": "daily-pipeline",
+     "score": 58,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "New study: evening chronotype ('night owl' tendency) linked to elevated type 2 diabetes risk"
+  },
   "new study finds glp 1 drugs do not cause major psychiatric harm": {
    "drop_reason": null,
    "first_seen": "2026-08-28",
@@ -43234,6 +43423,25 @@
    ],
    "status": "pending",
    "term": "optimum nutrition protein beer"
+  },
+  "oral glp 1 drug next gen pill form fda regulatory update": {
+   "drop_reason": "watch",
+   "first_seen": "2026-12-17",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 70,
+     "profile": "daily-pipeline",
+     "score": 65,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "held",
+   "term": "Oral GLP-1 drug (next-gen, pill form) — FDA regulatory update"
   },
   "oral microbiome imbalance": {
    "drop_reason": null,
@@ -46296,6 +46504,25 @@
    ],
    "status": "pending",
    "term": "quietgrovehaven.com discover insights on wellness"
+  },
+  "quit vaping for new year s search resolution interest rising": {
+   "drop_reason": "too-thin",
+   "first_seen": "2026-12-17",
+   "idea": null,
+   "judged_on": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "sightings": [
+    {
+     "date": "2026-12-17",
+     "opportunity": 52,
+     "profile": "daily-pipeline",
+     "score": 42,
+     "source": "newsroom",
+     "stage": ""
+    }
+   ],
+   "status": "dropped",
+   "term": "'Quit vaping for New Year's' search/resolution interest rising"
   },
   "raad al amir weightlifting": {
    "drop_reason": null,
