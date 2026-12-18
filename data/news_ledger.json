@@ -2340,6 +2340,134 @@
    "judged_on": "2026-12-17",
    "status": "dropped",
    "reason": "corporate-only"
+  },
+  "press-nedhsa-launches-senior-brigade-under-its-operation-golden-ye": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "press-angels-on-call-s-eric-j-dalton-wins-alayacare-impact-and-inn": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "award or ranking"
+  },
+  "press-national-supporting-our-caregivers-campaign-launches-caregiv": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "noise",
+   "detail": "product launch"
+  },
+  "aw-proposed-settlement-will-require-maryland-department-of-health-to-insp": {
+   "judged_on": "2026-12-18",
+   "status": "kept",
+   "idea": "nd-2026-12-18-a-federal-court-will-make-maryland-inspect-its-nur"
+  },
+  "aw-prescription-drug-usage-among-medicaid-expansion-adults": {
+   "judged_on": "2026-12-18",
+   "status": "kept",
+   "idea": "nd-2026-12-18-medicaid-work-requirements-start-jan-1-kff-s-2024"
+  },
+  "press-susan-l-taylor-calls-on-the-root-100-gala-to-confront-a-144": {
+   "judged_on": "2026-12-18",
+   "status": "kept",
+   "idea": "nd-2026-12-18-is-it-real-black-child-suicide-is-up-144-where-the"
+  },
+  "aw-justice-in-aging-s-comment-on-medicare-provider-directory-rule": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "watch"
+  },
+  "aw-eight-key-facts-about-non-merger-provider-affiliations": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-finding-your-new-year-s-resolve-in-2027": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "press-lindora-returns-to-local-ownership-with-a-refreshed-brand-an": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-behavioral-health-experts-break-down-how-often-you-actually": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-global-study-identifies-the-top-three-priorities-for-aging-w": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-new-report-finds-seven-striking-gaps-between-what-pre-retire": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-nicb-warns-holiday-elder-fraud-losses-have-topped-7-7-billio": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "unverifiable-claim"
+  },
+  "press-radon-expert-explains-testing-mitigation-and-ongoing-monitor": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-why-basement-drainage-systems-fail-hydrostatic-pressure-crac": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-insurance-expert-unpacks-how-storm-and-hurricane-deductibles": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-pseg-long-island-opens-support-programs-and-deferred-payment": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "no-reader-stake"
+  },
+  "press-green-courte-and-onestreet-to-develop-an-active-adult-cottag": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-nine-korean-health-tech-firms-to-showcase-earlier-detection": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
+  },
+  "press-eleven-korean-ai-startups-bring-practical-business-applicati": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-contour-airlines-adds-nonstop-altoona-nashville-flights-for": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-anim-los-angeles-22-brings-a-slice-of-life-convention-to-lon": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-genevi-ve-bujold-oscar-nominated-canadian-screen-icon-dies-a": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "press-destinations-international-s-event-impact-calculator-turns-1": {
+   "judged_on": "2026-12-18",
+   "status": "dropped",
+   "reason": "corporate-only"
   }
  },
  "ideas": {
@@ -4123,6 +4251,138 @@
    ],
    "term_details": [],
    "status": "routed"
+  },
+  "nd-2026-12-18-a-federal-court-will-make-maryland-inspect-its-nur": {
+   "desk": "news",
+   "title": "A federal court will make Maryland inspect its nursing homes: what the Connor settlement requires, and how far behind state inspectors fall on the surveys residents and families rely on",
+   "created": "2026-12-18",
+   "route": "pitch",
+   "speed": "released 1 days ago",
+   "beat": "nursing homes / aging policy",
+   "angle": "A class action had to force a state to do the health-and-safety inspections federal law already requires. The story is the gap between the law and practice. How late were Maryland's surveys and complaint investigations? What does the settlement make the state do, and by when? And is Maryland unusual, or one visible case of state inspection agencies across the country falling behind?",
+   "why_now": "Judge Matthew J. Maddox (D. Md.) gave preliminary approval on Dec. 14, 2026. A final fairness hearing should follow, which gives the story a second clock.",
+   "is_it_real": "Documented: a federal court gave preliminary approval to a proposed settlement in Connor v. Maryland Department of Health, a class action over the department's failure to investigate complaints and do required inspections. The source is Justice in Aging, which may be plaintiffs' counsel, so read its framing as advocacy. The settlement terms, the size of the backlog and any comparison with other states are not in the item. They have to come from the court filings and CMS data.",
+   "primary_test": "The Connor v. Maryland Department of Health docket in D. Md. (complaint, proposed settlement, preliminary approval order). CMS Care Compare and state-performance data on each facility's most recent standard survey date, to measure the backlog in Maryland and in other states.",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "The final fairness hearing date in the settlement (to confirm from the docket)",
+   "audience": "both",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-proposed-settlement-will-require-maryland-department-of-health-to-insp"
+   ],
+   "items": [
+    {
+     "key": "aw-proposed-settlement-will-require-maryland-department-of-health-to-insp",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety",
+     "publisher": "justice-in-aging",
+     "url": "https://justiceinaging.org/proposed-settlement-will-require-maryland-department-of-health-to-inspect-nursing-homes-for-health-and-safety/",
+     "released": "2026-12-17",
+     "date_basis": "source date",
+     "days_old": 1,
+     "source": "AgingWire",
+     "summary": "On December 14, 2026, Judge Matthew J. Maddox in the United States District Court of Maryland issued preliminary approval of a proposed settlement in Connor v. Maryland Department of Health. The class action challenged the Department’s failure to investigate complaints and conduct legally required inspection surveys of the state’s nursing facilities. Plaintiffs are a group [&#8230;] The post Proposed Settlement will Require Maryland Department of Health to Inspect Nursing Homes for Health and Safety appeared first on Justice in Aging ."
+    }
+   ],
+   "evidence": [
+    "https://justiceinaging.org/proposed-settlement-will-require-maryland-department-of-health-to-inspect-nursing-homes-for-health-and-safety/"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  "nd-2026-12-18-medicaid-work-requirements-start-jan-1-kff-s-2024": {
+   "desk": "news",
+   "title": "Medicaid work requirements start Jan. 1. KFF's 2024 claims data show how many expansion adults fill prescriptions for chronic conditions, and which medicines they stand to lose",
+   "created": "2026-12-18",
+   "route": "roundup",
+   "speed": "released 0 days ago",
+   "beat": "Medicaid",
+   "angle": "One sharp item: the share of Medicaid expansion adults with a chronic condition who rely on ongoing prescriptions, using KFF's figure, tied to the date coverage losses can begin. Medicines are where losing coverage shows up first.",
+   "why_now": "The 2025 budget law requires states to start Medicaid work requirements by Jan. 1, 2027 (good-faith extensions are possible). KFF published this analysis today.",
+   "is_it_real": "This is KFF's own analysis of 2024 Medicaid claims data, an independent source. The item does not include KFF's headline numbers, so pull them from the brief and attribute them to KFF. Do not estimate them. Linking the numbers to coverage losses is KFF's framing, not a measured outcome. If her Nebraska work-requirements pitch (held 2026-11-02) goes ahead, this is also a natural update line for it.",
+   "primary_test": "KFF, 'Prescription Drug Usage Among Medicaid Expansion Adults' (Dec. 18, 2026), built on 2024 Medicaid claims (T-MSIS)",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "Medicaid work requirements take effect Jan. 1, 2027",
+   "audience": "both",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-prescription-drug-usage-among-medicaid-expansion-adults"
+   ],
+   "items": [
+    {
+     "key": "aw-prescription-drug-usage-among-medicaid-expansion-adults",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Prescription Drug Usage Among Medicaid Expansion Adults",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/",
+     "released": "2026-12-18",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "This analysis uses 2024 Medicaid claims data to examine prescription drug utilization among Medicaid expansion adults, with a focus on those with chronic conditions, and illustrates the implications of losing prescription drug access for these Medicaid enrollees."
+    }
+   ],
+   "evidence": [
+    "https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  "nd-2026-12-18-is-it-real-black-child-suicide-is-up-144-where-the": {
+   "desk": "news",
+   "title": "Is it real? 'Black child suicide is up 144%.' Where the number comes from, which ages and years it covers, and what the latest CDC data show",
+   "created": "2026-12-18",
+   "route": "tfm",
+   "speed": "released 1 days ago",
+   "beat": "youth mental health",
+   "angle": "The goal is not to debunk a real crisis. It is to source a statistic people repeat. Find what '144%' measures (which age range, which start and end years, rate or count), how big the base rates are, and whether the trend continued in the most recent final mortality data. That tells readers what the number does and doesn't say.",
+   "why_now": "Susan L. Taylor used the figure at The Root 100 gala, and a press release is spreading it this week.",
+   "is_it_real": "The claim comes from a press release about a gala speech by Taylor, who leads a mentoring organization that wants support for its intervention. The release gives no source, years or age range for the figure. Research has documented that suicide among Black youth rose faster than in other groups, but this specific figure needs to be traced to its source. It may come from an older period, ending around 2020.",
+   "primary_test": "CDC WONDER / WISQARS underlying-cause mortality by race and age (for example, ages 10 to 17) from 2007 to the latest final year, and the original study or report that produced the 144% figure",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "low",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "press-susan-l-taylor-calls-on-the-root-100-gala-to-confront-a-144"
+   ],
+   "items": [
+    {
+     "key": "press-susan-l-taylor-calls-on-the-root-100-gala-to-confront-a-144",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "Susan L. Taylor calls on The Root 100 Gala to confront a 144% rise in Black child suicide",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/iconic-essence-editor-in-chief-emerita-susan-l-taylor-implores-the-root-100-gala-audience-to-help-end-black-child-suicide-amid-alarming-144-increase-302971850.html",
+     "released": "2026-12-17",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 1,
+     "source": "news digest",
+     "summary": "A stark public health statistic delivered from one of media's most prominent platforms, paired with a call for mentoring-based intervention."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/iconic-essence-editor-in-chief-emerita-susan-l-taylor-implores-the-root-100-gala-audience-to-help-end-black-child-suicide-amid-alarming-144-increase-302971850.html"
+   ],
+   "term_details": [],
+   "status": "routed"
   }
  },
  "runs": [
@@ -4884,6 +5144,36 @@
     "no-reader-stake": 2,
     "off-beat": 14,
     "watch": 2
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "items": 231,
+   "candidates": 22,
+   "skipped": {
+    "already judged": 81,
+    "taken elsewhere": 7,
+    "older": 118,
+    "noise": 3
+   },
+   "sources": {
+    "news": "2026-12-18",
+    "agingwire": "2026-12-18"
+   },
+   "model": "opus",
+   "ideas": 3,
+   "routes": {
+    "pitch": 1,
+    "roundup": 1,
+    "tfm": 1
+   },
+   "dropped": {
+    "watch": 1,
+    "too-thin": 2,
+    "corporate-only": 10,
+    "unverifiable-claim": 1,
+    "no-reader-stake": 1,
+    "off-beat": 4
    }
   }
  ],

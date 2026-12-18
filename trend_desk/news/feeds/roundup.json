@@ -1,4 +1,24 @@
 {
- "updated": "2026-12-17",
- "items": []
+ "updated": "2026-12-18",
+ "items": [
+  {
+   "id": "nd-2026-12-18-medicaid-work-requirements-start-jan-1-kff-s-2024",
+   "title": "Medicaid work requirements start Jan. 1. KFF's 2024 claims data show how many expansion adults fill prescriptions for chronic conditions, and which medicines they stand to lose",
+   "created": "2026-12-18",
+   "angle": "One sharp item: the share of Medicaid expansion adults with a chronic condition who rely on ongoing prescriptions, using KFF's figure, tied to the date coverage losses can begin. Medicines are where losing coverage shows up first.",
+   "why_now": "The 2025 budget law requires states to start Medicaid work requirements by Jan. 1, 2027 (good-faith extensions are possible). KFF published this analysis today.",
+   "is_it_real": "This is KFF's own analysis of 2024 Medicaid claims data, an independent source. The item does not include KFF's headline numbers, so pull them from the brief and attribute them to KFF. Do not estimate them. Linking the numbers to coverage losses is KFF's framing, not a measured outcome. If her Nebraska work-requirements pitch (held 2026-11-02) goes ahead, this is also a natural update line for it.",
+   "evidence": [
+    "https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/"
+   ],
+   "items": [
+    {
+     "kind": "analysis",
+     "publisher": "kff-feed",
+     "released": "2026-12-18",
+     "url": "https://www.kff.org/medicaid/prescription-drug-usage-among-medicaid-expansion-adults/"
+    }
+   ]
+  }
+ ]
 }
