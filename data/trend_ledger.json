@@ -3838,6 +3838,20 @@
     "roundup": 1
    },
    "watching": 2
+  },
+  {
+   "collected": {
+    "newsroom": 9,
+    "radar": 0,
+    "rising": 0,
+    "wide": 0
+   },
+   "cost_usd": 0,
+   "date": "2026-12-18",
+   "dropped": 0,
+   "due": 0,
+   "ideas": 0,
+   "model": "claude-opus-5-5"
   }
  ],
  "terms": {
