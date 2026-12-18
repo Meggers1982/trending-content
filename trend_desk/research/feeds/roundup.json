@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "rd-2026-12-18-acne-antibiotic-vs-spironolactone-in-a-trial-subst",
+   "title": "Acne antibiotic vs. spironolactone: in a trial substudy, doxycycline raised tetracycline-resistance genes in women's throats more than 30-fold; spironolactone didn't",
+   "created": "2026-12-18",
+   "angle": "Spironolactone for women's acne is having a moment. This JAMA Dermatology substudy shows a hidden cost of the antibiotic alternative: both drugs changed facial skin bacteria about equally, but doxycycline enriched resistance genes in the throat microbiome.",
+   "why_now": "Online two days. Spironolactone for acne is a steady social media topic among women.",
+   "is_it_real": "The design is randomized and double-blind, but this is a prespecified substudy of only 31 women aged roughly 22 to 27, followed for 16 weeks. It measured resistance genes, not resistant infections. The caveat clause: 'in 31 women, and it measured resistance genes, not infections.'",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43197431/",
+    "https://doi.org/10.1001/jamadermatol.2026.5302"
+   ],
+   "studies": [
+    {
+     "pmid": "43197431",
+     "journal": "JAMA Dermatology",
+     "caveats": "small sample (N<100), single-center, secondary analysis, industry funding [L'Oreal and Unilever — consulting fees to Dr. Grice, unrelated to study], short follow-up, limited generalizability beyond women aged 22–27",
+     "days_online": 2
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-18-nicotine-pouches-flip-the-class-pattern-in-16-000",
+   "title": "Nicotine pouches flip the class pattern: in 16,000 Stockholm teens, vaping was about twice as common in less-advantaged homes, but pouches were most used in the wealthiest areas",
+   "created": "2026-12-18",
+   "angle": "Zyn-style pouches are marketed as the cleaner, discreet option, and in Sweden they've become the affluent teen's nicotine. Vaping and cigarettes still follow the usual disadvantage gradient.",
+   "why_now": "Online one day. Nicotine pouches are a live US youth-use and regulation topic.",
+   "is_it_real": "Large (15,957 students) but cross-sectional and self-reported. It's 2022 data from Sweden, where snus culture is unusual, so it may not carry over to US teens. Caveat clause: 'in Sweden, where snus is already common.'",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43207367/",
+    "https://doi.org/10.1177/14034948261508122"
+   ],
+   "studies": [
+    {
+     "pmid": "43207367",
+     "journal": "Scandinavian Journal of Public Health",
+     "caveats": "observational design, self-reported outcomes, single-center",
+     "days_online": 1
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-18-of-nearly-7-000-studies-of-elite-women-athletes-th",
+   "title": "Of nearly 7,000 studies of elite women athletes, the biggest share was about performance and training, not the post-career and long-term health the athletes say they want studied",
+   "created": "2026-12-18",
+   "angle": "Women's sports are booming, but the science on the women playing them measures what's easy (performance) and rarely what athletes rank as priorities: life after their careers, social determinants of health, and long-term outcomes.",
+   "why_now": "Online two days. Women's sports coverage and investment are at a high.",
+   "is_it_real": "A scoping review of 6,954 English-language papers (2000 to 2024), but full data extraction covered only a 15% subsample. It's a map of the research, not a health finding. The comparison to 'athlete priorities' rests on earlier priority-setting work; check which one before using the line.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43197363/",
+    "https://doi.org/10.1007/s40279-026-02567-5"
+   ],
+   "studies": [
+    {
+     "pmid": "43197363",
+     "journal": "Sports Medicine",
+     "caveats": "scoping review (not a primary study), English-language publications only, full data extraction limited to 15% subsample of studies",
+     "days_online": 2
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-18-boys-and-girls-played-in-strongly-gender-typed-way",
+   "title": "Boys and girls played in strongly gender-typed ways in all 12 countries studied, and the gap grew with age, a 16,000-child meta-analysis finds",
+   "created": "2026-12-18",
+   "angle": "A big cross-cultural dataset, including Bangladesh, Egypt, Nigeria and Japan, finds little country-to-country variation in sex-typed play. It feeds the nature-vs-nurture toy debate, but it can't settle it.",
+   "why_now": "Online two days. Gendered toys and play are a perennial culture-war topic.",
+   "is_it_real": "Large (42 samples, more than 16,000 children, mostly aged 3 to 6), but it relies on parent reports on questionnaires built to separate boy-typical from girl-typical play, which helps explain the huge effect size (d = 2.7). Every culture studied also genders children, so consistency across countries doesn't prove biology. Caveat clause: 'parent-reported, and every culture studied raises boys and girls differently.'",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43199750/",
+    "https://doi.org/10.1007/s10508-026-03675-z"
+   ],
+   "studies": [
+    {
+     "pmid": "43199750",
+     "journal": "Archives of Sexual Behavior",
+     "caveats": "parent-reported outcomes, narrow age range, observational design",
+     "days_online": 2
+    }
+   ]
+  },
   {
    "id": "rd-2026-12-17-break-a-hip-with-heart-disease-and-you-re-even-les",
    "title": "Break a hip with heart disease and you're even less likely to get a bone drug: 21% of Danish hip-fracture patients started one, 12% with heart failure",
