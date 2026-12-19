@@ -2468,6 +2468,31 @@
    "judged_on": "2026-12-18",
    "status": "dropped",
    "reason": "corporate-only"
+  },
+  "aw-medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-pri": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "watch"
+  },
+  "aw-from-dc-new-doj-guidance-hud-mixed-status-rule-blocked-and-medicaid-fu": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "too-thin"
+  },
+  "aw-removal-of-needs-based-refugee-act-assistance-from-the-list-of-public": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "no-reader-stake"
+  },
+  "aw-justice-in-aging-s-response-to-the-senate-finance-committee-s-request": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "watch"
+  },
+  "aw-nadrc-webinar-on-connecting-people-living-with-dementia-to-local-resou": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "no-reader-stake"
   }
  },
  "ideas": {
@@ -5174,6 +5199,29 @@
     "unverifiable-claim": 1,
     "no-reader-stake": 1,
     "off-beat": 4
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "items": 207,
+   "candidates": 5,
+   "skipped": {
+    "already judged": 88,
+    "taken elsewhere": 4,
+    "older": 110,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-18",
+    "agingwire": "2026-12-19"
+   },
+   "model": "opus",
+   "ideas": 0,
+   "routes": {},
+   "dropped": {
+    "watch": 2,
+    "too-thin": 1,
+    "no-reader-stake": 2
    }
   }
  ],
