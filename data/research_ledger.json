@@ -52737,6 +52737,26 @@
    "judged_on": "2026-12-18",
    "status": "dropped",
    "reason": "caveats-undo-it"
+  },
+  "43203240": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "screened-out"
+  },
+  "43190498": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "screened-out"
+  },
+  "43205462": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "caveats-undo-it"
+  },
+  "43203243": {
+   "judged_on": "2026-12-19",
+   "status": "dropped",
+   "reason": "too-thin"
   }
  },
  "ideas": {
@@ -76097,6 +76117,26 @@
     "specialist-only": 7,
     "caveats-undo-it": 4,
     "off-beat": 1
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "studies": 10723,
+   "candidates": 2,
+   "skipped": {
+    "already judged": 10362,
+    "taken elsewhere": 2,
+    "below score": 241,
+    "older": 117,
+    "screened out": 2
+   },
+   "screened": 3,
+   "model": "opus",
+   "ideas": 0,
+   "routes": {},
+   "dropped": {
+    "caveats-undo-it": 1,
+    "too-thin": 1
    }
   }
  ],
