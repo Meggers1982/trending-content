@@ -5223,6 +5223,23 @@
     "too-thin": 1,
     "no-reader-stake": 2
    }
+  },
+  {
+   "date": "2026-12-20",
+   "items": 173,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 60,
+    "taken elsewhere": 2,
+    "older": 111,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-18",
+    "agingwire": "2026-12-20"
+   },
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
