@@ -76138,6 +76138,20 @@
     "caveats-undo-it": 1,
     "too-thin": 1
    }
+  },
+  {
+   "date": "2026-12-20",
+   "studies": 10697,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 10366,
+    "taken elsewhere": 2,
+    "below score": 215,
+    "older": 114
+   },
+   "screened": 0,
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
