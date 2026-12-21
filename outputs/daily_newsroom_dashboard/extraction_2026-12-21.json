@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-21",
+  "niche": "health and wellness",
+  "signal_summary": {
+    "total_reviewed": 0,
+    "total_retained": 0,
+    "total_rejected": 0,
+    "tools_active": [],
+    "tools_unavailable": [
+      "serpapi",
+      "google_trends",
+      "exa",
+      "reddit",
+      "rss",
+      "social_search"
+    ],
+    "notes": "Run blocked at Signal Collection. No live SerpAPI prefetch, Google Trends, or Google News Radar data was available in this session. No raw signals were supplied for manual triage. Per operating rules, no signals or scores were fabricated. Pipeline halted at Skill 01. To complete: provide live tool data or paste raw headlines/URLs for manual signal review."
+  },
+  "candidates": [],
+  "rejected": [],
+  "run_cost": {
+    "total_usd": 0.2962,
+    "calls": [
+      {
+        "model": "claude-sonnet-5",
+        "input_tokens": 2155,
+        "output_tokens": 7777,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 44594,
+        "estimated_cost_usd": 0.2903
+      },
+      {
+        "model": "claude-haiku-4-5",
+        "input_tokens": 4935,
+        "output_tokens": 184,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "estimated_cost_usd": 0.0059
+      }
+    ]
+  }
+}
