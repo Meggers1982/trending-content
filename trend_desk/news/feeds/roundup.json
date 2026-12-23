@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "nd-2026-12-23-social-security-wants-to-know-if-your-signed-medic",
+   "title": "Social Security wants to know if your signed medical-records release for a disability claim should last three years instead of one. You have until Jan. 20 to weigh in",
+   "created": "2026-12-23",
+   "angle": "One signature would mean less paperwork for people stuck in long disability claims, and three years of access to their medical and school records. A short item with a clear trade-off and a deadline.",
+   "why_now": "The request for information was published Dec. 22, 2026, and comments are due by Jan. 20, 2027.",
+   "is_it_real": "The Federal Register notice documents the current one-year validity, the three-year idea and the deadline. It only asks for input; nothing has changed and no rule has been proposed. The paperwork-versus-privacy trade-off is our framing, not a finding in the notice.",
+   "evidence": [
+    "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827"
+   ],
+   "items": [
+    {
+     "kind": "notice",
+     "publisher": "federal-register",
+     "released": "2026-12-22",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827"
+    }
+   ]
+  },
   {
    "id": "nd-2026-12-18-medicaid-work-requirements-start-jan-1-kff-s-2024",
    "title": "Medicaid work requirements start Jan. 1. KFF's 2024 claims data show how many expansion adults fill prescriptions for chronic conditions, and which medicines they stand to lose",

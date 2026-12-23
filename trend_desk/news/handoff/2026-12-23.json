@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-23",
+ "ideas": [
+  {
+   "id": "nd-2026-12-23-2-4-million-medicaid-expansion-adults-have-a-diagn",
+   "desk": "news",
+   "title": "2.4 million Medicaid expansion adults have a diagnosed addiction. The work-requirement law is supposed to exempt many of them, but they may have to prove it, under rules that depend on their state and keep changing",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "released 0 days ago",
+   "beat": "Medicaid / addiction and mental health policy",
+   "angle": "The law offers two ways out for people with a substance use disorder: being in a qualifying treatment program, or being found medically frail. Follow what happens to someone on buprenorphine or methadone when the state's data doesn't show the diagnosis, and who has to catch it: the state, the insurer or the patient.",
+   "why_now": "Requirements take effect Jan. 1, 2027. KFF says 31 states, counting DC, had taken CMS's optional six-month enforcement delay as of Dec. 11, so the date a person is at risk now depends on where they live. A district court struck down part of CMS's medical-frailty rule in October, and CMS may still appeal.",
+   "is_it_real": "KFF's analysis of 2024 Medicaid claims finds 67% of Medicaid adults under 65 with a diagnosed SUD, and 69% with opioid use disorder, are covered through the expansion pathway in expansion states. That is documented, and likely an undercount because undiagnosed cases don't appear in claims. Coverage loss among this group is a projected risk, not something that has been measured yet. The insurer-outreach brief rests on state plans reported before the November delay was announced.",
+   "primary_test": "CMS's June 2026 interim final rule and the October 2026 district court decision on medical frailty; state implementation plans and delay elections; T-MSIS claims data; Medicaid unwinding studies on medication treatment for opioid use disorder",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "Jan. 1, 2027 effective date and the six-month enforcement delay",
+   "audience": "general",
+   "evidence_strength": "strong",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-medicaid-work-requirements-and-substance-use-disorders-exclusion-pathw",
+    "aw-most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirem",
+    "aw-drug-overdose-deaths-and-changing-federal-approaches-to-substance-use"
+   ],
+   "items": [
+    {
+     "key": "aw-medicaid-work-requirements-and-substance-use-disorders-exclusion-pathw",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Medicaid Work Requirements and Substance Use Disorders: Exclusion Pathways and Challenges",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/",
+     "released": "2026-12-23",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "This analysis estimates the share of adults with substance use disorders (SUDs) that are enrolled through the ACA expansion pathway and discusses the challenges these individuals may face in qualifying for SUD-related exclusions from Medicaid work requirements."
+    },
+    {
+     "key": "aw-most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirem",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Most States Plan to Work with MCOs to Implement Medicaid Work Requirements",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/medicaid/most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirements/",
+     "released": "2026-12-23",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "This issue brief provides an overview of how Medicaid managed care organizations (MCOs) can assist states in implementing new work requirements and an analysis of state-reported plans to engage with MCOs."
+    },
+    {
+     "key": "aw-drug-overdose-deaths-and-changing-federal-approaches-to-substance-use",
+     "kind": "analysis",
+     "interested_party": false,
+     "title": "Drug Overdose Deaths and Changing Federal Approaches to Substance Use Policy",
+     "publisher": "kff-feed",
+     "url": "https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/",
+     "released": "2026-12-21",
+     "date_basis": "source date",
+     "days_old": 2,
+     "source": "AgingWire",
+     "summary": "This brief examines recent changes in federal substance use policy, particularly the shifts in policy direction during the second Trump administration. It looks at changes across four key areas: Medicaid, private insurance, and access to substance use disorder treatment; federal behavioral health infrastructure and treatment policy; drug control and enforcement; and homelessness, addiction treatment, and recovery."
+    }
+   ],
+   "evidence": [
+    "https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/",
+    "https://www.kff.org/medicaid/most-states-plan-to-work-with-mcos-to-implement-medicaid-work-requirements/",
+    "https://www.kff.org/mental-health/drug-overdose-deaths-and-changing-federal-approaches-to-substance-use-policy/"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-23-social-security-took-almost-seven-years-to-formall",
+   "desk": "news",
+   "title": "Social Security took almost seven years to formally adopt a court ruling on disability claims. People turned down in New York, Connecticut and Vermont since January 2020 can now ask for another look",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "released 1 days ago",
+   "beat": "Social Security / disability",
+   "angle": "In 2020 the Second Circuit said that if you can't get through a job's probationary period, that matters to whether you can hold a job. SSA's ruling applying that decision took effect Dec. 22, 2026. The story is who was denied in between, how they would ever find out, and what they have to show.",
+   "why_now": "The ruling took effect Dec. 22, 2026. It covers determinations and decisions made between Jan. 7, 2020 and that date, if the person requests it and shows the ruling could change the outcome.",
+   "is_it_real": "The ruling, dates, three-state scope and right to request review are all in the Federal Register text. The limits matter: it helps only where vocational evidence about probationary periods could affect the finding, and it does not guarantee benefits. No source here says how many people are affected or whether SSA will notify them, so a reporter needs to ask SSA and disability attorneys.",
+   "primary_test": "Federal Register doc. 2026-25966 (AR 26-1(2)); Sczepanski v. Saul, 946 F.3d 152 (2d Cir. 2020); 20 CFR 404.985(b)(2) and 416.1485(b)(2); SSA denial data for NY, CT and VT",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "both",
+   "evidence_strength": "strong",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-social-security-acquiescence-ruling-26-1-2-sczepanski-v-saul-946-f-3d"
+   ],
+   "items": [
+    {
+     "key": "aw-social-security-acquiescence-ruling-26-1-2-sczepanski-v-saul-946-f-3d",
+     "kind": "notice",
+     "interested_party": false,
+     "title": "Social Security Acquiescence Ruling 26-1(2): Sczepanski v. Saul, 946 F.3d 152 (2d Cir. 2020): Considering Vocational Evidence About Employer Probationary-Period Practices and Policies at the Last Step of the Sequential Evaluation Process for Initial Claims and Continuing Disability Reviews",
+     "publisher": "federal-register",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25966/social-security-acquiescence-ruling-26-12-sczepanski-v-saul-946-f3d-152-2d-cir-2020-considering",
+     "released": "2026-12-22",
+     "date_basis": "source date",
+     "days_old": 1,
+     "source": "AgingWire",
+     "summary": "This AR explains how we will apply a decision of the United States Court of Appeals for the Second Circuit that conflicts with our interpretation of the Social Security Act (Act), our regulations, and our Rulings. Under our interpretation, the Act, our regulations, and our Rulings do not require our adjudicators to consider vocational evidence about employer probationary-period practices or policies at the last step of the sequential evaluation processes we use to evaluate whether an individual is disabled or continues to be disabled."
+    }
+   ],
+   "evidence": [
+    "https://www.federalregister.gov/documents/2026/12/22/2026-25966/social-security-acquiescence-ruling-26-12-sczepanski-v-saul-946-f3d-152-2d-cir-2020-considering"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-23-a-federal-formula-marked-down-kidneys-from-black-d",
+   "desk": "news",
+   "title": "A federal formula marked down kidneys from Black donors until October 2024. Did usable kidneys get thrown away because of it, and is the same formula now skewing which organ agencies get shut down?",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "released 3 days ago",
+   "beat": "Health equity / organ transplant policy",
+   "angle": "Separate two claims that LiveOnNY runs together. One is that a race coefficient made Black donors' kidneys look riskier and raised discards. The other is that this unfairly lowered the scores CMS uses to rank organ procurement organizations. The first is a patient story with national data; the second is the self-interested part and needs testing.",
+   "why_now": "LiveOnNY asked Congress for an investigation on Dec. 21, as CMS uses 2024 performance data to decertify or downgrade organ procurement organizations.",
+   "is_it_real": "The claim comes from LiveOnNY, the New York organ procurement organization, which has a direct stake in how CMS scores groups like it. It says the kidney score added about 20% modeled failure risk for Black donors and that the variable was removed Oct. 31, 2024, and it quotes CMS acknowledging past use of the race coefficient. That the formula caused discards, or lowered any organization's rating, is asserted in the release without data. CMS's quoted reply says its outcome score adjusts for no demographics other than age.",
+   "primary_test": "OPTN/SRTR data on kidney discards by donor race before and after the Oct. 31, 2024 change; OPTN policy documents on removing race from the Kidney Donor Profile Index; CMS's 2026 OPO final rule and performance data",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "CMS organ procurement decertification under the 2026 final rule. That rule was already picked as a pitch on 2026-11-04, so this one must stay on the race formula and discarded kidneys.",
+   "audience": "general",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "press-liveonny-calls-on-congress-to-investigate-federal-discrimina"
+   ],
+   "items": [
+    {
+     "key": "press-liveonny-calls-on-congress-to-investigate-federal-discrimina",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "LiveOnNY calls on Congress to investigate federal discrimination against Black organ donors",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/liveonny-calls-on-congress-to-investigate-federal-governments-discrimination-against-black-organ-donors-and-violations-of-civil-rights-and-patients-rights-302973062.html",
+     "released": "2026-12-20",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 3,
+     "source": "news digest",
+     "summary": "A major transplant organization alleges the federally overseen OPTN penalized kidneys from Black donors for a decade and is now penalizing the organizations that serve those communities."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/liveonny-calls-on-congress-to-investigate-federal-governments-discrimination-against-black-organ-donors-and-violations-of-civil-rights-and-patients-rights-302973062.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-23-brookdale-spotted-a-break-in-to-its-systems-on-apr",
+   "desk": "news",
+   "title": "Brookdale spotted a break-in to its systems on April 6. People whose Social Security numbers and health records may be involved are being told in late December",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "released 2 days ago",
+   "beat": "Aging / consumer protection and privacy",
+   "angle": "Use the gap of more than eight months to ask what senior living companies owe residents and families after a breach, which privacy rules actually cover an assisted living community, and what to do when the letter is addressed to a parent who can't manage a credit freeze alone.",
+   "why_now": "Brookdale published its notice on Dec. 21, 2026 and says it has begun notifying people.",
+   "is_it_real": "The company's own notice documents the April 6 discovery date and the types of data that may be involved, including Social Security numbers, financial accounts and medical information. It says it only recently discovered that the files held personal information, and that it has no indication of misuse; both are company statements. The notice gives no count of people affected. Whether the delay broke any rule is an open question, not a finding.",
+   "primary_test": "HHS Office for Civil Rights breach portal entry; state attorney general breach filings, which may give counts and dates; Brookdale's SEC filings since April 2026; the HIPAA breach notification rule's timing requirements",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "both",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "press-brookdale-senior-living-notifies-individuals-of-cybersecurit"
+   ],
+   "items": [
+    {
+     "key": "press-brookdale-senior-living-notifies-individuals-of-cybersecurit",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "Brookdale Senior Living notifies individuals of cybersecurity incident involving protected health information",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/brookdale-senior-living-inc-provides-notice-of-cybersecurity-incident-302973185.html",
+     "released": "2026-12-21",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 2,
+     "source": "news digest",
+     "summary": "One of the largest senior living operators in the country disclosing a breach tied to an April 2026 intrusion."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/brookdale-senior-living-inc-provides-notice-of-cybersecurity-incident-302973185.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-23-is-it-real-nearly-half-of-workers-over-50-expect-d",
+   "desk": "news",
+   "title": "Is it real? 'Nearly half of workers over 50 expect debt to delay or prevent retirement.' The survey comes from a debt relief company, and its headline number adds expecting to worrying",
+   "created": "2026-12-23",
+   "route": "tfm",
+   "speed": "released 3 days ago",
+   "beat": "Money / retirement",
+   "angle": "The 45% combines 21% who expect a delay with 24% who worry they will never fully retire. Take the number apart, look at who paid for it, then check it against federal data on what older households actually owe.",
+   "why_now": "The survey came out Dec. 21, just ahead of New Year money-resolution coverage, when a stat like this is likely to be repeated.",
+   "is_it_real": "The claim is from Accredited Debt Relief, which sells debt relief, with Money.com. It surveyed 1,500 adults 50 and older in November 2026. The 21% and 24% split is in the release itself. The figures are what people said they expect or fear, not observed retirement delays. How the sample was drawn needs checking before any figure is used.",
+   "primary_test": "Federal Reserve Survey of Consumer Finances on debt by age of household head; EBRI's analysis of debt among older households; the survey's full methodology and questionnaire",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "New Year financial resolutions",
+   "audience": "both",
+   "evidence_strength": "moderate",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "press-nearly-half-of-workers-50-and-older-expect-debt-to-delay-or"
+   ],
+   "items": [
+    {
+     "key": "press-nearly-half-of-workers-50-and-older-expect-debt-to-delay-or",
+     "kind": "press_release",
+     "interested_party": true,
+     "title": "Nearly half of workers 50 and older expect debt to delay or prevent retirement",
+     "publisher": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/nearly-half-of-workers-ages-50-and-older-expect-debt-to-delay-or-prevent-their-retirement-302972955.html",
+     "released": "2026-12-20",
+     "date_basis": "within 1 day(s) of the digest run",
+     "days_old": 3,
+     "source": "news digest",
+     "summary": "A survey of 1,500 older adults found just 14% of those carrying debt expect to retire debt-free, a striking reframing of the retirement savings conversation."
+    }
+   ],
+   "evidence": [
+    "https://www.prnewswire.com/news-releases/nearly-half-of-workers-ages-50-and-older-expect-debt-to-delay-or-prevent-their-retirement-302972955.html"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "nd-2026-12-23-social-security-wants-to-know-if-your-signed-medic",
+   "desk": "news",
+   "title": "Social Security wants to know if your signed medical-records release for a disability claim should last three years instead of one. You have until Jan. 20 to weigh in",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "released 1 days ago",
+   "beat": "Social Security / privacy",
+   "angle": "One signature would mean less paperwork for people stuck in long disability claims, and three years of access to their medical and school records. A short item with a clear trade-off and a deadline.",
+   "why_now": "The request for information was published Dec. 22, 2026, and comments are due by Jan. 20, 2027.",
+   "is_it_real": "The Federal Register notice documents the current one-year validity, the three-year idea and the deadline. It only asks for input; nothing has changed and no rule has been proposed. The paperwork-versus-privacy trade-off is our framing, not a finding in the notice.",
+   "primary_test": "Federal Register doc. 2026-25964",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "both",
+   "evidence_strength": "strong",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-request-for-information-on-extending-the-duration-of-form-ssa-827"
+   ],
+   "items": [
+    {
+     "key": "aw-request-for-information-on-extending-the-duration-of-form-ssa-827",
+     "kind": "notice",
+     "interested_party": false,
+     "title": "Request for Information on Extending the Duration of Form SSA-827",
+     "publisher": "federal-register",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827",
+     "released": "2026-12-22",
+     "date_basis": "source date",
+     "days_old": 1,
+     "source": "AgingWire",
+     "summary": "When seeking information needed to fully evaluate a disability claim, we use Form SSA-827, Authorization to Disclose Information to the Social Security Administration (SSA), to obtain an individual's authorization for the release of their medical and other evidence to us. A signed SSA-827 form allows us to obtain medical records, educational records, and information related to the individual's ability to perform tasks. Currently, we consider a signed SSA-827 to be valid for one year from the date of signature. Through this Request for Information (RFI), we are seeking public input on the possi"
+    }
+   ],
+   "evidence": [
+    "https://www.federalregister.gov/documents/2026/12/22/2026-25964/request-for-information-on-extending-the-duration-of-form-ssa-827"
+   ],
+   "term_details": [],
+   "status": "routed"
+  }
+ ],
+ "dropped": {
+  "watch": 3,
+  "too-thin": 4,
+  "no-reader-stake": 5,
+  "not-selected": 3,
+  "already-covered": 1,
+  "corporate-only": 19,
+  "off-beat": 8,
+  "unverifiable-claim": 1
+ }
+}
