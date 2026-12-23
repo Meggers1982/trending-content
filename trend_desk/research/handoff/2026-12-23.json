@@ -1,0 +1,1337 @@
+{
+ "date": "2026-12-23",
+ "ideas": [
+  {
+   "id": "rd-2026-12-23-the-minimum-weight-you-re-told-to-gain-in-pregnanc",
+   "desk": "research",
+   "title": "The minimum weight you're told to gain in pregnancy may be set too high for many women, a study of nearly 165,000 Swedish pregnancies suggests",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 5 days",
+   "beat": "women's health / pregnancy",
+   "angle": "The advice OBs still use dates to 2009. This study weighed ten outcomes for mother and child and found the lower limits may be too strict for normal-weight and overweight women, while the upper limits held up. The story is what that means for women scolded for gaining too little.",
+   "why_now": "Online 5 days and not widely covered; it calls for re-evaluating guidelines that are 17 years old.",
+   "is_it_real": "Large linked medical records with children followed through 2019, and hard outcomes such as stillbirth and preterm birth. It is observational, from one country, and the result depends on how the ten outcomes were weighted. The finding is about the floor, not the ceiling: it does not say women can gain more, and it points to a slightly higher range for underweight women. The digest's 'too strict' line blurs that.",
+   "evidence_strength": "strong",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43211732"
+   ],
+   "studies": [
+    {
+     "pmid": "43211732",
+     "doi": "10.1016/j.ajcnut.2026.101682",
+     "journal": "The American Journal of Clinical Nutrition",
+     "headline": "Current Pregnancy Weight Gain Guidelines May Be Too Restrictive for Many Women, Large Study Finds",
+     "pubdate": "2026 Dec 18",
+     "days_online": 5,
+     "date_verified": true,
+     "digests": [
+      "Children's & Pediatric Health"
+     ],
+     "score": 7,
+     "caveats": "observational design, single-country (Sweden) cohort, secondary analysis of linked registry data",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "single_country",
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43211732/",
+    "https://doi.org/10.1016/j.ajcnut.2026.101682"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-in-rural-appalachia-snap-dollars-are-more-likely-t",
+   "desk": "research",
+   "title": "In rural Appalachia, SNAP dollars are more likely to meet a dollar store than a full grocery store, a national map of every census tract shows",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 6 days",
+   "beat": "public health / food policy",
+   "angle": "SNAP debates focus on what people buy. This looks at what is there to buy: 70.8% of rural Appalachian tracts fall below the national median for access to broad-assortment grocers, and dollar stores have their greatest relative dominance there.",
+   "why_now": "Online 6 days and not widely covered, while SNAP rules and food access are live policy fights.",
+   "is_it_real": "Solid as a map: it covers all US census tracts and SNAP-authorized retailers. It is a cross-sectional snapshot, so it can't show that dollar stores pushed grocers out, and it measured no one's diet or health. The digest's 'problem for kids' nutrition' line goes beyond the data because no children were studied.",
+   "evidence_strength": "moderate",
+   "other_peg": "Possible: USDA stocking standards for SNAP retailers and state SNAP changes; the pitch agents need to confirm current status.",
+   "audience": "general",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43205782"
+   ],
+   "studies": [
+    {
+     "pmid": "43205782",
+     "doi": "10.1016/j.jand.2026.156956",
+     "journal": "Journal of the Academy of Nutrition and Dietetics",
+     "headline": "Dollar Stores Are Filling the Gap Where Real Grocery Stores Are Absent — And That's a Problem for Kids' Nutrition",
+     "pubdate": "2026 Dec 17",
+     "days_online": 6,
+     "date_verified": true,
+     "digests": [
+      "Children's & Pediatric Health",
+      "Women's Health"
+     ],
+     "score": 6,
+     "caveats": "observational design, cross-sectional, no child-specific outcomes measured, no causal inference possible, limited to SNAP-authorized retailers",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43205782/",
+    "https://doi.org/10.1016/j.jand.2026.156956"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-the-uk-office-that-feeds-reporters-expert-quotes-t",
+   "desk": "research",
+   "title": "The UK office that feeds reporters expert quotes took money from industries it helps explain, and its 2019 quotes were warmer toward industry-friendly studies",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 2 days",
+   "beat": "media and public health",
+   "angle": "Newsrooms rely on the Science Media Centre for fast expert reactions. A peer-reviewed analysis looked at who funds it and how its experts reacted to public health studies. The story is how a quote gets into health news and what readers are never told about it.",
+   "why_now": "Online 2 days and not widely covered; it lands amid wider arguments over trust in health reporting.",
+   "is_it_real": "The funding and governance review is documentary. The commentary analysis covers one year, 2019, and shows a pattern, not that money changed anyone's words; experts may favor stronger studies for good reasons. The tobacco link is funding from organizations that represent tobacco clients, not direct tobacco company money as described here. The pitch needs a response from the Centre.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "professionals",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "42971798"
+   ],
+   "studies": [
+    {
+     "pmid": "42971798",
+     "doi": "10.1136/jech-2025-224730",
+     "journal": "Journal of epidemiology and community health",
+     "headline": "The UK's Go-To Science Media Hub Accepts Funding from Tobacco Lobbyists — and Its Expert Comments Favor Industry-Friendly Research",
+     "pubdate": "2026 Dec 21",
+     "days_online": 2,
+     "date_verified": true,
+     "digests": [
+      "Science & Environment"
+     ],
+     "score": 9,
+     "caveats": "observational design, secondary analysis, single-year snapshot (2019 data), UK-specific institution",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/42971798/",
+    "https://doi.org/10.1136/jech-2025-224730"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-the-stable-vitamin-c-in-many-serums-is-turning-up",
+   "desk": "research",
+   "title": "The 'stable' vitamin C in many serums is turning up in allergic rashes: 13 Spanish hospitals logged 35 cases, most of them in the past three years",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 9 days",
+   "beat": "skincare / consumer health",
+   "angle": "3-O-ethyl ascorbic acid is a stabilized vitamin C derivative, and a market check found it in 42.9% of vitamin C cosmetics. Dermatologists now want it classed as a skin sensitizer. Service payoff: the name to look for on the label and when a rash needs a patch test.",
+   "why_now": "Online 9 days and not widely covered; 77% of the cases were diagnosed in the last three years.",
+   "is_it_real": "The allergy diagnoses are credible, but this is a series of 35 cases with no count of how many people use the ingredient, so the risk to any one user can't be stated and is probably low. The rise could reflect more use, more testing or both. It is Spain only; the digest's 'outbreak across Europe' is not supported.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43187066"
+   ],
+   "studies": [
+    {
+     "pmid": "43187066",
+     "doi": "10.1111/cod.70290",
+     "journal": "Contact Dermatitis",
+     "headline": "A popular 'stable' vitamin C ingredient in serums is triggering an outbreak of allergic reactions across Europe",
+     "pubdate": "2026 Dec 14",
+     "days_online": 9,
+     "date_verified": true,
+     "digests": [
+      "Dermatology & Skin Science"
+     ],
+     "score": 9,
+     "caveats": "small sample (N<100), observational design, single-center recruitment across Spain only — findings may reflect regional product market patterns",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample",
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43187066/",
+    "https://doi.org/10.1111/cod.70290"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-one-energy-drink-raised-kids-blood-pressure-in-con",
+   "desk": "research",
+   "title": "One energy drink raised kids' blood pressure in controlled studies, even at the caffeine dose European regulators treat as acceptable",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 3 days",
+   "beat": "children's health / policy",
+   "angle": "The 'safe' caffeine limit for kids is 3 mg per kg of body weight. A review found blood pressure went up at that dose, and in one group of 7- to 9-year-olds the lower number rose at a third of it. Who set the limit, and what were they measuring?",
+   "why_now": "Online 3 days and not widely covered; energy drink sales to minors are an active policy question in several countries.",
+   "is_it_real": "Blood pressure was higher after caffeine in all six randomized groups, by up to 5.2 points systolic and 3.3 diastolic, rated moderate certainty. Those are short-term bumps after a single dose, most groups were small (984 participants in all), and there is little data on daily use or lasting harm. The 1 mg/kg result comes from one group.",
+   "evidence_strength": "moderate",
+   "other_peg": "Possible: UK plans to restrict energy drink sales to under-16s and any US state bills; confirm status.",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43132591"
+   ],
+   "studies": [
+    {
+     "pmid": "43132591",
+     "doi": "10.1136/archdischild-2026-331593",
+     "journal": "Archives of Disease in Childhood",
+     "headline": "Even One Energy Drink Raises Blood Pressure in Kids — Including at Doses Considered 'Safe' by European Standards",
+     "pubdate": "2026 Dec 20",
+     "days_online": 3,
+     "date_verified": true,
+     "digests": [
+      "Children's & Pediatric Health"
+     ],
+     "score": 8,
+     "caveats": "small sample (most cohorts N<100), observational design in some cohorts, short follow-up, low-to-moderate certainty evidence, limited chronic exposure data",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample",
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43132591/",
+    "https://doi.org/10.1136/archdischild-2026-331593"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-does-he-need-a-prenatal-vitamin-too-in-3-604-dutch",
+   "desk": "research",
+   "title": "Does he need a prenatal vitamin too? In 3,604 Dutch couples, her low folate was linked to miscarriage and his wasn't",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 5 days",
+   "beat": "women's health / fertility",
+   "angle": "Prenatal-style vitamins are now sold to men trying to conceive. This study measured folate in both partners and only the woman's level tracked with miscarriage. Use it to ask what the men's fertility supplement pitch actually rests on.",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "A large group followed from before conception, with folate measured in blood. Women in the lowest quarter had 59% higher odds of miscarriage; that is an odds ratio, not 59% more risk, and the absolute rates are needed before it headlines. It is observational, so low folate may mark other differences. It did not test supplements in men, so trial evidence on folic acid for male fertility has to be added.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43211734"
+   ],
+   "studies": [
+    {
+     "pmid": "43211734",
+     "doi": "10.1016/j.ajcnut.2026.101678",
+     "journal": "The American Journal of Clinical Nutrition",
+     "headline": "Low folate in early pregnancy raises miscarriage risk by 59%, but male folate levels don't matter",
+     "pubdate": "2026 Dec 18",
+     "days_online": 5,
+     "date_verified": true,
+     "digests": [
+      "Gut & Digestive Health"
+     ],
+     "score": 7,
+     "caveats": "observational design, single-center, Netherlands cohort (may not generalize globally)",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43211734/",
+    "https://doi.org/10.1016/j.ajcnut.2026.101678"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-everyone-agrees-hospital-patients-should-get-up-an",
+   "desk": "research",
+   "title": "Everyone agrees hospital patients should get up and walk. Fewer than half of older veterans remember anyone encouraging them to",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 3 days",
+   "beat": "aging / hospital care",
+   "angle": "Two new studies show the same gap from both sides of the bed: patients who don't recall being encouraged to walk, and clinicians who mean to do it but get overruled by fall prevention and paperwork. Give families the questions to ask on day one.",
+   "why_now": "Both went online within the past week and neither is widely covered.",
+   "is_it_real": "The patient side is a survey of 580 veterans at eight VA hospitals, 95% men, relying on memory; 80% said they did walk outside their room at least once. The staff side is interviews with 18 Australian clinicians, which explain a problem but can't size it. Recalling encouragement was linked to seeing walking as important (odds ratio 1.73), not to better recovery. The harm of bed rest needs outside sources.",
+   "evidence_strength": "moderate",
+   "other_peg": "Possible: Medicare's age-friendly hospital measure, which covers mobility; confirm reporting dates.",
+   "audience": "older adults",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43217676",
+    "43202493"
+   ],
+   "studies": [
+    {
+     "pmid": "43217676",
+     "doi": "10.1111/jgs.70904",
+     "journal": "Journal of the American Geriatrics Society",
+     "headline": "Simply telling hospitalized older veterans to walk boosts their belief that walking aids recovery",
+     "pubdate": "2026 Dec 20",
+     "days_online": 3,
+     "date_verified": true,
+     "digests": [
+      "Elderly & Geriatric"
+     ],
+     "score": 7,
+     "caveats": "secondary analysis, self-reported outcomes, single health system (VA), predominantly male sample limiting generalizability to women, observational design",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    },
+    {
+     "pmid": "43202493",
+     "doi": "10.1177/02692155261515567",
+     "journal": "Clinical Rehabilitation",
+     "headline": "Hospital staff want to get older patients moving — but the system keeps getting in the way",
+     "pubdate": "2026 Dec 17",
+     "days_online": 6,
+     "date_verified": true,
+     "digests": [
+      "Elderly & Geriatric"
+     ],
+     "score": 8,
+     "caveats": "small sample (N<100), single-center, qualitative design, Australian setting",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43217676/",
+    "https://doi.org/10.1111/jgs.70904",
+    "https://pubmed.ncbi.nlm.nih.gov/43202493/",
+    "https://doi.org/10.1177/02692155261515567"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-hyperbaric-oxygen-is-being-sold-for-brain-fog-a-re",
+   "desk": "research",
+   "title": "Hyperbaric oxygen is being sold for brain fog. A review of 14 trials found gains in memory and focus, but 10 of the 14 had a high risk of bias",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 3 days",
+   "beat": "wellness industry / brain health",
+   "angle": "The pooled result is exactly what a clinic would put on its website, and the fine print is what it would leave off. Weigh the evidence for concussion, stroke and long COVID against the cost, the safety record and thin oversight of wellness chambers.",
+   "why_now": "Online 3 days and not widely covered.",
+   "is_it_real": "Randomized trials with 1,015 people did show improvements in cognition, attention and memory. But most trials were at high risk of bias, comparison treatments varied, and the authors say confidence is limited. It mixes very different injuries, from stroke to carbon monoxide poisoning. It supports better trials, not buying sessions.",
+   "evidence_strength": "moderate",
+   "other_peg": "Possible: Jan. 31, 2027 is two years since a 5-year-old died in a hyperbaric chamber fire at a Michigan clinic; confirm the date and the status of any new regulation.",
+   "audience": "both",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43217984"
+   ],
+   "studies": [
+    {
+     "pmid": "43217984",
+     "doi": "10.1016/j.apmr.2026.11.016",
+     "journal": "Archives of Physical Medicine and Rehabilitation",
+     "headline": "Breathing pure oxygen under pressure may sharpen memory and focus after brain injury, pooled trials suggest",
+     "pubdate": "2026 Dec 20",
+     "days_online": 3,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 6,
+     "caveats": "observational design, short follow-up, high risk of bias in 10/14 included trials, heterogeneous comparators, single-center studies included",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43217984/",
+    "https://doi.org/10.1016/j.apmr.2026.11.016"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-what-was-your-embryo-grown-in-the-fluid-used-in-iv",
+   "desk": "research",
+   "title": "What was your embryo grown in? The fluid used in IVF labs has been linked to birth weight and childhood growth, and patients rarely hear about it",
+   "created": "2026-12-23",
+   "route": "pitch",
+   "speed": "online 5 days",
+   "beat": "women's health / fertility",
+   "angle": "An embryo can look normal under the microscope despite metabolic disruption, a new review says. The story is a disclosure question: what do clinics know about their culture medium, and what do they tell patients?",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "This is a review, not new data, and much of it comes from mice, cattle and pigs. Human studies link the medium's makeup to birth weight and childhood growth, but evidence on adult health is limited. Nothing here says IVF children are unhealthy. Whether clinics disclose their medium is not in the study and must be reported.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "low",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43210748"
+   ],
+   "studies": [
+    {
+     "pmid": "43210748",
+     "doi": "10.1093/biolre/ioag285",
+     "journal": "Biology of Reproduction",
+     "headline": "IVF culture conditions may shape a baby's health long after birth, review finds",
+     "pubdate": "2026 Dec 18",
+     "days_online": 5,
+     "date_verified": true,
+     "digests": [
+      "Conditions & Body",
+      "Women's Health"
+     ],
+     "score": 7,
+     "caveats": "review article (not original research), animal study data included, limited long-term human outcome data",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": []
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43210748/",
+    "https://doi.org/10.1093/biolre/ioag285"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-is-it-real-fix-your-gut-fix-your-anxiety-across-46",
+   "desk": "research",
+   "title": "Is it real? 'Fix your gut, fix your anxiety.' Across 46 trials, probiotics and similar supplements moved anxiety by about 1.5 points, and not clearly by changing gut bacteria",
+   "created": "2026-12-23",
+   "route": "tfm",
+   "speed": "online 4 days",
+   "beat": "mental health / viral wellness claims",
+   "angle": "The claim has two halves: that the pills calm you, and that they do it by changing your microbiome. The first gets a small, shaky yes. The second doesn't hold up well, because feeling better didn't consistently track with changes in gut bacteria.",
+   "why_now": "Online 4 days and not widely covered, heading into January supplement season.",
+   "is_it_real": "It pools 46 randomized trials, so the base is decent, but the authors rate certainty as low for anxiety and very uncertain for depression. The average benefit equals about 1.5 points on an anxiety scale, which many people might not notice. It lumps together probiotics, prebiotics and related products, so it can't tell anyone which bottle to buy.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43216746"
+   ],
+   "studies": [
+    {
+     "pmid": "43216746",
+     "doi": "10.1016/j.bbi.2026.107349",
+     "journal": "Brain, Behavior, and Immunity",
+     "headline": "Probiotics show only modest anxiety benefits — and science still can't explain why they help some people",
+     "pubdate": "2026 Dec 19",
+     "days_online": 4,
+     "date_verified": true,
+     "digests": [
+      "Dermatology & Skin Science"
+     ],
+     "score": 6,
+     "caveats": "observational design, short follow-up",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216746/",
+    "https://doi.org/10.1016/j.bbi.2026.107349"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-sj-gren-s-disease-and-menopause-why-dry-eyes-dry-m",
+   "desk": "research",
+   "title": "Sjögren's disease and menopause: why dry eyes, dry mouth and other symptoms may worsen as estrogen falls",
+   "created": "2026-12-23",
+   "route": "brief",
+   "speed": "online 7 days",
+   "beat": "menopause",
+   "angle": "Help readers tell ordinary menopause dryness from an autoimmune disease, when to ask for testing, and what is known about estrogen's role.",
+   "why_now": "New review online 7 days; steady evergreen topic.",
+   "is_it_real": "A narrative review, not new data. It cites a large case-control study in which women with Sjögren's had lower lifetime estrogen exposure, which is a link, not proof that estrogen protects. It is not evidence that hormone therapy prevents or treats the disease. Several authors report drug company consulting fees.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "both",
+   "confidence": "high",
+   "site": "menopause",
+   "seed_keyword": "sjogren's and menopause",
+   "pmids": [
+    "43197365"
+   ],
+   "studies": [
+    {
+     "pmid": "43197365",
+     "doi": "10.1007/s11882-026-01310-4",
+     "journal": "Current Allergy and Asthma Reports",
+     "headline": "Estrogen may protect against Sjögren's disease — and menopause could be when women are most vulnerable",
+     "pubdate": "2026 Dec 16",
+     "days_online": 7,
+     "date_verified": true,
+     "digests": [
+      "Dermatology & Skin Science"
+     ],
+     "score": 7,
+     "caveats": "observational design, review article (not primary data), industry funding [Novartis, Johnson & Johnson, Vor Bio, Bristol-Meyers Squibb, Totus Medicines, UCB — consulting fees to authors]",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43197365/",
+    "https://doi.org/10.1007/s11882-026-01310-4"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-dyspraxia-in-women-the-motor-coordination-conditio",
+   "desk": "research",
+   "title": "Dyspraxia in women: the motor coordination condition that can also affect executive function, and what new research says about postpartum depression",
+   "created": "2026-12-23",
+   "route": "brief",
+   "speed": "online 4 days",
+   "beat": "ADHD and neurodivergence",
+   "angle": "An explainer on developmental coordination disorder in adult women, how it differs from and overlaps with ADHD, and why new motherhood can be a pressure point.",
+   "why_now": "New study online 4 days; underserved topic with evergreen interest.",
+   "is_it_real": "In 297 first-time mothers, those who screened as probably having the condition reported more depressive symptoms and less satisfaction with motherhood. It relies on self-report and 'probable' rather than confirmed diagnoses, and it can't show cause. The study did not test ADHD, so the overlap needs separate sources.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "womens-adhd",
+   "seed_keyword": "dyspraxia in women",
+   "pmids": [
+    "43216944"
+   ],
+   "studies": [
+    {
+     "pmid": "43216944",
+     "doi": "10.1177/13591053261516251",
+     "journal": "Journal of Health Psychology",
+     "headline": "Mothers with a common motor coordination disorder are significantly more likely to experience postpartum depression and feel less satisfied with motherhood",
+     "pubdate": "2026 Dec 19",
+     "days_online": 4,
+     "date_verified": true,
+     "digests": [
+      "Conditions & Body"
+     ],
+     "score": 8,
+     "caveats": "observational design, self-reported outcomes, single-center",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216944/",
+    "https://doi.org/10.1177/13591053261516251"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-cacao-vs-cocoa-how-fermenting-roasting-and-grindin",
+   "desk": "research",
+   "title": "Cacao vs. cocoa: how fermenting, roasting and grinding change the flavor and the 'healthy' compounds in chocolate",
+   "created": "2026-12-23",
+   "route": "brief",
+   "speed": "online 7 days",
+   "beat": "food culture",
+   "angle": "A plain guide to what the processing words on a chocolate label mean for bitterness and polyphenols, with a check on health claims.",
+   "why_now": "New review online 7 days; evergreen food question.",
+   "is_it_real": "A narrative review with no new data and no human results. It supports the point that processing changes polyphenol levels, not that any chocolate improves health. The cacao vs. cocoa label question needs its own sourcing.",
+   "evidence_strength": "thin",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "low",
+   "site": "shelf-life",
+   "seed_keyword": "cacao vs cocoa",
+   "pmids": [
+    "43200565"
+   ],
+   "studies": [
+    {
+     "pmid": "43200565",
+     "doi": "10.1002/jsfa.71318",
+     "journal": "Journal of the Science of Food and Agriculture",
+     "headline": "How cocoa beans become chocolate affects whether the health-promoting compounds survive — and how bitter it tastes",
+     "pubdate": "2026 Dec 16",
+     "days_online": 7,
+     "date_verified": true,
+     "digests": [
+      "Gut & Digestive Health"
+     ],
+     "score": 5,
+     "caveats": "review article, no original data, no clinical outcomes, no human or animal subjects",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": []
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43200565/",
+    "https://doi.org/10.1002/jsfa.71318"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-half-of-1-010-recreational-athletes-had-a-blood-ma",
+   "desk": "research",
+   "title": "Half of 1,010 recreational athletes had a blood marker above the heart-attack cutoff right after a long walk, ride or run",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 6 days",
+   "beat": "fitness / heart health",
+   "angle": "Troponin is what ERs check for a heart attack, and exercise alone can push it over the line. Good to know, not a reason to ignore chest pain.",
+   "why_now": "Online 6 days, ahead of New Year training plans.",
+   "is_it_real": "A large sample, with 51% over the threshold. Dutch adults about 49 to 62 only, and Roche supplied the test reagents. The new post-exercise limits haven't been validated for ER decisions, so symptoms still need checking.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "both",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43203446"
+   ],
+   "studies": [
+    {
+     "pmid": "43203446",
+     "doi": "10.1007/s40279-026-02605-2",
+     "journal": "Sports Medicine (Auckland, N.Z.)",
+     "headline": "Half of recreational athletes trigger a 'heart attack' marker after a long-distance event — but it may be normal",
+     "pubdate": "2026 Dec 17",
+     "days_online": 6,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 9,
+     "caveats": "single-center, industry funding [Roche Diagnostics provided reagents], Dutch population only (may not generalize to other ethnicities), post-exercise URLs apply only to samples collected shortly after exercise cessation — clinical utility not yet validated",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": []
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43203446/",
+    "https://doi.org/10.1007/s40279-026-02605-2"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-more-than-5-million-mpox-vaccine-doses-reached-16",
+   "desk": "research",
+   "title": "More than 5 million mpox vaccine doses reached 16 African countries by December 2025; about 2 million were given",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 5 days",
+   "beat": "public health",
+   "angle": "Shipping vaccine isn't the same as vaccinating people. Regulatory delays, weak surveillance and money shortfalls ate the difference.",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "Program counts from Africa CDC and WHO, the groups that ran the effort, so it is authoritative on numbers but not independent. It doesn't show how many doses were wasted versus still waiting.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43212038"
+   ],
+   "studies": [
+    {
+     "pmid": "43212038",
+     "doi": "10.1136/bmjgh-2026-024434",
+     "journal": "BMJ Global Health",
+     "headline": "Africa Got Five Million Mpox Vaccine Doses — But Delivery Gaps Mean Only Two Million Were Actually Given",
+     "pubdate": "2026 Dec 18",
+     "days_online": 5,
+     "date_verified": true,
+     "digests": [
+      "Science & Environment"
+     ],
+     "score": 8,
+     "caveats": "observational design, single-region (Africa), no control group, programmatic report rather than independent study",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43212038/",
+    "https://doi.org/10.1136/bmjgh-2026-024434"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-five-years-on-gender-affirming-hormones-shifted-ki",
+   "desk": "research",
+   "title": "Five years on gender-affirming hormones shifted kidney lab numbers in opposite directions for trans men and trans women, and none of 165 patients developed kidney disease",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 6 days",
+   "beat": "public health / hormones",
+   "angle": "A creatinine result that looks off may partly reflect muscle gained or lost on hormones. Worth raising at the next blood draw.",
+   "why_now": "Online 6 days and not widely covered.",
+   "is_it_real": "Five years of follow-up is useful, but it is one Italian center, mostly young adults, with no comparison group. Too small and young to rule out rare or later kidney problems.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43202490"
+   ],
+   "studies": [
+    {
+     "pmid": "43202490",
+     "doi": "10.1111/cen.70247",
+     "journal": "Clinical Endocrinology",
+     "headline": "Five years of gender-affirming hormones reshape kidney markers in opposite directions for trans men and trans women — but no one developed kidney disease",
+     "pubdate": "2026 Dec 17",
+     "days_online": 6,
+     "date_verified": true,
+     "digests": [
+      "Women's Health"
+     ],
+     "score": 8,
+     "caveats": "single-center, observational design, no control group, predominantly young adult sample",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43202490/",
+    "https://doi.org/10.1111/cen.70247"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-some-people-whose-eczema-cleared-on-the-biologic-t",
+   "desk": "research",
+   "title": "Some people whose eczema cleared on the biologic tralokinumab stayed in control a median of 22 weeks after stopping it",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 7 days",
+   "beat": "skin / drug costs",
+   "angle": "Whether you can ever pause an expensive injection is a question patients ask. The clearer the skin at week 16, the better the odds of staying that way.",
+   "why_now": "Online 7 days in JAMA Dermatology.",
+   "is_it_real": "Only 73 people, all of whom had already responded to the drug, in a look back at two trials with maker LEO Pharma's funding. It is not a green light to stop without a doctor.",
+   "evidence_strength": "thin",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "low",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43197432"
+   ],
+   "studies": [
+    {
+     "pmid": "43197432",
+     "doi": "10.1001/jamadermatol.2026.5285",
+     "journal": "JAMA Dermatology",
+     "headline": "Some eczema patients stay clear for months after stopping a biologic — and researchers can now predict who",
+     "pubdate": "2026 Dec 16",
+     "days_online": 7,
+     "date_verified": true,
+     "digests": [
+      "Dermatology & Skin Science"
+     ],
+     "score": 8,
+     "caveats": "small sample (N<100), secondary analysis, short follow-up, industry funding [LEO Pharma]",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43197432/",
+    "https://doi.org/10.1001/jamadermatol.2026.5285"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-olive-oil-s-star-brain-protective-compound-hydroxy",
+   "desk": "research",
+   "title": "Olive oil's star 'brain-protective' compound, hydroxytyrosol, has no human trial showing that the purified form prevents cognitive decline",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 6 days",
+   "beat": "supplements / brain health",
+   "angle": "The lab results are interesting; the supplement claim runs ahead of them. Enjoy the olive oil, question the capsule.",
+   "why_now": "Online 6 days, just before January supplement shopping.",
+   "is_it_real": "A critical narrative review, so it reflects the authors' reading of the evidence. No proof is not proof of no effect, and it is about the purified compound, not olive oil or a Mediterranean diet.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "both",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43205797"
+   ],
+   "studies": [
+    {
+     "pmid": "43205797",
+     "doi": "10.1016/j.mad.2026.112289",
+     "journal": "Mechanisms of Ageing and Development",
+     "headline": "Olive oil's brain-protective compound may not live up to the hype, researchers warn",
+     "pubdate": "2026 Dec 17",
+     "days_online": 6,
+     "date_verified": true,
+     "digests": [
+      "Aging & Longevity",
+      "Elderly & Geriatric"
+     ],
+     "score": 7,
+     "caveats": "review article (not primary data), no human RCT data on purified HT",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": []
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43205797/",
+    "https://doi.org/10.1016/j.mad.2026.112289"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-mindfulness-programs-eased-older-adults-depressive",
+   "desk": "research",
+   "title": "Mindfulness programs eased older adults' depressive symptoms a little, but the effect wasn't significant at follow-up and didn't beat other activities",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 2 days",
+   "beat": "aging / mental health",
+   "angle": "If the meditation class isn't your thing, another structured activity may do as well.",
+   "why_now": "Online 2 days, ahead of New Year wellness resolutions.",
+   "is_it_real": "Pools 40 studies with 2,825 older adults, but the authors rate certainty low to very low. No benefit showed up in people who were cognitively impaired or already healthy.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "older adults",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43222654"
+   ],
+   "studies": [
+    {
+     "pmid": "43222654",
+     "doi": "10.1080/13607863.2026.2778102",
+     "journal": "Aging & Mental Health",
+     "headline": "Mindfulness meditation offers only modest, short-lived depression relief for older adults — and doesn't work for everyone",
+     "pubdate": "2026 Dec 21",
+     "days_online": 2,
+     "date_verified": true,
+     "digests": [
+      "Elderly & Geriatric"
+     ],
+     "score": 7,
+     "caveats": "observational design, secondary analysis, short follow-up, low-to-very-low GRADE evidence certainty, heterogeneous study populations, no age breakdown reported across individual studies",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43222654/",
+    "https://doi.org/10.1080/13607863.2026.2778102"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-a-12-week-postpartum-diet-program-still-showed-abo",
+   "desk": "research",
+   "title": "A 12-week postpartum diet program still showed about 2.8 kg (6 pounds) less weight and lower inflammation more than a year after the birth",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 4 days",
+   "beat": "women's health / nutrition",
+   "angle": "A short program with a benefit that lasted is unusual in weight research.",
+   "why_now": "Online 4 days, heading into January diet season.",
+   "is_it_real": "A randomized trial of 156 women with a pre-pregnancy BMI of 25 to 35, but fewer than 100 remained at the last check, at one center. It measured weight and a blood marker, not heart disease.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43216637"
+   ],
+   "studies": [
+    {
+     "pmid": "43216637",
+     "doi": "10.1016/j.tjnut.2026.101993",
+     "journal": "The Journal of Nutrition",
+     "headline": "A 12-Week Postpartum Diet Overhaul Keeps Protecting Your Heart More Than a Year Later",
+     "pubdate": "2026 Dec 19",
+     "days_online": 4,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 7,
+     "caveats": "small sample (N<100 at final follow-up), short follow-up, single-center, secondary analysis (post-hoc breastfeeding analyses)",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "subgroup",
+      "small_sample"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216637/",
+    "https://doi.org/10.1016/j.tjnut.2026.101993"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-every-omega-3-supplement-in-a-brazil-and-europe-te",
+   "desk": "research",
+   "title": "Every omega-3 supplement in a Brazil and Europe test had traces of a contaminant, but estimated exposure at normal doses stayed under safety limits",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 4 days",
+   "beat": "supplements / food safety",
+   "angle": "The scary half of this finding will travel faster than the reassuring half. Give both.",
+   "why_now": "Online 4 days and not widely covered.",
+   "is_it_real": "A small set of products, none from the US market as described. Two exceeded the EU limit for a processing contaminant. The exposure estimates covered 3-MCPD, aluminum and cadmium, and no health effects were studied.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "both",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43216610"
+   ],
+   "studies": [
+    {
+     "pmid": "43216610",
+     "doi": "10.1016/j.fct.2026.116576",
+     "journal": "Food and Chemical Toxicology",
+     "headline": "Every omega-3 supplement tested contained at least one contaminant, and two exceeded EU safety limits",
+     "pubdate": "2026 Dec 19",
+     "days_online": 4,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise",
+      "Gut & Digestive Health"
+     ],
+     "score": 7,
+     "caveats": "small sample (N<100), no clinical outcomes measured, Brazil and Europe market only (may not reflect US or global products)",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216610/",
+    "https://doi.org/10.1016/j.fct.2026.116576"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-gaining-or-keeping-accessible-features-at-home-was",
+   "desk": "research",
+   "title": "Gaining or keeping accessible features at home was linked to about 14% to 15% lower risk of death over nine years in 13,341 Chinese adults 45 and up",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 3 days",
+   "beat": "aging in place",
+   "angle": "A nudge to make the house easier to live in before you need it.",
+   "why_now": "Online 3 days, as families spend the holidays in parents' homes.",
+   "is_it_real": "Large and long, but observational: people with accessible homes may be better off in other ways. It is a relative risk with no absolute number given, from China, using self-reported housing details.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "older adults",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43218143"
+   ],
+   "studies": [
+    {
+     "pmid": "43218143",
+     "doi": "10.1080/01634372.2026.2781459",
+     "journal": "Journal of Gerontological Social Work",
+     "headline": "Accessible home features tied to lower death risk in adults over 45 — but only if you keep them",
+     "pubdate": "2026 Dec 20",
+     "days_online": 3,
+     "date_verified": true,
+     "digests": [
+      "Aging & Longevity"
+     ],
+     "score": 7,
+     "caveats": "observational design, single-country (China), self-reported outcomes",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "single_country",
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43218143/",
+    "https://doi.org/10.1080/01634372.2026.2781459"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-you-had-the-end-of-life-talk-and-filled-out-the-fo",
+   "desk": "research",
+   "title": "You had the end-of-life talk and filled out the form. A review of 130 studies found little research on whether it ever reaches the right people",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 7 days",
+   "beat": "aging / end-of-life care",
+   "angle": "Don't assume the hospital can see your document. Ask who has a copy.",
+   "why_now": "Online 7 days, as families gather for the holidays.",
+   "is_it_real": "The review covers 130 studies and 14 guidelines and finds a research gap. It does not show how often plans go missing.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "both",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43198793"
+   ],
+   "studies": [
+    {
+     "pmid": "43198793",
+     "doi": "10.1016/j.jpainsymman.2026.12.008",
+     "journal": "Journal of Pain and Symptom Management",
+     "headline": "Advance care planning research focuses heavily on 'the conversation' — but almost ignores what happens to the paperwork afterward",
+     "pubdate": "2026 Dec 16",
+     "days_online": 7,
+     "date_verified": true,
+     "digests": [
+      "Elderly & Geriatric"
+     ],
+     "score": 7,
+     "caveats": "observational design, single-region (Netherlands-based team; multinational literature reviewed), secondary analysis",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43198793/",
+    "https://doi.org/10.1016/j.jpainsymman.2026.12.008"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-tart-cherry-juice-and-berry-supplements-showed-no",
+   "desk": "research",
+   "title": "Tart cherry juice and berry supplements showed no clear recovery benefit for team-sport athletes across 13 placebo-controlled trials",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 2 days (unverified)",
+   "beat": "fitness / supplements",
+   "angle": "No significant effect on soreness, muscle damage markers or strength. Drink it if you like the taste.",
+   "why_now": "Newly found, just ahead of New Year gym season.",
+   "is_it_real": "Only 187 athletes in total, 94% male, and certainty was low to very low. That means unproven, not proven useless, especially for women. The online date is unverified.",
+   "evidence_strength": "thin",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "high",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43215965"
+   ],
+   "studies": [
+    {
+     "pmid": "43215965",
+     "doi": "10.1080/15502783.2026.2759423",
+     "journal": "Journal of the International Society of Sports Nutrition",
+     "headline": "Polyphenol supplements are popular for post-game recovery — but the science says the jury is still out",
+     "pubdate": "2026 Dec 30",
+     "days_online": 2,
+     "date_verified": false,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 7,
+     "caveats": "small sample (N<100), elite athlete sample (may not generalize), low-to-very-low certainty of evidence (GRADE), predominantly male participants, wide confidence intervals",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "small_sample"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43215965/",
+    "https://doi.org/10.1080/15502783.2026.2759423"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-for-teen-girls-in-a-survey-of-269-000-korean-stude",
+   "desk": "research",
+   "title": "For teen girls in a survey of 269,000 Korean students, more exercise went along with more anxiety, not less, especially with heavy phone use",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 7 days",
+   "beat": "teen mental health",
+   "angle": "Why a girl is exercising may matter as much as how often, though this study can only hint at that.",
+   "why_now": "Online 7 days and not widely covered.",
+   "is_it_real": "Very large, but it is a self-reported snapshot, so anxious girls may simply exercise more. The size of the link isn't given here, and Korean body-weight norms may not carry over. Not a reason to discourage exercise.",
+   "evidence_strength": "moderate",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43198508"
+   ],
+   "studies": [
+    {
+     "pmid": "43198508",
+     "doi": "10.1123/jpah.2026-0526",
+     "journal": "Journal of Physical Activity & Health",
+     "headline": "Exercise doesn't always ease anxiety in teens — and for girls, it may sometimes worsen it",
+     "pubdate": "2026 Dec 16",
+     "days_online": 7,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 7,
+     "caveats": "observational design, self-reported outcomes, Korean adolescent population only (cultural context of body weight norms may limit generalizability), cross-sectional data limiting causal inference",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43198508/",
+    "https://doi.org/10.1123/jpah.2026-0526"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-among-200-young-australians-treated-for-a-first-ep",
+   "desk": "research",
+   "title": "Among 200 young Australians treated for a first episode of psychosis, the largest group mainly struggled with attention and planning, with only mild psychotic symptoms",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 5 days",
+   "beat": "mental health / ADHD",
+   "angle": "Treating the voices may not touch the problem that makes school or work hard.",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "A one-time snapshot of 200 people already in care, so mild symptoms may reflect treatment. The study measured ADHD traits, not ADHD diagnoses, and trouble with attention is also part of psychosis. It does not show misdiagnosis, and there was no breakdown by sex.",
+   "evidence_strength": "thin",
+   "other_peg": "",
+   "audience": "general",
+   "confidence": "low",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43223011"
+   ],
+   "studies": [
+    {
+     "pmid": "43223011",
+     "doi": "10.1016/j.psychres.2026.117721",
+     "journal": "Psychiatry Research",
+     "headline": "Young people with first-episode psychosis fall into four distinct symptom profiles — and many look more like ADHD than classic psychosis",
+     "pubdate": "2026 Dec 18",
+     "days_online": 5,
+     "date_verified": true,
+     "digests": [
+      "Conditions & Body",
+      "Women's Health"
+     ],
+     "score": 6,
+     "caveats": "observational design, single-center, cross-sectional, no sex-disaggregated data, Australian population only",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43223011/",
+    "https://doi.org/10.1016/j.psychres.2026.117721"
+   ],
+   "term_details": [],
+   "status": "routed"
+  },
+  {
+   "id": "rd-2026-12-23-night-owls-reported-less-control-over-their-eating",
+   "desk": "research",
+   "title": "Night owls reported less control over their eating in a study of 900 women, and more screen time was linked to it too",
+   "created": "2026-12-23",
+   "route": "roundup",
+   "speed": "online 2 days",
+   "beat": "sleep / nutrition",
+   "angle": "Pair it with this week's searches about night owls and type 2 diabetes: eating patterns are one possible piece, and a small one.",
+   "why_now": "Online 2 days, while a study linking evening chronotype to higher type 2 diabetes risk is trending in search.",
+   "is_it_real": "A snapshot of women at one Turkish university, so it can't show cause. The models explained only 7% to 12% of the differences in eating behavior, and diabetes wasn't studied.",
+   "evidence_strength": "moderate",
+   "other_peg": "Trending search: night owls and type 2 diabetes risk",
+   "audience": "general",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "pmids": [
+    "43219820"
+   ],
+   "studies": [
+    {
+     "pmid": "43219820",
+     "doi": "10.1017/S1368980026104054",
+     "journal": "Public Health Nutrition",
+     "headline": "Night Owls Eat More Uncontrollably — and Scrolling Makes It Worse, Study Finds",
+     "pubdate": "2026 Dec 21",
+     "days_online": 2,
+     "date_verified": true,
+     "digests": [
+      "Fitness & Exercise"
+     ],
+     "score": 6,
+     "caveats": "observational design, single-center, women only (may not generalize to men), university-affiliated sample (Turkey), self-reported chronotype, cross-sectional (no causality), small explained variance (7–12%)",
+     "fact_check_note": "",
+     "coverage": "Not widely covered ✓ (SERPAPI verified)",
+     "flags": [
+      "observational"
+     ]
+    }
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43219820/",
+    "https://doi.org/10.1017/S1368980026104054"
+   ],
+   "term_details": [],
+   "status": "routed"
+  }
+ ],
+ "dropped": {
+  "specialist-only": 20,
+  "watch": 6,
+  "too-thin": 11,
+  "already-covered": 2,
+  "stale": 2,
+  "not-selected": 2,
+  "caveats-undo-it": 4,
+  "methods-only": 1,
+  "off-beat": 1,
+  "duplicate": 1
+ }
+}

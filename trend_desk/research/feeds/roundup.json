@@ -1,6 +1,286 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "rd-2026-12-23-half-of-1-010-recreational-athletes-had-a-blood-ma",
+   "title": "Half of 1,010 recreational athletes had a blood marker above the heart-attack cutoff right after a long walk, ride or run",
+   "created": "2026-12-23",
+   "angle": "Troponin is what ERs check for a heart attack, and exercise alone can push it over the line. Good to know, not a reason to ignore chest pain.",
+   "why_now": "Online 6 days, ahead of New Year training plans.",
+   "is_it_real": "A large sample, with 51% over the threshold. Dutch adults about 49 to 62 only, and Roche supplied the test reagents. The new post-exercise limits haven't been validated for ER decisions, so symptoms still need checking.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43203446/",
+    "https://doi.org/10.1007/s40279-026-02605-2"
+   ],
+   "studies": [
+    {
+     "pmid": "43203446",
+     "journal": "Sports Medicine (Auckland, N.Z.)",
+     "caveats": "single-center, industry funding [Roche Diagnostics provided reagents], Dutch population only (may not generalize to other ethnicities), post-exercise URLs apply only to samples collected shortly after exercise cessation — clinical utility not yet validated",
+     "days_online": 6
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-more-than-5-million-mpox-vaccine-doses-reached-16",
+   "title": "More than 5 million mpox vaccine doses reached 16 African countries by December 2025; about 2 million were given",
+   "created": "2026-12-23",
+   "angle": "Shipping vaccine isn't the same as vaccinating people. Regulatory delays, weak surveillance and money shortfalls ate the difference.",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "Program counts from Africa CDC and WHO, the groups that ran the effort, so it is authoritative on numbers but not independent. It doesn't show how many doses were wasted versus still waiting.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43212038/",
+    "https://doi.org/10.1136/bmjgh-2026-024434"
+   ],
+   "studies": [
+    {
+     "pmid": "43212038",
+     "journal": "BMJ Global Health",
+     "caveats": "observational design, single-region (Africa), no control group, programmatic report rather than independent study",
+     "days_online": 5
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-five-years-on-gender-affirming-hormones-shifted-ki",
+   "title": "Five years on gender-affirming hormones shifted kidney lab numbers in opposite directions for trans men and trans women, and none of 165 patients developed kidney disease",
+   "created": "2026-12-23",
+   "angle": "A creatinine result that looks off may partly reflect muscle gained or lost on hormones. Worth raising at the next blood draw.",
+   "why_now": "Online 6 days and not widely covered.",
+   "is_it_real": "Five years of follow-up is useful, but it is one Italian center, mostly young adults, with no comparison group. Too small and young to rule out rare or later kidney problems.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43202490/",
+    "https://doi.org/10.1111/cen.70247"
+   ],
+   "studies": [
+    {
+     "pmid": "43202490",
+     "journal": "Clinical Endocrinology",
+     "caveats": "single-center, observational design, no control group, predominantly young adult sample",
+     "days_online": 6
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-some-people-whose-eczema-cleared-on-the-biologic-t",
+   "title": "Some people whose eczema cleared on the biologic tralokinumab stayed in control a median of 22 weeks after stopping it",
+   "created": "2026-12-23",
+   "angle": "Whether you can ever pause an expensive injection is a question patients ask. The clearer the skin at week 16, the better the odds of staying that way.",
+   "why_now": "Online 7 days in JAMA Dermatology.",
+   "is_it_real": "Only 73 people, all of whom had already responded to the drug, in a look back at two trials with maker LEO Pharma's funding. It is not a green light to stop without a doctor.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43197432/",
+    "https://doi.org/10.1001/jamadermatol.2026.5285"
+   ],
+   "studies": [
+    {
+     "pmid": "43197432",
+     "journal": "JAMA Dermatology",
+     "caveats": "small sample (N<100), secondary analysis, short follow-up, industry funding [LEO Pharma]",
+     "days_online": 7
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-olive-oil-s-star-brain-protective-compound-hydroxy",
+   "title": "Olive oil's star 'brain-protective' compound, hydroxytyrosol, has no human trial showing that the purified form prevents cognitive decline",
+   "created": "2026-12-23",
+   "angle": "The lab results are interesting; the supplement claim runs ahead of them. Enjoy the olive oil, question the capsule.",
+   "why_now": "Online 6 days, just before January supplement shopping.",
+   "is_it_real": "A critical narrative review, so it reflects the authors' reading of the evidence. No proof is not proof of no effect, and it is about the purified compound, not olive oil or a Mediterranean diet.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43205797/",
+    "https://doi.org/10.1016/j.mad.2026.112289"
+   ],
+   "studies": [
+    {
+     "pmid": "43205797",
+     "journal": "Mechanisms of Ageing and Development",
+     "caveats": "review article (not primary data), no human RCT data on purified HT",
+     "days_online": 6
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-mindfulness-programs-eased-older-adults-depressive",
+   "title": "Mindfulness programs eased older adults' depressive symptoms a little, but the effect wasn't significant at follow-up and didn't beat other activities",
+   "created": "2026-12-23",
+   "angle": "If the meditation class isn't your thing, another structured activity may do as well.",
+   "why_now": "Online 2 days, ahead of New Year wellness resolutions.",
+   "is_it_real": "Pools 40 studies with 2,825 older adults, but the authors rate certainty low to very low. No benefit showed up in people who were cognitively impaired or already healthy.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43222654/",
+    "https://doi.org/10.1080/13607863.2026.2778102"
+   ],
+   "studies": [
+    {
+     "pmid": "43222654",
+     "journal": "Aging & Mental Health",
+     "caveats": "observational design, secondary analysis, short follow-up, low-to-very-low GRADE evidence certainty, heterogeneous study populations, no age breakdown reported across individual studies",
+     "days_online": 2
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-a-12-week-postpartum-diet-program-still-showed-abo",
+   "title": "A 12-week postpartum diet program still showed about 2.8 kg (6 pounds) less weight and lower inflammation more than a year after the birth",
+   "created": "2026-12-23",
+   "angle": "A short program with a benefit that lasted is unusual in weight research.",
+   "why_now": "Online 4 days, heading into January diet season.",
+   "is_it_real": "A randomized trial of 156 women with a pre-pregnancy BMI of 25 to 35, but fewer than 100 remained at the last check, at one center. It measured weight and a blood marker, not heart disease.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216637/",
+    "https://doi.org/10.1016/j.tjnut.2026.101993"
+   ],
+   "studies": [
+    {
+     "pmid": "43216637",
+     "journal": "The Journal of Nutrition",
+     "caveats": "small sample (N<100 at final follow-up), short follow-up, single-center, secondary analysis (post-hoc breastfeeding analyses)",
+     "days_online": 4
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-every-omega-3-supplement-in-a-brazil-and-europe-te",
+   "title": "Every omega-3 supplement in a Brazil and Europe test had traces of a contaminant, but estimated exposure at normal doses stayed under safety limits",
+   "created": "2026-12-23",
+   "angle": "The scary half of this finding will travel faster than the reassuring half. Give both.",
+   "why_now": "Online 4 days and not widely covered.",
+   "is_it_real": "A small set of products, none from the US market as described. Two exceeded the EU limit for a processing contaminant. The exposure estimates covered 3-MCPD, aluminum and cadmium, and no health effects were studied.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43216610/",
+    "https://doi.org/10.1016/j.fct.2026.116576"
+   ],
+   "studies": [
+    {
+     "pmid": "43216610",
+     "journal": "Food and Chemical Toxicology",
+     "caveats": "small sample (N<100), no clinical outcomes measured, Brazil and Europe market only (may not reflect US or global products)",
+     "days_online": 4
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-gaining-or-keeping-accessible-features-at-home-was",
+   "title": "Gaining or keeping accessible features at home was linked to about 14% to 15% lower risk of death over nine years in 13,341 Chinese adults 45 and up",
+   "created": "2026-12-23",
+   "angle": "A nudge to make the house easier to live in before you need it.",
+   "why_now": "Online 3 days, as families spend the holidays in parents' homes.",
+   "is_it_real": "Large and long, but observational: people with accessible homes may be better off in other ways. It is a relative risk with no absolute number given, from China, using self-reported housing details.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43218143/",
+    "https://doi.org/10.1080/01634372.2026.2781459"
+   ],
+   "studies": [
+    {
+     "pmid": "43218143",
+     "journal": "Journal of Gerontological Social Work",
+     "caveats": "observational design, single-country (China), self-reported outcomes",
+     "days_online": 3
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-you-had-the-end-of-life-talk-and-filled-out-the-fo",
+   "title": "You had the end-of-life talk and filled out the form. A review of 130 studies found little research on whether it ever reaches the right people",
+   "created": "2026-12-23",
+   "angle": "Don't assume the hospital can see your document. Ask who has a copy.",
+   "why_now": "Online 7 days, as families gather for the holidays.",
+   "is_it_real": "The review covers 130 studies and 14 guidelines and finds a research gap. It does not show how often plans go missing.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43198793/",
+    "https://doi.org/10.1016/j.jpainsymman.2026.12.008"
+   ],
+   "studies": [
+    {
+     "pmid": "43198793",
+     "journal": "Journal of Pain and Symptom Management",
+     "caveats": "observational design, single-region (Netherlands-based team; multinational literature reviewed), secondary analysis",
+     "days_online": 7
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-tart-cherry-juice-and-berry-supplements-showed-no",
+   "title": "Tart cherry juice and berry supplements showed no clear recovery benefit for team-sport athletes across 13 placebo-controlled trials",
+   "created": "2026-12-23",
+   "angle": "No significant effect on soreness, muscle damage markers or strength. Drink it if you like the taste.",
+   "why_now": "Newly found, just ahead of New Year gym season.",
+   "is_it_real": "Only 187 athletes in total, 94% male, and certainty was low to very low. That means unproven, not proven useless, especially for women. The online date is unverified.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43215965/",
+    "https://doi.org/10.1080/15502783.2026.2759423"
+   ],
+   "studies": [
+    {
+     "pmid": "43215965",
+     "journal": "Journal of the International Society of Sports Nutrition",
+     "caveats": "small sample (N<100), elite athlete sample (may not generalize), low-to-very-low certainty of evidence (GRADE), predominantly male participants, wide confidence intervals",
+     "days_online": 2
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-for-teen-girls-in-a-survey-of-269-000-korean-stude",
+   "title": "For teen girls in a survey of 269,000 Korean students, more exercise went along with more anxiety, not less, especially with heavy phone use",
+   "created": "2026-12-23",
+   "angle": "Why a girl is exercising may matter as much as how often, though this study can only hint at that.",
+   "why_now": "Online 7 days and not widely covered.",
+   "is_it_real": "Very large, but it is a self-reported snapshot, so anxious girls may simply exercise more. The size of the link isn't given here, and Korean body-weight norms may not carry over. Not a reason to discourage exercise.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43198508/",
+    "https://doi.org/10.1123/jpah.2026-0526"
+   ],
+   "studies": [
+    {
+     "pmid": "43198508",
+     "journal": "Journal of Physical Activity & Health",
+     "caveats": "observational design, self-reported outcomes, Korean adolescent population only (cultural context of body weight norms may limit generalizability), cross-sectional data limiting causal inference",
+     "days_online": 7
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-among-200-young-australians-treated-for-a-first-ep",
+   "title": "Among 200 young Australians treated for a first episode of psychosis, the largest group mainly struggled with attention and planning, with only mild psychotic symptoms",
+   "created": "2026-12-23",
+   "angle": "Treating the voices may not touch the problem that makes school or work hard.",
+   "why_now": "Online 5 days and not widely covered.",
+   "is_it_real": "A one-time snapshot of 200 people already in care, so mild symptoms may reflect treatment. The study measured ADHD traits, not ADHD diagnoses, and trouble with attention is also part of psychosis. It does not show misdiagnosis, and there was no breakdown by sex.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43223011/",
+    "https://doi.org/10.1016/j.psychres.2026.117721"
+   ],
+   "studies": [
+    {
+     "pmid": "43223011",
+     "journal": "Psychiatry Research",
+     "caveats": "observational design, single-center, cross-sectional, no sex-disaggregated data, Australian population only",
+     "days_online": 5
+    }
+   ]
+  },
+  {
+   "id": "rd-2026-12-23-night-owls-reported-less-control-over-their-eating",
+   "title": "Night owls reported less control over their eating in a study of 900 women, and more screen time was linked to it too",
+   "created": "2026-12-23",
+   "angle": "Pair it with this week's searches about night owls and type 2 diabetes: eating patterns are one possible piece, and a small one.",
+   "why_now": "Online 2 days, while a study linking evening chronotype to higher type 2 diabetes risk is trending in search.",
+   "is_it_real": "A snapshot of women at one Turkish university, so it can't show cause. The models explained only 7% to 12% of the differences in eating behavior, and diabetes wasn't studied.",
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/43219820/",
+    "https://doi.org/10.1017/S1368980026104054"
+   ],
+   "studies": [
+    {
+     "pmid": "43219820",
+     "journal": "Public Health Nutrition",
+     "caveats": "observational design, single-center, women only (may not generalize to men), university-affiliated sample (Turkey), self-reported chronotype, cross-sectional (no causality), small explained variance (7–12%)",
+     "days_online": 2
+    }
+   ]
+  },
   {
    "id": "rd-2026-12-18-acne-antibiotic-vs-spironolactone-in-a-trial-subst",
    "title": "Acne antibiotic vs. spironolactone: in a trial substudy, doxycycline raised tetracycline-resistance genes in women's throats more than 30-fold; spironolactone didn't",
