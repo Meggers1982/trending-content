@@ -2765,6 +2765,16 @@
    "judged_on": "2026-12-23",
    "status": "dropped",
    "reason": "off-beat"
+  },
+  "aw-standardizing-requesting-and-scheduling-hearings-before-an-administrat": {
+   "judged_on": "2026-12-24",
+   "status": "kept",
+   "idea": "nd-2026-12-24-appealing-a-social-security-disability-denial-you"
+  },
+  "aw-key-facts-about-hospitals": {
+   "judged_on": "2026-12-24",
+   "status": "dropped",
+   "reason": "too-thin"
   }
  },
  "ideas": {
@@ -4974,6 +4984,50 @@
    ],
    "term_details": [],
    "status": "routed"
+  },
+  "nd-2026-12-24-appealing-a-social-security-disability-denial-you": {
+   "desk": "news",
+   "title": "Appealing a Social Security disability denial? You may soon have to rule out a phone hearing the day you ask for one. Comments are open until Feb. 26",
+   "created": "2026-12-24",
+   "route": "roundup",
+   "speed": "released 0 days ago",
+   "beat": "Social Security / disability benefits",
+   "angle": "SSA wants people appealing a denial to use its form or online portal and to say up front whether they object to a phone or agency-video hearing, or agree to online video. The trade is speed for thinking time: SSA says it would cut 30 or more days from the process, but the separate mailed notice and its 30-day window to decide would go away.",
+   "why_now": "The proposed rule publishes in the Federal Register on Dec. 28, 2026, and comments close Feb. 26, 2027. SSA's cost estimates assume it applies to decisions made on or after May 1, 2027. Nothing changes unless a final rule is published.",
+   "is_it_real": "The proposal is real and I read most of the Federal Register text (91 FR 86084, Docket SSA-2025-0816). Documented by SSA: 77% of FY 2025 hearing requests already came through its online portal, and in FY 2026 closed cases 154,935 of 346,838 people sent the current notice (about 45%) never responded. The 30-plus days saved is SSA's projection, and it assumes judges have capacity to hear cases sooner. SSA projects no change in approval rates. Safeguards to include: a letter or phone call would still count as the request date for the deadline if the person follows up with the form, late objections would be accepted for good cause, and the in-person option stays, though SSA can still schedule a phone hearing over an objection in limited circumstances. That claimants would be harmed by deciding earlier is an inference, not something the notice shows.",
+   "primary_test": "Federal Register document 2026-26365 (Docket SSA-2025-0816), including Table 1 on notice responses; SSA's public hearing wait-time data to check the speed claim",
+   "standout": false,
+   "standout_reason": "",
+   "needs_independent_test": false,
+   "other_peg": "",
+   "audience": "both",
+   "evidence_strength": "strong",
+   "confidence": "medium",
+   "site": "",
+   "seed_keyword": "",
+   "keys": [
+    "aw-standardizing-requesting-and-scheduling-hearings-before-an-administrat"
+   ],
+   "items": [
+    {
+     "key": "aw-standardizing-requesting-and-scheduling-hearings-before-an-administrat",
+     "kind": "notice",
+     "interested_party": false,
+     "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+     "publisher": "federal-register",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge",
+     "released": "2026-12-28",
+     "date_basis": "source date",
+     "days_old": 0,
+     "source": "AgingWire",
+     "summary": "We propose two changes to help standardize and streamline the process for requesting and scheduling a hearing before an administrative law judge (ALJ): requiring claimants to use our prescribed form or our designated online service portal to request a hearing, and requiring claimants to indicate any objection(s) or agreement to a manner of appearance when they request a hearing. We anticipate that these actions would not only standardize and streamline the hearings process but would also improve efficiency and expedite case processing for claimants at the hearings level."
+    }
+   ],
+   "evidence": [
+    "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+   ],
+   "term_details": [],
+   "status": "routed"
   }
  },
  "runs": [
@@ -5837,6 +5891,29 @@
     "corporate-only": 19,
     "off-beat": 8,
     "unverifiable-claim": 1
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "items": 180,
+   "candidates": 2,
+   "skipped": {
+    "already judged": 86,
+    "taken elsewhere": 2,
+    "older": 90,
+    "noise": 0
+   },
+   "sources": {
+    "news": "2026-12-22",
+    "agingwire": "2026-12-24"
+   },
+   "model": "opus",
+   "ideas": 1,
+   "routes": {
+    "roundup": 1
+   },
+   "dropped": {
+    "too-thin": 1
    }
   }
  ],

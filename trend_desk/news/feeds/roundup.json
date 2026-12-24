@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "id": "nd-2026-12-24-appealing-a-social-security-disability-denial-you",
+   "title": "Appealing a Social Security disability denial? You may soon have to rule out a phone hearing the day you ask for one. Comments are open until Feb. 26",
+   "created": "2026-12-24",
+   "angle": "SSA wants people appealing a denial to use its form or online portal and to say up front whether they object to a phone or agency-video hearing, or agree to online video. The trade is speed for thinking time: SSA says it would cut 30 or more days from the process, but the separate mailed notice and its 30-day window to decide would go away.",
+   "why_now": "The proposed rule publishes in the Federal Register on Dec. 28, 2026, and comments close Feb. 26, 2027. SSA's cost estimates assume it applies to decisions made on or after May 1, 2027. Nothing changes unless a final rule is published.",
+   "is_it_real": "The proposal is real and I read most of the Federal Register text (91 FR 86084, Docket SSA-2025-0816). Documented by SSA: 77% of FY 2025 hearing requests already came through its online portal, and in FY 2026 closed cases 154,935 of 346,838 people sent the current notice (about 45%) never responded. The 30-plus days saved is SSA's projection, and it assumes judges have capacity to hear cases sooner. SSA projects no change in approval rates. Safeguards to include: a letter or phone call would still count as the request date for the deadline if the person follows up with the form, late objections would be accepted for good cause, and the in-person option stays, though SSA can still schedule a phone hearing over an objection in limited circumstances. That claimants would be harmed by deciding earlier is an inference, not something the notice shows.",
+   "evidence": [
+    "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+   ],
+   "items": [
+    {
+     "kind": "notice",
+     "publisher": "federal-register",
+     "released": "2026-12-28",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+    }
+   ]
+  },
   {
    "id": "nd-2026-12-23-social-security-wants-to-know-if-your-signed-medic",
    "title": "Social Security wants to know if your signed medical-records release for a disability claim should last three years instead of one. You have until Jan. 20 to weigh in",
