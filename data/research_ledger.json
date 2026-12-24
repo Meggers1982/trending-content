@@ -78513,6 +78513,20 @@
     "off-beat": 1,
     "duplicate": 1
    }
+  },
+  {
+   "date": "2026-12-24",
+   "studies": 10858,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 10571,
+    "taken elsewhere": 2,
+    "below score": 209,
+    "older": 76
+   },
+   "screened": 0,
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
