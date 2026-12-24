@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-17T16:04:07-06:00",
+ "updated": "2026-12-23T21:17:38-06:00",
  "summary": {
   "by_route": {
    "pitch": {
-    "built": 95,
+    "built": 125,
     "skipped": 0,
     "failed": 0,
     "edited": 0
    },
    "tfm": {
-    "built": 40,
+    "built": 46,
     "skipped": 0,
     "failed": 0,
     "edited": 0
    },
    "roundup": {
-    "built": 127,
+    "built": 220,
     "skipped": 0,
     "failed": 0,
     "edited": 0
    },
    "brief": {
-    "built": 65,
+    "built": 84,
     "skipped": 0,
-    "failed": 1,
+    "failed": 4,
     "edited": 0
    }
   },
