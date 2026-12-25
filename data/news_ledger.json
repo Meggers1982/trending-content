@@ -5915,6 +5915,23 @@
    "dropped": {
     "too-thin": 1
    }
+  },
+  {
+   "date": "2026-12-25",
+   "items": 150,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 67,
+    "taken elsewhere": 0,
+    "older": 83,
+    "noise": 0
+   },
+   "sources": {
+    "news": "",
+    "agingwire": "2026-12-25"
+   },
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
