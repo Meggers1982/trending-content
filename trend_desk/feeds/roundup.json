@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person",
@@ -185,22 +185,6 @@
    "terms": [
     "Holiday Weight Gain Myth — What the Research Actually Shows",
     "The holiday weight gain myth — what research actually shows about seasonal weight change"
-   ],
-   "status": "routed"
-  },
-  {
-   "id": "2026-12-04-h3n2-leads-the-early-flu-season-what-cdc-s-latest",
-   "title": "H3N2 leads the early flu season: what CDC's latest FluView says about severity in kids and whether this year's shot matches",
-   "created": "2026-12-04",
-   "angle": "A short, useful item that reads the actual FluView numbers. It covers which strain is dominant, what pediatric hospitalization data shows so far, and what H3N2 seasons have historically meant for vaccine effectiveness. Without hype about a 'bad season.'",
-   "why_now": "Early December is when the season's shape becomes visible, and the holidays are a natural moment to remind readers it is not too late to get vaccinated.",
-   "is_it_real": "Plausible and timely, but unconfirmed. The input cites only the generic FluView landing page, and the fact check is marked unverifiable. The H3N2 dominance and pediatric severity claims must be pulled directly from the current weekly report before the item is written. Do not extrapolate beyond what CDC published.",
-   "evidence": [
-    "https://www.cdc.gov/flu/weekly"
-   ],
-   "terms": [
-    "CDC flu season severity update (H3N2 dominant)",
-    "CDC mid-season flu vaccine effectiveness report"
    ],
    "status": "routed"
   }
