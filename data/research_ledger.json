@@ -78555,6 +78555,20 @@
    "screened": 0,
    "model": "opus",
    "ideas": 0
+  },
+  {
+   "date": "2026-12-27",
+   "studies": 10767,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 10571,
+    "taken elsewhere": 2,
+    "below score": 103,
+    "older": 91
+   },
+   "screened": 0,
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
