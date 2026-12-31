@@ -6017,6 +6017,23 @@
    },
    "model": "opus",
    "ideas": 0
+  },
+  {
+   "date": "2026-12-31",
+   "items": 133,
+   "candidates": 0,
+   "skipped": {
+    "already judged": 52,
+    "taken elsewhere": 0,
+    "older": 81,
+    "noise": 0
+   },
+   "sources": {
+    "news": "",
+    "agingwire": "2026-12-31"
+   },
+   "model": "opus",
+   "ideas": 0
   }
  ],
  "passed_over": {}
