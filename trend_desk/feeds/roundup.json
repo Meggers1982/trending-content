@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "2026-12-17-cdc-says-h5n5-bird-flu-has-spread-person-to-person",
@@ -93,19 +93,6 @@
    "evidence": [],
    "terms": [
     "CDC updates RSV vaccine guidance for older adults"
-   ],
-   "status": "routed"
-  },
-  {
-   "id": "2026-12-09-fda-expands-a-non-opioid-painkiller-to-chronic-pai",
-   "title": "FDA expands a non-opioid painkiller to chronic pain: who it's for, what the trials showed, and why it won't end opioid prescribing",
-   "created": "2026-12-09",
-   "angle": "A short, skeptical item on the approval. Cover which patients and pain types it covers, how it compared with placebo or existing drugs in trials, and the cost and coverage barriers.",
-   "why_now": "The newsroom reports a new FDA expansion this week. A non-opioid option for chronic pain is real news for a large audience.",
-   "is_it_real": "Unverified. The input names no drug, cites no source and marks the fact check 'unverifiable'. Before writing, the roundup step must confirm the drug, the indication and the FDA action. If it can't be confirmed, cut the item. If confirmed and the data are substantial, it could be upgraded to a pitch.",
-   "evidence": [],
-   "terms": [
-    "FDA expands non-opioid chronic pain drug approval"
    ],
    "status": "routed"
   }
