@@ -2775,6 +2775,16 @@
    "judged_on": "2026-12-24",
    "status": "dropped",
    "reason": "too-thin"
+  },
+  "aw-petition-for-partial-rule-exemption-by-dover-fueling-solutions": {
+   "judged_on": "2027-01-01",
+   "status": "dropped",
+   "reason": "off-beat"
+  },
+  "aw-brian-johnson-sworn-in-as-cfpb-director": {
+   "judged_on": "2027-01-01",
+   "status": "dropped",
+   "reason": "watch"
   }
  },
  "ideas": {
@@ -6034,6 +6044,28 @@
    },
    "model": "opus",
    "ideas": 0
+  },
+  {
+   "date": "2027-01-01",
+   "items": 134,
+   "candidates": 2,
+   "skipped": {
+    "already judged": 52,
+    "taken elsewhere": 0,
+    "older": 80,
+    "noise": 0
+   },
+   "sources": {
+    "news": "",
+    "agingwire": "2027-01-01"
+   },
+   "model": "opus",
+   "ideas": 0,
+   "routes": {},
+   "dropped": {
+    "off-beat": 1,
+    "watch": 1
+   }
   }
  ],
  "passed_over": {}
